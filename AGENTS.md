@@ -1,89 +1,42 @@
 # 🤖 Awesome-ChatGPT 维护指南（人类 & AI Agent 通用）
 
-本文件为 `ai919/Awesome-ChatGPT` 的标准维护手册。无论你是仓库作者还是接手本仓库的 AI Coding Agent，请严格遵循以下定位、格式、校验与推送规范进行日常更新。
+定位：**「收藏这一个就够了」**——以 ChatGPT / OpenAI 生态为核心的中文实战知识库，精选 Agents / MCP / 编程智能体 / 生图视频 / AI 搞钱 / X 精选等高需求邻近板块。每条标注核验日期，实测与未实测分开写。
 
----
+## 1. 收录标准
+准入（满足其一）：
+1. OpenAI 官方产品、API、SDK、开源项目与研究论文。
+2. 直接面向 ChatGPT 用户的效率工具、插件、Prompt / Context Engineering 资源。
+3. 原生支持 OpenAI API 协议的优质客户端、自托管平台、网关。
+4. 邻近高需求板块精选：Agents / Skills / MCP、编程智能体、生图视频、AI 搞钱与免费额度、X 实战精选——须与 ChatGPT/OpenAI 用户强相关。
+5. GitHub 高星同类宝库与学习资源（标注星数与核验日期）。
 
-## 1. 仓库定位与收录红线（必读）
+拒绝：
+- 纯竞品单独教程、与上述板块无关的泛 AI 大杂烩。
+- 镜像站、共享账号池、逆向破解、代充等高风险服务（可作避坑提示，不作推荐）。
+- 未经核实的 URL、重复链接、无实证的收入数字。
+- 自荐未披露利益相关的条目。
 
-- **核心定位**：**只聚焦 ChatGPT 与 OpenAI 全生态**的中文实战知识库。
-- **准入标准（满足其一即可收录）**：
-  1. OpenAI 官方产品、API、SDK、开源项目与研究论文（如 ChatGPT 新特性、Responses API、Agents SDK、Codex CLI、Whisper 等）。
-  2. 直接面向 ChatGPT 用户的效率增强工具或浏览器插件（如对话导出、搜索增强、划词翻译）。
-  3. 原生支持 **OpenAI API 协议** 的优质开源客户端、自托管平台、网关或科研工具（如 Cherry Studio、Chatbox、Open WebUI、One API、LiteLLM、gpt_academic 等）。
-  4. 经过验证的高质量 Prompt / Context Engineering 方法论、模板与学习资源。
-- **拒绝收录（红线）**：
-  - 与 ChatGPT / OpenAI 生态关联性弱的其他厂商独立产品、纯竞品单独教程或泛 AI 大杂烩。
-  - 来源不明的第三方镜像站、共享账号池、逆向破解工具（易失效且有安全风险）。
-  - 未经核实存在的 URL 或与现有条目重复的链接。
+## 2. 文件结构
+| 文件 | 职责 |
+| :--- | :--- |
+| `README.md` | 门面：按人群入口、本周精选、板块导航、核心清单 |
+| `docs/radar.md` | 每日雷达/本周精选与历史归档 |
+| `docs/getting-started.md` | 新手上手、订阅选档、避坑 |
+| `docs/scenarios.md` | 按场景决策表 |
+| `docs/prompts.md` | Prompt 模板库 |
+| `docs/openai-dev-and-deploy.md` | SDK / Agents / Codex / 部署 |
+| `CONTRIBUTING.md` | 社区投稿规范 |
 
----
+## 3. 条目规范
+- 格式：`- **[名称](URL)** \`标签\` — 一句话结论（适合谁/解决什么）。`
+- 元数据：GitHub 项目标星数与核验日期；价格类标核验日期并注明以官网为准；实测/未实测明确区分。
+- 禁止重复 URL；新增链接必须联网核实存在，禁止凭记忆编造。
+- X 内容只摘录要点+点评+原帖链接，不全文转载。
 
-## 2. 仓库文件结构
+## 4. 更新节奏
+- 每日：自动收集候选（GitHub AI 热门、X 热帖、OpenAI 动态），死链巡检。
+- 每周：人工精选 Top 条目进 `docs/radar.md` 与 README 本周精选；Issue/PR 72 小时内回复处置。
+- 每月：大更新一期，复核价格/选档/条目维护状态，更新核验日期。
 
-| 文件 / 目录 | 职责 | 更新规则 |
-| :--- | :--- | :--- |
-| `README.md` | 主门面与核心目录索引 | 保持高信噪比，同步维护「🔥 本期重点更新」与目录锚点 |
-| `docs/prompts.md` | 6 大场景可复制 Prompt 与推理模型模板库 | 新增高质量实战模板时优先沉淀到此文件 |
-| `docs/openai-dev-and-deploy.md` | OpenAI SDK / Agents SDK / Codex / Docker 部署指南 | 更新代码示例时务必核对官方最新 API 写法 |
-| `CONTRIBUTING.md` | 面向社区贡献者的 PR 投稿指南 | 与 `README.md` 格式规范保持一致 |
-| `.github/workflows/link-check.yml` | GitHub Actions 自动死链巡检 | 定期检查或手动触发，及时清理 404/410 死链 |
-
----
-
-## 3. 条目格式与排版规范
-
-- **微标签图例**（按需选用 1~3 个）：
-  - `` `☁️ 官方` `` / `` `☁️ 自托管` `` / `` `💻 本地` `` / `` `🔓 开源` `` / `` `🔌 API` `` / `` `🆓 免费额度` ``
-- **列表条目标准格式**：
-  ```markdown
-  - **[项目名称](https://example.com)** `🔓 开源` `🔌 API` — 一句话核心卖点（15~30 字，直击用途）。
-  ```
-- **禁止事项**：
-  - 严禁在同一文档内重复收录相同 URL。
-  - 严禁凭记忆编造仓库地址或官方文档链接，所有新增链接必须先通过联网检索或 HTTP 请求核实存在。
-
----
-
-## 4. 标准更新 SOP（Agent 推荐执行流程）
-
-1. **信息核查**：检索 OpenAI 官方博客（`openai.com`）、文档（`platform.openai.com`）及 `github.com/openai` 最新开源动态，确认产品状态（注意下线或更名项）。
-2. **去重与相关性过滤**：对照第 1 节收录红线过滤无关竞品，并用脚本检查目标 URL 是否已存在于 `README.md` 或 `docs/`。
-3. **编辑更新**：
-   - 将更新内容写入 `README.md` 或对应 `docs/*.md`。
-   - 更新 `README.md` 顶部的「🔥 本期重点更新（YYYY-MM）」。
-4. **本地链接与格式校验**：运行以下 Python 校验命令，确保 **0 重复 URL** 且 **0 个 404/410 死链**：
-   ```bash
-   python -c "
-   import re, glob
-   from collections import Counter
-   for path in ['README.md'] + glob.glob('docs/*.md'):
-       urls = re.findall(r'https?://[^\s\)\]>\"\'`]+', open(path, encoding='utf-8').read())
-       dups = {k:v for k,v in Counter(urls).items() if v > 1}
-       print(path, 'total:', len(urls), 'unique:', len(set(urls)), 'dups:', dups)
-   "
-   ```
-5. **提交并推送**（见第 5 节账号通道说明）。
-
----
-
-## 5. 本机多 GitHub 账号推送配置（重要）
-
-本机配置了多个 GitHub 账号通道，本仓库归属于 **`ai919`**。推送前务必确认以下局部配置（切勿覆盖全局 `~/.gitconfig`）：
-
-- **Remote URL**：必须使用 `~/.ssh/config` 中定义的 `github.com-ai919` 别名：
-  ```bash
-  git remote set-url origin git@github.com-ai919:ai919/Awesome-ChatGPT.git
-  ```
-- **局部提交者身份**：
-  ```bash
-  git config user.name "AI"
-  git config user.email "49973376+ai919@users.noreply.github.com"
-  ```
-- **验证 SSH 通道与推送**：
-  ```bash
-  ssh -T git@github.com-ai919   # 应返回 Hi ai919! You've successfully authenticated...
-  git add -A
-  git commit -m "docs: update OpenAI & ChatGPT resources (YYYY-MM)"
-  git push origin main
-  ```
+## 5. 提交
+使用维护者本机配置的账号通道推送（本机账号配置不写入公开仓库）。提交前做重复 URL 与死链检查，commit message 写明更新内容与日期。
