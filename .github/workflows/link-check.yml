@@ -1,0 +1,24 @@
+name: Check Markdown Links
+
+on:
+  schedule:
+    - cron: '0 3 * * 1' # 每周一 UTC 03:00 自动巡检
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'docs/**'
+
+jobs:
+  link-checker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link Checker
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --accept 200,204,301,302,403,429 README.md docs/*.md
+          fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
