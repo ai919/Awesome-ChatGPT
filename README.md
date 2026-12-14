@@ -29,6 +29,43 @@
 | 💰 想搞钱 / 薅羊毛 | [AI薅羊毛日报](https://hao.itis.chat) · [搞钱项目实证库](https://money.itis.chat) |
 | 🔭 追新的人 | [🔥 每日雷达 / 本周精选](docs/radar.md)：GitHub 热门 + X 热帖 + 官方动态 |
 
+## ⭐ 首页精选速览（每个板块先看这几条）
+
+### 🌱 新手必看
+- **只认官方入口**：[chatgpt.com](https://chatgpt.com/) 是主站，任何「低价代充/共享账号」都有跑路与隐私风险
+- **订阅选档**：偶尔用先免费，每天办公写作再付费，额度总不够先查用法再升级——[选档原则](docs/getting-started.md)
+- **模型怎么选**：日常问答用通用模型，复杂推理/代码/长报告用推理模型，事实查询开联网并核引用
+- **第一天 5 个习惯**：一个主题一个对话、提问带目标/受众/格式/边界、资料用分隔符、要格式给示例、重要结论核源
+
+### 💼 办公 / 写作精选
+- **Projects 固定模板**：周报、纪要、规范存进 Project，之后只丢素材，告别每次重讲背景
+- **Canvas 局部润色**：选中段落改语气与篇幅，代码模式可内联 Review
+- **Deep Research 先调研再动笔**：行业/竞品长文先审调研计划，再让它带引用出报告
+- **可复制模板**：[Prompt 实战大全](docs/prompts.md) 含会议纪要转行动清单、去 AI 味改写、一稿多配
+
+### 💻 开发者精选
+- **[Codex CLI](https://github.com/openai/codex)** — OpenAI 官方终端编程 Agent，本地仓库读写、跑命令、排查 Bug
+- **[openai-agents-python](https://github.com/openai/openai-agents-python)** — 多智能体框架：Handoffs、Guardrails、Tracing、MCP
+- **[openai-python](https://github.com/openai/openai-python)** — 官方 SDK，优先 Responses API 与结构化输出，少用正则解析
+- **成本控制**：API 后台设月度预算上限与告警，固定前缀用 Prompt Caching，简单任务用 mini 档——[部署指南](docs/openai-dev-and-deploy.md)
+
+### 🎨 自媒体 / 生图视频精选
+- **选题与改写**：[场景决策表](docs/scenarios.md) 写作区 + Prompt 模板库，先搜 [f/prompts.chat](https://github.com/f/prompts.chat)（180,014 星）再改
+- **中文模板**：[langgptai/wonderful-prompts](https://github.com/langgptai/wonderful-prompts)（6,397 星）场景化中文 Prompt 精选
+- **图像提示词**：反推爆款图/视频的 Prompt 工作流与生图板块建设中，欢迎 Issue 提需求
+- **一稿多配**：同一素材出博客导语、社媒短帖、标题备选，模板见 [docs/prompts.md](docs/prompts.md)
+
+### 💰 搞钱 / 羊毛精选
+- **[AI薅羊毛日报 hao.itis.chat](https://hao.itis.chat)** — 免费额度、会员白嫖、免费 Token，每日更新（维护者运营）
+- **[搞钱项目实证库 money.itis.chat](https://money.itis.chat)** — 只收有真实变现证据的案例，收入数字标注来源
+- **原则**：无实证的不收录，镜像站与代充只作避坑提示、不作推荐
+
+### 🔭 追新必看
+- **[每日雷达](docs/radar.md)** — GitHub AI 热门 + X 实战热帖 + OpenAI 官方动态，每周人工精选
+- **[EmbraceAGI/awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh)**（11,938 星）— 中文指南标杆，含每日热门与网站版搜索
+- **[ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts)**（9,458 星）— LLM 与 Agent 的提示词/框架/论文精选
+- **官方动态源**：[OpenAI 博客](https://openai.com/news/) · [开发者文档](https://platform.openai.com/docs) · [服务状态](https://status.openai.com/)
+
 ## 🔥 本周精选（2026-12-14）
 
 本期先把「值得收藏的同类宝库」一次收齐，完整榜单与收录标准见 [docs/radar.md](docs/radar.md)：
