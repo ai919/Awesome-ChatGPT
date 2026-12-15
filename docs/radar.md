@@ -40,26 +40,28 @@
 
 <!-- AUTO-RADAR:START -->
 
-## 🤖 自动雷达（2026-12-14 更新）
+## 🤖 自动雷达（2026-12-15 更新）
+
+本仓当前 **406 stars / 55 forks**（目标 1000 stars）。
 
 近 30 天新晋高星 AI 项目（GitHub Actions 每日自动抓取，人工精选见上方本周精选）：
 
 | 项目 | 星数 | 简介 |
 | :--- | :--- | :--- |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 25,619 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles… |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 16,677 | Rewrite your app in Rust, piece by piece, checked against the original at every step. Work… |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 11,667 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hol… |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,553 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries ch… |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 7,293 | Game-Anything: Play Games. Learn Anything |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 7,127 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion … |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 6,891 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a… |
-| [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 6,459 | Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板 |
-| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 5,632 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM tur… |
-| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 4,513 | AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and A… |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 3,630 | Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude… |
-| [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | 3,377 | KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternat… |
-| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 2,897 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspac… |
-| [sol1560/Captae](https://github.com/sol1560/Captae) | 2,446 | Local media downloader and library for macOS, Windows and Linux, with a browser extension … |
-| [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | 2,365 | Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claud… |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 28,145 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles… |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 16,907 | Rewrite your app in Rust, piece by piece, checked against the original at every step. Work… |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 12,240 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hol… |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 9,162 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion … |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 7,729 | Game-Anything: Play Games. Learn Anything |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,631 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries ch… |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 6,981 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a… |
+| [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 6,589 | Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 5,748 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
+| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 5,745 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM tur… |
+| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 4,710 | AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and A… |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 3,962 | Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude… |
+| [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | 3,421 | KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternat… |
+| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 3,147 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspac… |
+| [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | 2,471 | Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claud… |
 
 <!-- AUTO-RADAR:END -->
