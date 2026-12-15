@@ -1,0 +1,42 @@
+# 🧩 Agents / Skills / MCP 精选
+
+> 返回主指南：[README.md](../README.md)
+> 一句话选型：想快速搭多智能体先看 OpenAI Agents SDK；要长流程/可恢复状态看 LangGraph；要给助手接工具看 MCP；要复用现成技能看 Agent Skills。星数为 2026-12-15 核验，实测与未实测分开标注。
+
+## 先分清四个概念
+
+| 概念 | 解决什么 | 典型入口 |
+| :--- | :--- | :--- |
+| **Agent 框架** | 让模型自己规划、调工具、多步执行 | OpenAI Agents SDK、LangGraph |
+| **MCP** | 给 AI 助手接外部工具/数据的标准协议 | modelcontextprotocol/servers |
+| **Skills** | 把可复用的做事方法打包成技能文件 | anthropics/skills |
+| **编程智能体** | 在终端/IDE 里读写仓库、跑命令改代码 | openai/codex |
+
+## 🤖 Agent 框架精选（未实测，星数 2026-12-15 核验）
+
+- **[openai/openai-agents-python](https://github.com/openai/openai-agents-python)** `🔓 开源` — 31,250 星。OpenAI 官方轻量多智能体框架：Handoffs、Guardrails、Tracing、MCP，ChatGPT 生态用户首选起点。
+- **[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)** `🔓 开源` — 46,329 星。图式编排、状态可恢复，适合长流程与需要人工介入的生产级 Agent。
+- **[microsoft/autogen](https://github.com/microsoft/autogen)** `🔓 开源` — 62,002 星。微软多智能体编程框架，适合研究多 Agent 协作与对话式编排。
+- **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** `🔓 开源` — 61,881 星。角色扮演式多 Agent 协作，上手快，适合内容/调研类流水线原型。
+
+## 🔌 MCP 精选（未实测，星数 2026-12-15 核验）
+
+- **[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)** `🔓 开源` — 92,875 星。MCP 官方参考服务器合集，先从这里挑文件、Git、数据库等现成 Server。
+- **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** `🔓 开源` — 99,184 星。社区 MCP Server 大全，找小众工具先搜这里，再核维护状态与权限范围。
+
+> ⚠️ 安全提醒：MCP Server 能读写你的文件/账号，安装前看源码与权限，密钥只放本地环境变量，不要把生产密钥交给来路不明的 Server。
+
+## 🛠️ Skills 与编程智能体（未实测，星数 2026-12-15 核验）
+
+- **[anthropics/skills](https://github.com/anthropics/skills)** `🔓 开源` — 208,133 星。Agent Skills 公开仓库，学技能文件怎么写、怎么复用先看它。
+- **[openai/codex](https://github.com/openai/codex)** `🔓 开源` — 138,510 星。OpenAI 官方终端编程 Agent，本地仓库读写、跑命令、排查 Bug。
+
+## 📚 行业实战（社区贡献，已核验站点可访问）
+
+- **[律师 AI 实务手册](https://lttxzmj.github.io/lawpulse-site/blog/index.html)** `🆓 免费` — 9 篇按「认知→上手→实务→风控→进阶」编排：合同审查工作流、AI 编造法条三步核查、提示词模板、给律师的 MCP 入门。维护团队法脉 LawPulse 自荐并已披露利益相关（PR #14），2026-12-15 核验站点可访问，未实测其付费产品。
+
+## 选型避坑
+
+1. 先用单 Agent + 工具跑通，再上多 Agent；多 Agent 的调试成本通常被低估。
+2. 框架星数高不等于适合你：看最近提交、Issue 响应与文档是否跟得上模型迭代。
+3. 涉及账号/文件权限的 MCP 与 Skills，先在沙箱/测试目录试，别直接给生产环境。

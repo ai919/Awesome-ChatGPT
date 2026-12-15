@@ -20,6 +20,14 @@
 
 > ⚠️ 避坑提示：[LiLittleCat/awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt)（21,429 星）是免费镜像站列表，时效与隐私风险都高，只作了解，不推荐把重要对话放进不明镜像站。
 
+
+## 每日候选（2026-12-15 人工核验）
+
+- **[anthropics/skills](https://github.com/anthropics/skills)**（208,133 星）— Agent Skills 公开仓库，已收进 [Agents / Skills / MCP 精选](agents-mcp.md)
+- **[openai/codex](https://github.com/openai/codex)**（138,510 星）— OpenAI 官方终端编程 Agent，已收进 Agents / MCP 板块
+- **[Image Prompt Generator](https://image-prompt-generator.com/)** — 社区自荐（Issue #7，利益相关已披露）：免费多模型图像提示词生成器与提示词库，站点自称 3,527 条提示词；2026-12-15 核验站点可访问、GitHub 仓 14 星，未实测生成质量，先入候选观察
+- **[律师 AI 实务手册](https://lttxzmj.github.io/lawpulse-site/blog/index.html)** — 社区贡献（PR #14，已披露）：9 篇法律行业 AI 工作流与风控核查，已收进 Agents / MCP 行业实战
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -28,6 +36,7 @@
 
 ## 历史归档
 - 2026-12-14：首期，同类宝库精选（上表）
+- 2026-12-15：Agents/MCP 板块上线，社区贡献 2 条收录
 
 <!-- AUTO-RADAR:START -->
 

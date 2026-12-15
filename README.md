@@ -47,12 +47,13 @@
 - **[Codex CLI](https://github.com/openai/codex)** — OpenAI 官方终端编程 Agent，本地仓库读写、跑命令、排查 Bug
 - **[openai-agents-python](https://github.com/openai/openai-agents-python)** — 多智能体框架：Handoffs、Guardrails、Tracing、MCP
 - **[openai-python](https://github.com/openai/openai-python)** — 官方 SDK，优先 Responses API 与结构化输出，少用正则解析
+- **🧩 [Agents / Skills / MCP 精选](docs/agents-mcp.md)** — OpenAI Agents SDK（31,250 星）、MCP 官方 Servers（92,875 星）、Skills 与编程智能体选型（2026-12-15 核验）
 - **成本控制**：API 后台设月度预算上限与告警，固定前缀用 Prompt Caching，简单任务用 mini 档——[部署指南](docs/openai-dev-and-deploy.md)
 
 ### 🎨 自媒体 / 生图视频精选
 - **选题与改写**：[场景决策表](docs/scenarios.md) 写作区 + Prompt 模板库，先搜 [f/prompts.chat](https://github.com/f/prompts.chat)（180,014 星）再改
 - **中文模板**：[langgptai/wonderful-prompts](https://github.com/langgptai/wonderful-prompts)（6,397 星）场景化中文 Prompt 精选
-- **图像提示词**：反推爆款图/视频的 Prompt 工作流与生图板块建设中，欢迎 Issue 提需求
+- **图像提示词**：[Image Prompt Generator](https://image-prompt-generator.com/) 免费多模型图像提示词生成器与提示词库（社区自荐，2026-12-15 核验站点可访问，未实测）
 - **一稿多配**：同一素材出博客导语、社媒短帖、标题备选，模板见 [docs/prompts.md](docs/prompts.md)
 
 ### 💰 搞钱 / 羊毛精选
@@ -88,6 +89,7 @@
 - [🌐 OpenAI 官方入口与产品矩阵](#-openai-官方入口与产品矩阵)
 - [✨ ChatGPT 核心功能实战](#-chatgpt-核心功能实战)
 - [✍🏻 Prompt 与 Context Engineering](docs/prompts.md)
+- [🧩 Agents / Skills / MCP 精选](docs/agents-mcp.md)
 - [💻 OpenAI 官方开源与开发生态](#-openai-官方开源与开发生态)
 - [🛠️ 客户端、网关与自托管](#️-客户端网关与自托管)
 - [🧩 浏览器插件与效率工具](#-浏览器插件与效率工具)
@@ -95,7 +97,7 @@
 - [🤔 常见问题（FAQ）](#-常见问题faq)
 - [🤝 参与贡献](#-参与贡献)
 
-> 🚧 建设中板块（按规划陆续上线）：Agents / Skills / MCP 精选 · 编程智能体横向对比 · AI 生图与视频 · X 与社区精选周汇总。欢迎在 Issue 里提你最想要的板块。
+> 🚧 建设中板块（按规划陆续上线）：编程智能体横向对比 · AI 生图与视频 · X 与社区精选周汇总。欢迎在 Issue 里提你最想要的板块。
 
 ---
 
