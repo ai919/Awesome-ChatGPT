@@ -47,6 +47,7 @@
 - **[Codex CLI](https://github.com/openai/codex)** — OpenAI 官方终端编程 Agent，本地仓库读写、跑命令、排查 Bug
 - **[openai-agents-python](https://github.com/openai/openai-agents-python)** — 多智能体框架：Handoffs、Guardrails、Tracing、MCP
 - **[openai-python](https://github.com/openai/openai-python)** — 官方 SDK，优先 Responses API 与结构化输出，少用正则解析
+- **💻 [编程智能体横向对比](docs/coding-agents.md)** — 终端型 opencode（233,372 星）/ Claude Code（159,402）/ Codex（138,679），IDE 型 Cline（72,196），平台型 OpenHands（95,625），附一句话选型（2026-12-16 核验）
 - **🧩 [Agents / Skills / MCP 精选](docs/agents-mcp.md)** — OpenAI Agents SDK（31,250 星）、MCP 官方 Servers（92,875 星）、Skills 与编程智能体选型（2026-12-15 核验）
 - **成本控制**：API 后台设月度预算上限与告警，固定前缀用 Prompt Caching，简单任务用 mini 档——[部署指南](docs/openai-dev-and-deploy.md)
 
@@ -67,15 +68,17 @@
 - **[ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts)**（9,458 星）— LLM 与 Agent 的提示词/框架/论文精选
 - **官方动态源**：[OpenAI 博客](https://openai.com/news/) · [开发者文档](https://platform.openai.com/docs) · [服务状态](https://status.openai.com/)
 
-## 🔥 本周精选（2026-12-14）
+## 🔥 本周精选（2026-12-16）
 
-本期先把「值得收藏的同类宝库」一次收齐，完整榜单与收录标准见 [docs/radar.md](docs/radar.md)：
+本期主题：编程智能体怎么选——新板块 [💻 编程智能体横向对比](docs/coding-agents.md) 上线，完整对比表与选型建议见该页（星数 2026-12-16 核验，未实测）：
 
-- ⭐️⭐️⭐️ **[f/prompts.chat](https://github.com/f/prompts.chat)**（180,014 星）— 原 Awesome ChatGPT Prompts，全球最大开源提示词库
-- ⭐️⭐️⭐️ **[EmbraceAGI/awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh)**（11,938 星）— 中文指南标杆，含每日 AI 热门与网站版
-- ⭐️⭐️ **[ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts)**（9,458 星）— 面向 LLM 与 Agent 的提示词/框架精选
-- ⭐️⭐️ **[humanloop/awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt)**（8,199 星）— 英文经典资源列表
-- ⭐️⭐️ **[langgptai/wonderful-prompts](https://github.com/langgptai/wonderful-prompts)**（6,397 星）— 中文 Prompt 精选
+- ⭐️⭐️⭐️ **[anomalyco/opencode](https://github.com/anomalyco/opencode)**（233,372 星）— 开源终端编程 Agent，多模型自由切换
+- ⭐️⭐️⭐️ **[anthropics/claude-code](https://github.com/anthropics/claude-code)**（159,402 星）— Anthropic 官方终端 Agent
+- ⭐️⭐️⭐️ **[openai/codex](https://github.com/openai/codex)**（138,679 星）— OpenAI 官方终端 Agent，ChatGPT 订阅用户优先
+- ⭐️⭐️ **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)**（110,012 星）— Google 官方开源终端 Agent
+- ⭐️⭐️ **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)**（95,625 星）— 可自托管的自治开发平台
+
+上期（2026-12-14 同类宝库精选）已归档至 [docs/radar.md](docs/radar.md)。
 
 > 📌 **更新机制**：每日自动收集候选（GitHub AI 热门、X 实战热帖、OpenAI 官方动态），每周人工精选进雷达，每月大更新一期。条目标注核验日期，实测/未实测分开写。
 
@@ -90,6 +93,7 @@
 - [✨ ChatGPT 核心功能实战](#-chatgpt-核心功能实战)
 - [✍🏻 Prompt 与 Context Engineering](docs/prompts.md)
 - [🧩 Agents / Skills / MCP 精选](docs/agents-mcp.md)
+- [💻 编程智能体横向对比](docs/coding-agents.md)
 - [💻 OpenAI 官方开源与开发生态](#-openai-官方开源与开发生态)
 - [🛠️ 客户端、网关与自托管](#️-客户端网关与自托管)
 - [🧩 浏览器插件与效率工具](#-浏览器插件与效率工具)
@@ -97,7 +101,7 @@
 - [🤔 常见问题（FAQ）](#-常见问题faq)
 - [🤝 参与贡献](#-参与贡献)
 
-> 🚧 建设中板块（按规划陆续上线）：编程智能体横向对比 · AI 生图与视频 · X 与社区精选周汇总。欢迎在 Issue 里提你最想要的板块。
+> 🚧 建设中板块（按规划陆续上线）：AI 生图与视频 · X 与社区精选周汇总。欢迎在 Issue 里提你最想要的板块。
 
 ---
 

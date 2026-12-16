@@ -35,6 +35,8 @@
 
 - **[律师 AI 实务手册](https://lttxzmj.github.io/lawpulse-site/blog/index.html)** `🆓 免费` — 9 篇按「认知→上手→实务→风控→进阶」编排：合同审查工作流、AI 编造法条三步核查、提示词模板、给律师的 MCP 入门。维护团队法脉 LawPulse 自荐并已披露利益相关（PR #14），2026-12-15 核验站点可访问，未实测其付费产品。
 
+- **[给网页 AI 的直接工具 SOP](https://github.com/Anagnoraxis/mcpx-web-local-guide/blob/main/prompts/direct-tools-sop.zh.md)** `🆓 免费` — 作者 Anagnoraxis 自荐并已披露利益相关（Issue #16）：ChatGPT 经 MCPX 连接本人 Windows 后，用单文件 marker 练习「先读版本、冲突停写、回读核对」的验收流程，模板 MIT。2026-12-16 核验链接可访问，未实测全流程；提示词本身不能授予权限，需先备好账号与本地连接器。
+
 ## 选型避坑
 
 1. 先用单 Agent + 工具跑通，再上多 Agent；多 Agent 的调试成本通常被低估。

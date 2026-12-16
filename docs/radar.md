@@ -28,6 +28,11 @@
 - **[Image Prompt Generator](https://image-prompt-generator.com/)** — 社区自荐（Issue #7，利益相关已披露）：免费多模型图像提示词生成器与提示词库，站点自称 3,527 条提示词；2026-12-15 核验站点可访问、GitHub 仓 14 星，未实测生成质量，先入候选观察
 - **[律师 AI 实务手册](https://lttxzmj.github.io/lawpulse-site/blog/index.html)** — 社区贡献（PR #14，已披露）：9 篇法律行业 AI 工作流与风控核查，已收进 Agents / MCP 行业实战
 
+## 每日候选（2026-12-16 人工核验）
+
+- **[编程智能体横向对比](coding-agents.md)** — 新板块上线：终端型 opencode（233,372 星）/ Claude Code（159,402）/ Codex（138,679）/ Gemini CLI（110,012），IDE 型 Cline（72,196），平台型 OpenHands（95,625）；Aider（50,479）与 Roo Code（24,215）2026-05 后未见新提交，标注维护放缓
+- **[给网页 AI 的直接工具 SOP](https://github.com/Anagnoraxis/mcpx-web-local-guide/blob/main/prompts/direct-tools-sop.zh.md)** — 社区自荐（Issue #16，利益相关已披露）：ChatGPT 连接本人 Windows 后的单文件验收提示词模板，MIT；2026-12-16 核验链接可访问，未实测全流程，已收进 [Agents / MCP 行业实战](agents-mcp.md)
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -37,6 +42,7 @@
 ## 历史归档
 - 2026-12-14：首期，同类宝库精选（上表）
 - 2026-12-15：Agents/MCP 板块上线，社区贡献 2 条收录
+- 2026-12-16：编程智能体横向对比板块上线，本周精选换期，社区贡献 1 条收录
 
 <!-- AUTO-RADAR:START -->
 
