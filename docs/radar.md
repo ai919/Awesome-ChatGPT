@@ -33,6 +33,11 @@
 - **[编程智能体横向对比](coding-agents.md)** — 新板块上线：终端型 opencode（233,372 星）/ Claude Code（159,402）/ Codex（138,679）/ Gemini CLI（110,012），IDE 型 Cline（72,196），平台型 OpenHands（95,625）；Aider（50,479）与 Roo Code（24,215）2026-05 后未见新提交，标注维护放缓
 - **[给网页 AI 的直接工具 SOP](https://github.com/Anagnoraxis/mcpx-web-local-guide/blob/main/prompts/direct-tools-sop.zh.md)** — 社区自荐（Issue #16，利益相关已披露）：ChatGPT 连接本人 Windows 后的单文件验收提示词模板，MIT；2026-12-16 核验链接可访问，未实测全流程，已收进 [Agents / MCP 行业实战](agents-mcp.md)
 
+## 每日候选（2026-12-17 人工核验）
+
+- **[AI 生图与视频精选](image-video.md)** — 新板块上线：官方生图、ComfyUI（约 152k 星）/ Fooocus（约 54k 星）等开源生图、Wan2.2（约 20k 星）等开源视频；重点避坑：Sora 网页/App 已于 2026-04-26 停用、API 已于 2026-09-24 停用（据 OpenAI 帮助中心停用说明复核），市面「Sora 免费生成/账号」均非官方
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — 社区自荐（Issue #17，利益相关已披露）：免鉴权医学科普 Remote MCP 与 5 个临床/检验/营养 SKILL.md，2 星、CC BY 4.0；2026-12-17 核验站点可访问，未实测 MCP 调用，已收进 [Agents / MCP 行业实战](agents-mcp.md)
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -43,6 +48,7 @@
 - 2026-12-14：首期，同类宝库精选（上表）
 - 2026-12-15：Agents/MCP 板块上线，社区贡献 2 条收录
 - 2026-12-16：编程智能体横向对比板块上线，本周精选换期，社区贡献 1 条收录
+- 2026-12-17：AI 生图与视频板块上线（Sora 停用避坑），社区贡献 1 条收录
 
 <!-- AUTO-RADAR:START -->
 

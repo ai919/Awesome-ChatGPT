@@ -25,7 +25,7 @@
 | 🌱 新手，刚注册 | [🚀 新手 30 分钟上手](docs/getting-started.md)：订阅选档、模型怎么选、防假站避坑 |
 | 💼 办公党 / 写作者 | [🧭 按场景找方案](docs/scenarios.md) + [📖 Prompt 实战大全](docs/prompts.md) |
 | 💻 开发者 | [🛠️ OpenAI 开发与部署指南](docs/openai-dev-and-deploy.md) + 下方官方开源生态 |
-| 🎨 自媒体 / 生图视频 | [🧭 写作与自媒体决策表](docs/scenarios.md) + Prompt 模板库 |
+| 🎨 自媒体 / 生图视频 | [🎨 AI 生图与视频精选](docs/image-video.md) + [🧭 写作与自媒体决策表](docs/scenarios.md) |
 | 💰 想搞钱 / 薅羊毛 | [AI薅羊毛日报](https://hao.itis.chat) · [搞钱项目实证库](https://money.itis.chat) |
 | 🔭 追新的人 | [🔥 每日雷达 / 本周精选](docs/radar.md)：GitHub 热门 + X 热帖 + 官方动态 |
 
@@ -52,6 +52,7 @@
 - **成本控制**：API 后台设月度预算上限与告警，固定前缀用 Prompt Caching，简单任务用 mini 档——[部署指南](docs/openai-dev-and-deploy.md)
 
 ### 🎨 自媒体 / 生图视频精选
+- **🎨 [AI 生图与视频精选](docs/image-video.md)** — 官方生图、ComfyUI（约 152k 星）/ Fooocus（约 54k 星）开源生图、Wan2.2（约 20k 星）开源视频；⚠️ Sora 已于 2026-04-26 停用网页/App、9-24 停 API，「Sora 免费生成」均非官方（2026-12-17 核验）
 - **选题与改写**：[场景决策表](docs/scenarios.md) 写作区 + Prompt 模板库，先搜 [f/prompts.chat](https://github.com/f/prompts.chat)（180,014 星）再改
 - **中文模板**：[langgptai/wonderful-prompts](https://github.com/langgptai/wonderful-prompts)（6,397 星）场景化中文 Prompt 精选
 - **图像提示词**：[Image Prompt Generator](https://image-prompt-generator.com/) 免费多模型图像提示词生成器与提示词库（社区自荐，2026-12-15 核验站点可访问，未实测）
@@ -94,6 +95,7 @@
 - [✍🏻 Prompt 与 Context Engineering](docs/prompts.md)
 - [🧩 Agents / Skills / MCP 精选](docs/agents-mcp.md)
 - [💻 编程智能体横向对比](docs/coding-agents.md)
+- [🎨 AI 生图与视频精选](docs/image-video.md)
 - [💻 OpenAI 官方开源与开发生态](#-openai-官方开源与开发生态)
 - [🛠️ 客户端、网关与自托管](#️-客户端网关与自托管)
 - [🧩 浏览器插件与效率工具](#-浏览器插件与效率工具)
@@ -101,7 +103,7 @@
 - [🤔 常见问题（FAQ）](#-常见问题faq)
 - [🤝 参与贡献](#-参与贡献)
 
-> 🚧 建设中板块（按规划陆续上线）：AI 生图与视频 · X 与社区精选周汇总。欢迎在 Issue 里提你最想要的板块。
+> 🚧 建设中板块（按规划陆续上线）：X 与社区精选周汇总。欢迎在 Issue 里提你最想要的板块。
 
 ---
 

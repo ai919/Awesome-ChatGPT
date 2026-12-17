@@ -37,6 +37,8 @@
 
 - **[给网页 AI 的直接工具 SOP](https://github.com/Anagnoraxis/mcpx-web-local-guide/blob/main/prompts/direct-tools-sop.zh.md)** `🆓 免费` — 作者 Anagnoraxis 自荐并已披露利益相关（Issue #16）：ChatGPT 经 MCPX 连接本人 Windows 后，用单文件 marker 练习「先读版本、冲突停写、回读核对」的验收流程，模板 MIT。2026-12-16 核验链接可访问，未实测全流程；提示词本身不能授予权限，需先备好账号与本地连接器。
 
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** `🆓 免费` `MCP` — 作者自荐并已披露利益相关（Issue #17）：免鉴权 Remote MCP（`https://healthvietnam.com/mcp`）与 5 个可安装 `SKILL.md` 临床/检验/营养技能包，配套多语言医学科普目录与临床计算器（BMI/TDEE 用 WHO 亚太标准、eGFR 用 CKD-EPI 2021）。仓库 2 星、CC BY 4.0，2026-12-17 核验站点可访问，未实测 MCP 调用；内容仅供健康科普与信息查询，不替代医疗诊断或处方。
+
 ## 选型避坑
 
 1. 先用单 Agent + 工具跑通，再上多 Agent；多 Agent 的调试成本通常被低估。
