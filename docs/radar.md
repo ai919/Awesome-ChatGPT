@@ -52,7 +52,7 @@
 
 <!-- AUTO-RADAR:START -->
 
-## 🤖 自动雷达（2026-12-16 更新）
+## 🤖 自动雷达（2026-12-17 更新）
 
 本仓当前 **406 stars / 55 forks**（目标 1000 stars）。
 
@@ -60,20 +60,20 @@
 
 | 项目 | 星数 | 简介 |
 | :--- | :--- | :--- |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 29,357 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles… |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 13,934 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 12,479 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hol… |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 9,816 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion … |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 7,972 | Game-Anything: Play Games. Learn Anything |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,665 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries ch… |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 7,033 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a… |
-| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 5,792 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM tur… |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 3,991 | Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude… |
-| [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | 3,457 | KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternat… |
-| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 3,241 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspac… |
-| [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | 2,516 | Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claud… |
-| [sol1560/Captae](https://github.com/sol1560/Captae) | 2,484 | Local media downloader and library for macOS, Windows and Linux, with a browser extension … |
-| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 2,339 | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,… |
-| [PopostAI/popost](https://github.com/PopostAI/popost) | 2,057 | Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, includi… |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 30,473 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles… |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 21,623 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 10,249 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion … |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 8,115 | Game-Anything: Play Games. Learn Anything |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,688 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries ch… |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 7,081 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a… |
+| [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 5,843 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM tur… |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 4,002 | Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude… |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 3,719 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y… |
+| [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | 3,479 | KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternat… |
+| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 3,327 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspac… |
+| [PopostAI/popost](https://github.com/PopostAI/popost) | 3,116 | Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, includi… |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 2,904 | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,… |
+| [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | 2,567 | Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claud… |
+| [sol1560/Captae](https://github.com/sol1560/Captae) | 2,509 | Local media downloader and library for macOS, Windows and Linux, with a browser extension … |
 
 <!-- AUTO-RADAR:END -->
