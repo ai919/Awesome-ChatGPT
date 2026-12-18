@@ -27,6 +27,10 @@
 - **[Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo)** `🔓 开源` `💻 本地` — 约 13k 星。腾讯混元开源视频模型，适合研究与二次开发。
 - **[Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video)** `🔓 开源` `💻 本地` — 约 12k 星。主打生成速度的开源视频模型，适合快速出草稿再精修。
 
+## 🎞️ Agent 驱动的视频编辑（HTML 出片，未实测）
+
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `🔓 开源` — 109,675 星（2026-12-18 核验），Apache-2.0。HeyGen 开源 AI 视频编辑器：写 HTML/CSS/JS 渲染确定性 MP4，可用自己的素材改片，也可让 Codex / Claude Code 通过 Skills 驱动出片；与 Wan2.2 一类「模型生成画面」不同，它是「代码排版出片」，适合口播字幕、产品演示、数据动画等可模板化视频。云端 Studio 有免费档（以官网为准）。
+
 ## 选型避坑
 
 1. 先分清需求：偶尔配图用 ChatGPT 官方生图就够，别一上来装本地全家桶；要批量、可控、离线才上 ComfyUI 一类。

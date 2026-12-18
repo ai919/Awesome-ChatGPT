@@ -30,6 +30,10 @@
 
 - **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** `🔓 开源` — 95,625 星（2026-12-16 核验）。AI 驱动开发平台，可自托管，让 Agent 在隔离环境里自主改代码、跑测试；适合想把整活外包给 Agent 又要可控的团队。
 
+## 🐋 编排层（多 Agent 舰队，2026-12-18 新增）
+
+- **[stablyai/orca](https://github.com/stablyai/orca)** `🔓 开源` — 192,186 星（2026-12-18 核验），MIT。不是又一个编程 Agent，而是坐在 Codex / Claude Code 等终端 Agent 之上的编排层：用你自己的订阅并行跑多个 Agent，各自独立 worktree，桌面/手机/远程三端遥控，可从 Slack/Linear/GitHub 派活并回收 PR；适合已经重度用终端 Agent、想把单兵变舰队的人。未实测，接入前先看其权限与遥测说明。
+
 ## 怎么选（一句话版）
 
 - 已有 ChatGPT 订阅 → 先 [Codex](https://github.com/openai/codex)；已有 Claude 订阅 → 先 [Claude Code](https://github.com/anthropics/claude-code)，别重复付费。

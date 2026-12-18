@@ -12,7 +12,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 
-[🌐 AI 导航站 itis.chat](https://itis.chat) · [🔥 每日雷达](docs/radar.md) · [🚀 新手上手](docs/getting-started.md) · [🧭 按场景找方案](docs/scenarios.md) · [📖 Prompt 大全](docs/prompts.md)
+[🌐 AI 导航站 itis.chat](https://itis.chat) · [🔥 每日雷达](docs/radar.md) · [🚀 新手上手](docs/getting-started.md) · [🧭 按场景找方案](docs/scenarios.md) · [📖 Prompt 大全](docs/prompts.md) · [🇬🇧 English](README.en.md)
 
 </div>
 
@@ -69,17 +69,17 @@
 - **[ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts)**（9,458 星）— LLM 与 Agent 的提示词/框架/论文精选
 - **官方动态源**：[OpenAI 博客](https://openai.com/news/) · [开发者文档](https://platform.openai.com/docs) · [服务状态](https://status.openai.com/)
 
-## 🔥 本周精选（2026-12-16）
+## 🔥 本周精选（2026-12-18）
 
-本期主题：编程智能体怎么选——新板块 [💻 编程智能体横向对比](docs/coding-agents.md) 上线，完整对比表与选型建议见该页（星数 2026-12-16 核验，未实测）：
+本期主题：官方新旗舰 + Agent 舰队——GPT-6.3 Astra 与 Skydive 先后发布，开源侧「多 Agent 编排」和「HTML 出视频」两个项目一周涨星最猛（星数 2026-12-18 核验，未实测）：
 
-- ⭐️⭐️⭐️ **[anomalyco/opencode](https://github.com/anomalyco/opencode)**（233,372 星）— 开源终端编程 Agent，多模型自由切换
-- ⭐️⭐️⭐️ **[anthropics/claude-code](https://github.com/anthropics/claude-code)**（159,402 星）— Anthropic 官方终端 Agent
-- ⭐️⭐️⭐️ **[openai/codex](https://github.com/openai/codex)**（138,679 星）— OpenAI 官方终端 Agent，ChatGPT 订阅用户优先
-- ⭐️⭐️ **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)**（110,012 星）— Google 官方开源终端 Agent
-- ⭐️⭐️ **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)**（95,625 星）— 可自托管的自治开发平台
+- ⭐️⭐️⭐️ **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** `☁️ 官方` — 2026-12-11 发布的新旗舰：原生音视频理解、Persistent 长时推理模式，Plus/Pro/Business 用量为上一代 3 倍，API 价格不变（$8/$40 每百万 Token，以官网为准）
+- ⭐️⭐️⭐️ **Skydive（ChatGPT Mac 版）** `☁️ 官方` — 2026-12-14 发布：实时看屏 + 语音指挥操作 Mac，Pro（欧英瑞除外）与 Business Premium 先行，与 ChatGPT/Codex 共用额度，见 [OpenAI 产品更新](https://openai.com/news/product-releases/)
+- ⭐️⭐️⭐️ **[stablyai/orca](https://github.com/stablyai/orca)**（192,186 星，MIT）— 用你自己的 Codex/Claude Code 订阅跑一支 Agent 舰队：并行 worktree、手机遥控、Slack 派活，已收进 [编程智能体对比](docs/coding-agents.md)
+- ⭐️⭐️ **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**（109,675 星，Apache-2.0）— HeyGen 开源 AI 视频编辑器：写 HTML 渲染 MP4，可让 Codex/Claude Code 改视频，已收进 [生图与视频精选](docs/image-video.md)
+- ⭐️⭐️ **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)**（26,355 星，MIT）— Skydive 的开源平替：语音+看屏操作 Mac，可接任意模型，12-15 建仓三天冲上自动雷达；新项目未实测，授权屏幕/辅助功能权限前先看其安全说明
 
-上期（2026-12-14 同类宝库精选）已归档至 [docs/radar.md](docs/radar.md)。
+上期（2026-12-16 编程智能体精选）与更早各期已归档至 [docs/radar.md](docs/radar.md)。
 
 > 📌 **更新机制**：每日自动收集候选（GitHub AI 热门、X 实战热帖、OpenAI 官方动态），每周人工精选进雷达，每月大更新一期。条目标注核验日期，实测/未实测分开写。
 

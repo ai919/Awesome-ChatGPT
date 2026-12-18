@@ -38,6 +38,14 @@
 - **[AI 生图与视频精选](image-video.md)** — 新板块上线：官方生图、ComfyUI（约 152k 星）/ Fooocus（约 54k 星）等开源生图、Wan2.2（约 20k 星）等开源视频；重点避坑：Sora 网页/App 已于 2026-04-26 停用、API 已于 2026-09-24 停用（据 OpenAI 帮助中心停用说明复核），市面「Sora 免费生成/账号」均非官方
 - **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — 社区自荐（Issue #17，利益相关已披露）：免鉴权医学科普 Remote MCP 与 5 个临床/检验/营养 SKILL.md，2 星、CC BY 4.0；2026-12-17 核验站点可访问，未实测 MCP 调用，已收进 [Agents / MCP 行业实战](agents-mcp.md)
 
+## 每日候选（2026-12-18 人工核验）
+
+- **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** `☁️ 官方动态` — 2026-12-11 发布：新旗舰模型，原生音频/视频理解、Persistent 长时推理（Codex 与 Responses API），Plus/Pro/Business 用量为 GPT-6.2 Astra 的 3 倍，API 价格不变（输入 $8 / 缓存 $0.40 / 输出 $40 每百万 Token，以官网为准）；已进 README 本周精选
+- **Skydive（ChatGPT Mac 版）** `☁️ 官方动态` — 2026-12-14 发布（见 [OpenAI 产品更新页](https://openai.com/news/product-releases/)）：实时视频看屏替代截图循环，语音/打字指挥操作 Mac，官方称反应速度为旧 computer use 的 17–26 倍（官方自测，未独立复现）；Pro（EEA/英国/瑞士除外）与 Business Premium 先行，与 ChatGPT/Codex 共用周额度
+- **[stablyai/orca](https://github.com/stablyai/orca)**（192,186 星，MIT，2026-12-18 核验）— 本周 GitHub 涨星最猛的 Agent 编排层：用自己的 Codex/Claude Code 等订阅跑并行 Agent 舰队，桌面/手机/远程三端；未实测，已收进 [编程智能体横向对比](coding-agents.md) 新增「编排层」一节
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**（109,675 星，Apache-2.0，2026-12-18 核验）— HeyGen 开源 AI 视频编辑器：HTML/CSS/JS 渲染确定性 MP4，可由 Codex/Claude Code 用 Skills 驱动改片；未实测，已收进 [AI 生图与视频精选](image-video.md)
+- **walidboulanouar/freefall**（26,355 星，MIT，2026-12-18 核验；链接见下方自动雷达区）— Skydive 开源平替，12-15 建仓、语音+看屏操作 Mac、可接任意模型（含用 Codex 登录走 ChatGPT 订阅）；项目极新、未实测，授予屏幕录制与辅助功能权限前务必先读其安全说明，只作候选观察
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -49,6 +57,7 @@
 - 2026-12-15：Agents/MCP 板块上线，社区贡献 2 条收录
 - 2026-12-16：编程智能体横向对比板块上线，本周精选换期，社区贡献 1 条收录
 - 2026-12-17：AI 生图与视频板块上线（Sora 停用避坑），社区贡献 1 条收录
+- 2026-12-18：本周精选换期（GPT-6.3 Astra / Skydive / Orca / HyperFrames / Freefall），英文 README 上线，Orca 与 HyperFrames 分别收进编程智能体与生图视频板块
 
 <!-- AUTO-RADAR:START -->
 
