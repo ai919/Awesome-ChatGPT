@@ -49,6 +49,7 @@
 - **[openai-python](https://github.com/openai/openai-python)** — 官方 SDK，优先 Responses API 与结构化输出，少用正则解析
 - **💻 [编程智能体横向对比](docs/coding-agents.md)** — 终端型 opencode（233,372 星）/ Claude Code（159,402）/ Codex（138,679），IDE 型 Cline（72,196），平台型 OpenHands（95,625），附一句话选型（2026-12-16 核验）
 - **🧩 [Agents / Skills / MCP 精选](docs/agents-mcp.md)** — OpenAI Agents SDK（31,250 星）、MCP 官方 Servers（92,875 星）、Skills 与编程智能体选型（2026-12-15 核验）
+- ⚠️ **自助微调已停用**：2026-12-15 起不能新建/重训，gpt-4o/4.1 系 ft: 模型 **2027-01-14** 随基础模型停用，官方替代 gpt-6-luna——[迁移说明见雷达](docs/radar.md)（2026-12-19 核验）
 - **成本控制**：API 后台设月度预算上限与告警，固定前缀用 Prompt Caching，简单任务用 mini 档——[部署指南](docs/openai-dev-and-deploy.md)
 
 ### 🎨 自媒体 / 生图视频精选
@@ -69,7 +70,7 @@
 - **[ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts)**（9,458 星）— LLM 与 Agent 的提示词/框架/论文精选
 - **官方动态源**：[OpenAI 博客](https://openai.com/news/) · [开发者文档](https://platform.openai.com/docs) · [服务状态](https://status.openai.com/)
 
-## 🔥 本周精选（2026-12-18）
+## 🔥 本周精选（2026-12-18，12-19 增补）
 
 本期主题：官方新旗舰 + Agent 舰队——GPT-6.3 Astra 与 Skydive 先后发布，开源侧「多 Agent 编排」和「HTML 出视频」两个项目一周涨星最猛（星数 2026-12-18 核验，未实测）：
 
@@ -78,6 +79,8 @@
 - ⭐️⭐️⭐️ **[stablyai/orca](https://github.com/stablyai/orca)**（192,186 星，MIT）— 用你自己的 Codex/Claude Code 订阅跑一支 Agent 舰队：并行 worktree、手机遥控、Slack 派活，已收进 [编程智能体对比](docs/coding-agents.md)
 - ⭐️⭐️ **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**（109,675 星，Apache-2.0）— HeyGen 开源 AI 视频编辑器：写 HTML 渲染 MP4，可让 Codex/Claude Code 改视频，已收进 [生图与视频精选](docs/image-video.md)
 - ⭐️⭐️ **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)**（26,355 星，MIT）— Skydive 的开源平替：语音+看屏操作 Mac，可接任意模型，12-15 建仓三天冲上自动雷达；新项目未实测，授权屏幕/辅助功能权限前先看其安全说明
+
+- ⚠️ **自助微调停用（12-19 增补）** — 还在跑 ft: 模型的团队注意 2027-01-14 硬截止，盘点与迁移路径见 [每日雷达](docs/radar.md)
 
 上期（2026-12-16 编程智能体精选）与更早各期已归档至 [docs/radar.md](docs/radar.md)。
 
@@ -114,7 +117,7 @@
 | 产品 / 平台 | 官方地址 | 标签 | 核心定位 |
 | :--- | :--- | :--- | :--- |
 | **ChatGPT Web** | [chatgpt.com](https://chatgpt.com/) | `☁️ 官方` `🆓 免费额度` | 主站：对话、Canvas、Deep Research、Projects、语音与图像 |
-| **OpenAI Platform** | [platform.openai.com](https://platform.openai.com/docs) | `☁️ 官方` `🔌 API` | 开发者控制台、API 文档、用量与微调管理 |
+| **OpenAI Platform** | [platform.openai.com](https://platform.openai.com/docs) | `☁️ 官方` `🔌 API` | 开发者控制台、API 文档与用量管理（⚠️ 自助微调已于 2026-12-15 停用） |
 | **OpenAI Playground** | [platform.openai.com/playground](https://platform.openai.com/playground) | `☁️ 官方` `🔌 API` | 提示词与参数调试工作台 |
 | **OpenAI Status** | [status.openai.com](https://status.openai.com/) | `☁️ 官方` | 服务可用性与故障状态 |
 | **OpenAI Cookbook** | [cookbook.openai.com](https://cookbook.openai.com/) | `🔓 开源` `🔌 API` | 官方代码食谱：函数调用、结构化输出、RAG、Agent |

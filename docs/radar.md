@@ -46,6 +46,15 @@
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**（109,675 星，Apache-2.0，2026-12-18 核验）— HeyGen 开源 AI 视频编辑器：HTML/CSS/JS 渲染确定性 MP4，可由 Codex/Claude Code 用 Skills 驱动改片；未实测，已收进 [AI 生图与视频精选](image-video.md)
 - **walidboulanouar/freefall**（26,355 星，MIT，2026-12-18 核验；链接见下方自动雷达区）— Skydive 开源平替，12-15 建仓、语音+看屏操作 Mac、可接任意模型（含用 Codex 登录走 ChatGPT 订阅）；项目极新、未实测，授予屏幕录制与辅助功能权限前务必先读其安全说明，只作候选观察
 
+## 每日候选（2026-12-19 人工核验）
+
+- ⚠️ **OpenAI 自助微调已停用** `☁️ 官方动态` — 2026-12-15 起自助 Fine-tuning API 与控制台 Fine-tuning 页关闭（比原定 2027-01-06 提前），不能再新建/重训；已训模型可继续推理，但随基础模型一起停：gpt-4o / gpt-4o-mini / gpt-4.1 / gpt-4.1-mini 的微调版 **2027-01-14** 停用，官方替代为 gpt-6-luna（基础模型、不可微调）。还在用 ft: 模型的团队请尽快盘点并迁移，详见 [OpenAI Deprecations](https://developers.openai.com/api/docs/deprecations)（2026-12-19 核验可访问）
+- **wrong-nebula/sculta**（链接见下方自动雷达区）（32,367 星，GPL-3.0，2026-12-19 核验）— 1.2 MB 纯 Rust 3D 建模引擎，专为 AI Agent 设计；12-02 建仓两周冲上自动雷达榜首，未实测，先入候选观察
+- **saadkamal/opensky**（链接见下方自动雷达区）（5,721 星，MIT，2026-12-19 核验）— 又一个 Skydive 开源平替，覆盖 macOS/Windows/Linux（Freefall 只做 Mac）；12-14 建仓、项目极新，未实测，授权屏幕/辅助功能权限前先读安全说明
+- **HKUDS/Game-Anything**（链接见下方自动雷达区）（8,398 星，MIT，2026-12-19 核验）— 港大数据智能实验室出品，「玩游戏学任何东西」的 Agent 游戏学习框架；未实测
+- **nexu-io/opengame**（链接见下方自动雷达区）（7,207 星，Apache-2.0，2026-12-19 核验）— 面向 20+ 编程 Agent 的 Unity/Unreal 游戏开发 Agent；宣传语含收益暗示、未见实证，只作工具候选、不作搞钱背书，未实测
+- **[Codex 实战教程（中文三卷）](https://bosenc96-max.github.io/bosen-morning-briefing/tutorial-codex.html)** — 2026-12-09 发布的中文 Codex 手册：入门跟做/派活进阶/全手册查阅，产品事实附官方来源；2026-12-19 核验可访问，未逐章实测
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -58,6 +67,7 @@
 - 2026-12-16：编程智能体横向对比板块上线，本周精选换期，社区贡献 1 条收录
 - 2026-12-17：AI 生图与视频板块上线（Sora 停用避坑），社区贡献 1 条收录
 - 2026-12-18：本周精选换期（GPT-6.3 Astra / Skydive / Orca / HyperFrames / Freefall），英文 README 上线，Orca 与 HyperFrames 分别收进编程智能体与生图视频板块
+- 2026-12-19：自助微调停用避坑（ft: 模型 2027-01-14 截止）进雷达与 README，自动雷达新晋项目人工核验 4 条（sculta/opensky/Game-Anything/opengame），中文 Codex 三卷教程收录
 
 <!-- AUTO-RADAR:START -->
 
