@@ -34,6 +34,10 @@
 
 - **[stablyai/orca](https://github.com/stablyai/orca)** `🔓 开源` — 192,186 星（2026-12-18 核验），MIT。不是又一个编程 Agent，而是坐在 Codex / Claude Code 等终端 Agent 之上的编排层：用你自己的订阅并行跑多个 Agent，各自独立 worktree，桌面/手机/远程三端遥控，可从 Slack/Linear/GitHub 派活并回收 PR；适合已经重度用终端 Agent、想把单兵变舰队的人。未实测，接入前先看其权限与遥测说明。
 
+## 🌱 社区新项目观察（星数低、未实测）
+
+- **[Piⁿ（Pi-n）](https://github.com/zhexusun10/Pi-n)** `🔓 开源` — 3 星（2026-12-20 核验），MIT，社区自荐（Issue #19，利益相关已披露）。基于 Pi 的本地优先桌面编程工作台（macOS/Windows 原生，Linux 浏览器包），Direct 单 agent / Compile 多 agent 编排，模型服务需自行连接（支持 Codex OAuth 登录）。作者自测同一仓库首轮 `Hi` 上下文 Piⁿ Direct 1.17k vs Codex 18k tokens——**作者自测、未经独立复现**，不能据此推算完整任务费用；项目极新，先观察维护持续性。
+
 ## 怎么选（一句话版）
 
 - 已有 ChatGPT 订阅 → 先 [Codex](https://github.com/openai/codex)；已有 Claude 订阅 → 先 [Claude Code](https://github.com/anthropics/claude-code)，别重复付费。

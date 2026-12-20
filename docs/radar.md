@@ -55,6 +55,13 @@
 - **nexu-io/opengame**（链接见下方自动雷达区）（7,207 星，Apache-2.0，2026-12-19 核验）— 面向 20+ 编程 Agent 的 Unity/Unreal 游戏开发 Agent；宣传语含收益暗示、未见实证，只作工具候选、不作搞钱背书，未实测
 - **[Codex 实战教程（中文三卷）](https://bosenc96-max.github.io/bosen-morning-briefing/tutorial-codex.html)** — 2026-12-09 发布的中文 Codex 手册：入门跟做/派活进阶/全手册查阅，产品事实附官方来源；2026-12-19 核验可访问，未逐章实测
 
+## 每日候选（2026-12-20 人工核验）
+
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** `🔓 开源` `☁️ 自托管` — 社区自荐（Issue #18，利益相关已披露）：MIT 自托管 AI API 网关（Go + React），OpenAI/Anthropic 双协议、多上游密钥池故障转移、预付余额与限流，Docker 部署；39 星（2026-12-20 核验），未实测，已收进 README「客户端、网关与自托管」。提醒：对外售卖额度前须确认上游服务条款与当地规则，本仓只收录工具本身、不为转售背书
+- **[Piⁿ（Pi-n）](https://github.com/zhexusun10/Pi-n)** `🔓 开源` — 社区自荐（Issue #19，利益相关已披露）：基于 Pi 的本地优先桌面编程工作台，MIT、3 星（2026-12-20 核验），活跃度高但项目极新；作者自测首轮上下文 Piⁿ Direct 1.17k vs Codex 18k tokens（未经独立复现，不能据此推算完整任务费用），已收进 [编程智能体横向对比](coding-agents.md) 社区观察
+- **lymvista/DeskDive**（链接见下方自动雷达区）（4,043 星，MIT OR Apache-2.0，2026-12-20 核验）— 又一个 Skydive 开源平替：约 10–14 MB Rust 单文件、三平台、任意模型 + MCP 接入编程 Agent；12-15 建仓、未实测，授权屏幕/辅助功能权限前先读其安全说明
+- **erkamyaman/sleepytoken**（链接见下方自动雷达区）（2,279 星，MIT，2026-12-20 核验）— 把订阅窗口里没用完的额度在夜间跑掉：读笔记与 Agent 会话挑想法，让 Codex/Claude Code 等通宵并行干活、早上出报告；12-08 建仓、未实测，注意它会真实消耗你的订阅额度、付费超额务必先关
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -68,6 +75,7 @@
 - 2026-12-17：AI 生图与视频板块上线（Sora 停用避坑），社区贡献 1 条收录
 - 2026-12-18：本周精选换期（GPT-6.3 Astra / Skydive / Orca / HyperFrames / Freefall），英文 README 上线，Orca 与 HyperFrames 分别收进编程智能体与生图视频板块
 - 2026-12-19：自助微调停用避坑（ft: 模型 2027-01-14 截止）进雷达与 README，自动雷达新晋项目人工核验 4 条（sculta/opensky/Game-Anything/opengame），中文 Codex 三卷教程收录
+- 2026-12-20：社区自荐 2 条收录（ai-panel 进网关清单、Piⁿ 进编程智能体社区观察），自动雷达新晋 DeskDive/sleepytoken 人工核验
 
 <!-- AUTO-RADAR:START -->
 
