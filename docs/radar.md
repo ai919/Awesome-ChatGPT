@@ -62,6 +62,14 @@
 - **lymvista/DeskDive**（链接见下方自动雷达区）（4,043 星，MIT OR Apache-2.0，2026-12-20 核验）— 又一个 Skydive 开源平替：约 10–14 MB Rust 单文件、三平台、任意模型 + MCP 接入编程 Agent；12-15 建仓、未实测，授权屏幕/辅助功能权限前先读其安全说明
 - **erkamyaman/sleepytoken**（链接见下方自动雷达区）（2,279 星，MIT，2026-12-20 核验）— 把订阅窗口里没用完的额度在夜间跑掉：读笔记与 Agent 会话挑想法，让 Codex/Claude Code 等通宵并行干活、早上出报告；12-08 建仓、未实测，注意它会真实消耗你的订阅额度、付费超额务必先关
 
+## 每日候选（2026-12-21 人工核验）
+
+- **[ReMynd](https://remyndai.com)** — 社区自荐（PR #20，作者已披露）：macOS 本地照相记忆桌面应用，捕获活动窗口并本地语音转录，供 Codex / Claude Code 等 MCP Agent 调用，作者称数据默认存本地、云端 AI 走零留存接口；2026-12-21 核验站点可访问，未实测，已按本仓格式收进 README「浏览器插件与效率工具」（原 PR 格式与核验标注不全，由维护者改写收录）。提醒：屏幕捕获类工具启用前先读隐私说明
+- **[品牌 AI Studio 海报工作流](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)** — 社区自荐（Issue #21，Ace Data Cloud 团队已披露）：GPT Image 编辑接口的中文实操教程，含菜单海报验收流程；2026-12-21 核验链接可访问，未实测其接口与计费，已收进 [AI 生图与视频精选](image-video.md) 社区实操
+- **doorlessai/explainer-video**（链接见下方自动雷达区）（4,472 星，MIT，2026-12-21 核验）— 用纯 Three.js/Canvas 代码复刻 100+ 热门 YouTube 讲解视频风格的 Skill，可供 Codex / Claude Code 驱动，宣称零 AI 视频生成成本（作者自述，未实测）；12-06 建仓、更新活跃，先入候选观察
+- **EL4CTEO/fast-anything**（链接见下方自动雷达区）（8,078 星，Apache-2.0，2026-12-21 核验）— 给编程 Agent 的性能优化工具：找慢点、在隔离副本试修复并给出省时与内存代价证据，含 CLI/MCP/插件形态；未实测，先入候选观察
+- **clipy-recorder/clipy**（链接见下方自动雷达区）（4,361 星，Apache-2.0，2026-12-21 核验）— AI 原生开源录屏：录屏+口述后把转录、关键时刻与截图交给 Codex / Claude Code 等 Agent；未实测，录屏内容含敏感信息时注意本地存储与分享范围
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -76,6 +84,7 @@
 - 2026-12-18：本周精选换期（GPT-6.3 Astra / Skydive / Orca / HyperFrames / Freefall），英文 README 上线，Orca 与 HyperFrames 分别收进编程智能体与生图视频板块
 - 2026-12-19：自助微调停用避坑（ft: 模型 2027-01-14 截止）进雷达与 README，自动雷达新晋项目人工核验 4 条（sculta/opensky/Game-Anything/opengame），中文 Codex 三卷教程收录
 - 2026-12-20：社区自荐 2 条收录（ai-panel 进网关清单、Piⁿ 进编程智能体社区观察），自动雷达新晋 DeskDive/sleepytoken 人工核验
+- 2026-12-21：社区自荐 2 条收录（ReMynd 进效率工具、AceDataCloud 海报工作流进生图视频），自动雷达新晋 explainer-video/fast-anything/clipy 人工核验；X 精选因 trending 只有体育话题继续顺延
 
 <!-- AUTO-RADAR:START -->
 

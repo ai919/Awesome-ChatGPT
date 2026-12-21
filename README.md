@@ -178,6 +178,7 @@ npm install -g @openai/codex      # Codex CLI 终端编程助手
 | **ChatGPT Exporter** | [github.com/pionxzh/chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | 对话导出 Markdown/JSON/HTML |
 | **ChatGPT for Google** | [github.com/wong2/chatgpt-google-extension](https://github.com/wong2/chatgpt-google-extension) | 搜索结果页旁展示 ChatGPT 回答（12,989 星，2026-12-14 核验） |
 | **ChatHub** | [github.com/chathub-dev/chathub](https://github.com/chathub-dev/chathub) | 侧边栏唤起与对比回答（10,665 星，2026-12-14 核验） |
+| **ReMynd** | [remyndai.com](https://remyndai.com) | macOS 本地照相记忆桌面应用：捕获活动窗口+本地语音转录，供 Codex 等 MCP Agent 调用（社区自荐已披露，2026-12-21 核验站点可访问，未实测；涉及屏幕捕获，启用前先看其隐私说明） |
 
 ## 📚 学习路径与经典论文
 

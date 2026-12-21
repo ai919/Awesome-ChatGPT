@@ -37,3 +37,7 @@
 2. 本地生图/视频先看显存：视频模型普遍吃显存，跑不动时优先云端服务或更小的模型档位，别盲目下载几十 GB 权重。
 3. 模型权重只从官方仓库/Hugging Face 官方页下载，来路不明的「整合包」有捆绑与后门风险。
 4. 商用前核许可证：开源工具与模型权重许可证不同，逐个看仓库 LICENSE，别默认可商用。
+
+## 🧾 社区实操教程（未实测）
+
+- **[品牌 AI Studio 海报工作流（中文实操）](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)** `🔌 API` — 社区自荐（Issue #21，Ace Data Cloud 团队已披露）：把 GPT Image 编辑接口做成可交付海报服务的中文教程，含菜单海报验收与试用流程（示例为教学虚构）；配套[图像编辑接口及参数](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/guides/openai/openai_images_edits.mdx)。2026-12-21 核验两链接可访问，未实测其接口与计费；接入第三方网关前先核上游条款与数据去向。
