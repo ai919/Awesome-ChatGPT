@@ -88,7 +88,7 @@
 
 <!-- AUTO-RADAR:START -->
 
-## 🤖 自动雷达（2026-12-20 更新）
+## 🤖 自动雷达（2026-12-21 更新）
 
 本仓当前 **406 stars / 56 forks**（目标 1000 stars）。
 
@@ -96,20 +96,20 @@
 
 | 项目 | 星数 | 简介 |
 | :--- | :--- | :--- |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 34,575 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 33,405 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles… |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 10,903 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion … |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 8,598 | Game-Anything: Play Games. Learn Anything |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 7,981 | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and… |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 7,289 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a… |
-| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 6,325 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y… |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 4,296 | Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude… |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 4,148 | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms… |
-| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 4,052 | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,… |
-| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 3,779 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspac… |
-| [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | 3,540 | KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternat… |
-| [sol1560/Captae](https://github.com/sol1560/Captae) | 2,561 | Local media downloader and library for macOS, Windows and Linux, with a browser extension … |
-| [future-agi/omega](https://github.com/future-agi/omega) | 2,332 | Next-generation open-source framework for long-running, self-improving autonomous AI agent… |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 2,287 | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje… |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 37,130 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 34,569 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles… |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 11,090 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion … |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 8,764 | Game-Anything: Play Games. Learn Anything |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 7,353 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a… |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 6,796 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y… |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 4,678 | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms… |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 4,648 | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,… |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 4,392 | Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude… |
+| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 3,901 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspac… |
+| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 2,586 | 3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. |
+| [sol1560/Captae](https://github.com/sol1560/Captae) | 2,568 | Local media downloader and library for macOS, Windows and Linux, with a browser extension … |
+| [future-agi/omega](https://github.com/future-agi/omega) | 2,539 | Next-generation open-source framework for long-running, self-improving autonomous AI agent… |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 2,378 | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje… |
+| [stencil-hq/tern](https://github.com/stencil-hq/tern) | 2,093 | ⌥ Terminal with the workspace wired in. Built by Stencil Labs. |
 
 <!-- AUTO-RADAR:END -->
