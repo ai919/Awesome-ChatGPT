@@ -70,7 +70,12 @@ def main():
     lines += ["近 30 天新晋高星 AI 项目（GitHub Actions 每日自动抓取，人工精选见上方本周精选）：", "",
               "| 项目 | 星数 | 简介 |", "| :--- | :--- | :--- |"]
     for it in items:
-        lines.append(f"| [{it['full_name']}]({it['html_url']}) | {it['stargazers_count']:,} | {clean(it.get('description'))} |")
+        home = (it.get("homepage") or "").strip()
+        # 仓库 homepage 元数据若为合法 http(s) 链接且非 GitHub 本站，附官网入口（Issue #22 建议）
+        home_link = ""
+        if re.match(r"^https?://[^\s|()]+$", home) and "github.com" not in home:
+            home_link = f" · [官网]({home})"
+        lines.append(f"| [{it['full_name']}]({it['html_url']}){home_link} | {it['stargazers_count']:,} | {clean(it.get('description'))} |")
     lines += ["", END]
     block = "\n".join(lines)
 

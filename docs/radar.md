@@ -70,6 +70,13 @@
 - **EL4CTEO/fast-anything**（链接见下方自动雷达区）（8,078 星，Apache-2.0，2026-12-21 核验）— 给编程 Agent 的性能优化工具：找慢点、在隔离副本试修复并给出省时与内存代价证据，含 CLI/MCP/插件形态；未实测，先入候选观察
 - **clipy-recorder/clipy**（链接见下方自动雷达区）（4,361 星，Apache-2.0，2026-12-21 核验）— AI 原生开源录屏：录屏+口述后把转录、关键时刻与截图交给 Codex / Claude Code 等 Agent；未实测，录屏内容含敏感信息时注意本地存储与分享范围
 
+## 每日候选（2026-12-22 人工核验）
+
+- **gary23w/f-ck_data_brokers**（源码链接见下方自动雷达区）· [官网](https://databrokers.dev/) — 社区建议（Issue #22，维护者已披露）：免费开源 Python 脚本，向数据经纪商发送退出与删除请求；11,090 星（2026-12-21 自动雷达），2026-12-22 核验官网可访问，未实测删除流程。自动雷达脚本已升级：今后自动区会从仓库 homepage 元数据附「官网」链接
+- **future-agi/omega**（链接见下方自动雷达区）· [官网](https://futureagi.com)（2,662 星，Apache-2.0，2026-12-22 核验）— 面向长时运行、自改进的自主 Agent 与 Agent 团队的开源框架；12-10 建仓、未实测，先入候选观察
+- **stencil-hq/tern**（链接见下方自动雷达区）· [官网](https://stencil.so/tern)（2,569 星，MIT，2026-12-22 核验）— 把工作区接进终端的工具（Stencil Labs）；12-08 建仓、未实测，先入候选观察
+- **sol1560/Captae**（链接见下方自动雷达区）（2,577 星，AGPL-3.0，2026-12-22 核验）— 三平台本地媒体下载与媒体库，带浏览器扩展与 MCP 服务，可供 Agent 调用；未实测，下载内容请注意版权与平台条款
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -85,6 +92,7 @@
 - 2026-12-19：自助微调停用避坑（ft: 模型 2027-01-14 截止）进雷达与 README，自动雷达新晋项目人工核验 4 条（sculta/opensky/Game-Anything/opengame），中文 Codex 三卷教程收录
 - 2026-12-20：社区自荐 2 条收录（ai-panel 进网关清单、Piⁿ 进编程智能体社区观察），自动雷达新晋 DeskDive/sleepytoken 人工核验
 - 2026-12-21：社区自荐 2 条收录（ReMynd 进效率工具、AceDataCloud 海报工作流进生图视频），自动雷达新晋 explainer-video/fast-anything/clipy 人工核验；X 精选因 trending 只有体育话题继续顺延
+- 2026-12-22：Issue #22 采纳——自动雷达脚本新增 homepage「官网」链接，f-ck_data_brokers 补官网进人工候选；自动雷达新晋 omega/tern/Captae 人工核验
 
 <!-- AUTO-RADAR:START -->
 
