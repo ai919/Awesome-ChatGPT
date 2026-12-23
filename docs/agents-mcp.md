@@ -39,6 +39,8 @@
 
 - **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** `🆓 免费` `MCP` — 作者自荐并已披露利益相关（Issue #17）：免鉴权 Remote MCP（`https://healthvietnam.com/mcp`）与 5 个可安装 `SKILL.md` 临床/检验/营养技能包，配套多语言医学科普目录与临床计算器（BMI/TDEE 用 WHO 亚太标准、eGFR 用 CKD-EPI 2021）。仓库 2 星、CC BY 4.0，2026-12-17 核验站点可访问，未实测 MCP 调用；内容仅供健康科普与信息查询，不替代医疗诊断或处方。
 
+- **[Offhand AI](https://offhandapp.com/mcp)** `MCP` — Offhand AI 团队自荐并已披露利益相关（PR #24）：免费 Remote MCP 团队协作平台，可在 ChatGPT、Claude、Codex、Gemini、Muse 之间交接任务，支持状态跟踪、交付物回传与文件附件；官方说明为三件套任务工具（list_todos / add_task / update_task）加 OAuth 授权。2026-12-23 核验页面可访问，未实测交接流程；接入前先确认每个智能体的授权范围，断开即撤销访问。
+
 ## 选型避坑
 
 1. 先用单 Agent + 工具跑通，再上多 Agent；多 Agent 的调试成本通常被低估。

@@ -77,6 +77,14 @@
 - **stencil-hq/tern**（链接见下方自动雷达区）· [官网](https://stencil.so/tern)（2,569 星，MIT，2026-12-22 核验）— 把工作区接进终端的工具（Stencil Labs）；12-08 建仓、未实测，先入候选观察
 - **sol1560/Captae**（链接见下方自动雷达区）（2,577 星，AGPL-3.0，2026-12-22 核验）— 三平台本地媒体下载与媒体库，带浏览器扩展与 MCP 服务，可供 Agent 调用；未实测，下载内容请注意版权与平台条款
 
+## 每日候选（2026-12-23 人工核验）
+
+- **[GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/)** `☁️ 官方动态` — 2026-12-18 发布：全双工视频语音模型，ChatGPT 能同时听、说、看（实时视频 + 手机屏幕共享），Plus/Pro/Business/Enterprise 在 iOS/Android 可用并成为默认语音模型，Free/Go 用轻量版 GPT-Live-1.2 Quip；新增 15 个声音（共 41 个、11 种语言，含普通话），API 同步开放全双工视频与 `speech_eagerness` 参数。官方提醒实时视频仍可能误读小字/漏步，重要信息请复核（2026-12-23 核验官方原文）
+- **[Offhand AI](https://offhandapp.com/mcp)** `MCP` — 社区自荐（PR #24，团队成员已披露利益相关）：免费 Remote MCP 团队协作平台，让 ChatGPT、Claude、Codex、Gemini、Muse 等智能体互相交接任务、跟踪状态并回传交付物；2026-12-23 核验页面可访问（200）且与官方 MCP 说明一致，未实测交接流程，已收进 [Agents / MCP 行业实战](agents-mcp.md)
+- **mrnote-ai/MRNote**（链接见下方自动雷达区）· [官网](https://mr-note.com)（4,082 星，AGPL-3.0，2026-12-23 核验）— 下一代 AI 工作台：写作、绘图、规划与真实 Word/Excel/PowerPoint 同台；12-02 建仓、未实测，先入候选观察
+- **Bndrwe/bob**（链接见下方自动雷达区）（3,080 星，MIT，2026-12-23 核验）— 为 AI Agent 设计的 3D 建模、灯光与路径追踪渲染引擎，单文件约 1.16 MB、零依赖（作者自述）；12-18 建仓、项目极新，未实测，先入候选观察
+- **nexu-io/opentv**（链接见下方自动雷达区）（2,226 星，Apache-2.0，2026-12-23 核验）— 开源短剧/动态漫画模板与工作流，面向 20+ 编程 Agent（Claude Code、Codex 等）；宣传含播放量与收入暗示、未见实证，只作工具候选、不作搞钱背书，未实测
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -93,6 +101,7 @@
 - 2026-12-20：社区自荐 2 条收录（ai-panel 进网关清单、Piⁿ 进编程智能体社区观察），自动雷达新晋 DeskDive/sleepytoken 人工核验
 - 2026-12-21：社区自荐 2 条收录（ReMynd 进效率工具、AceDataCloud 海报工作流进生图视频），自动雷达新晋 explainer-video/fast-anything/clipy 人工核验；X 精选因 trending 只有体育话题继续顺延
 - 2026-12-22：Issue #22 采纳——自动雷达脚本新增 homepage「官网」链接，f-ck_data_brokers 补官网进人工候选；自动雷达新晋 omega/tern/Captae 人工核验
+- 2026-12-23：GPT-Live-1.2 全双工视频语音官方动态补收；社区自荐 PR #24 Offhand AI 收录进 Agents/MCP；自动雷达新晋 MRNote/bob/opentv 人工核验；X trending 无 AI 话题，X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 

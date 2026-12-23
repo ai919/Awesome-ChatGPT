@@ -70,7 +70,7 @@
 - **[ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts)**（9,458 星）— LLM 与 Agent 的提示词/框架/论文精选
 - **官方动态源**：[OpenAI 博客](https://openai.com/news/) · [开发者文档](https://platform.openai.com/docs) · [服务状态](https://status.openai.com/)
 
-## 🔥 本周精选（2026-12-18，12-19 增补）
+## 🔥 本周精选（2026-12-18，12-19 / 12-23 增补）
 
 本期主题：官方新旗舰 + Agent 舰队——GPT-6.3 Astra 与 Skydive 先后发布，开源侧「多 Agent 编排」和「HTML 出视频」两个项目一周涨星最猛（星数 2026-12-18 核验，未实测）：
 
@@ -80,6 +80,7 @@
 - ⭐️⭐️ **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**（109,675 星，Apache-2.0）— HeyGen 开源 AI 视频编辑器：写 HTML 渲染 MP4，可让 Codex/Claude Code 改视频，已收进 [生图与视频精选](docs/image-video.md)
 - ⭐️⭐️ **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)**（26,355 星，MIT）— Skydive 的开源平替：语音+看屏操作 Mac，可接任意模型，12-15 建仓三天冲上自动雷达；新项目未实测，授权屏幕/辅助功能权限前先看其安全说明
 
+- ⭐️⭐️⭐️ **[GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/)** `☁️ 官方`（12-23 增补）— 2026-12-18 发布：全双工视频语音，ChatGPT 同时听、说、看（实时视频 + 屏幕共享），Plus/Pro/Business/Enterprise 默认语音模型，Free/Go 用 Quip 轻量版；新增普通话等 15 个声音，API 同步开放
 - ⚠️ **自助微调停用（12-19 增补）** — 还在跑 ft: 模型的团队注意 2027-01-14 硬截止，盘点与迁移路径见 [每日雷达](docs/radar.md)
 
 上期（2026-12-16 编程智能体精选）与更早各期已归档至 [docs/radar.md](docs/radar.md)。
