@@ -27,7 +27,7 @@
 | 💻 开发者 | [🛠️ OpenAI 开发与部署](#️-openai-官方开源与开发部署) + [🧩 Agents / MCP](#-agents--skills--mcp-精选) |
 | 🎨 自媒体 / 生图视频 | [🎨 AI 生图与视频精选](#-ai-生图与视频精选) + [🧭 写作与自媒体决策表](#-按场景找方案决策表) |
 | 💰 想搞钱 / 薅羊毛 | [AI薅羊毛日报](https://hao.itis.chat) · [搞钱项目实证库](https://money.itis.chat) |
-| 🔭 追新的人 | [🔥 每日雷达 / 本周精选](#-每日雷达精选与同类宝库)：GitHub 热门 + X 热帖 + 官方动态 |
+| 🔭 追新的人 | [🗞️ 新闻动态](#️-openai--chatgpt-新闻动态) + [🧪 最新模型实战案例](#-chatgpt-最新模型实战案例) + [🔥 每日雷达](#-每日雷达精选与同类宝库) |
 
 ## ⭐ 首页精选速览（每个板块先看这几条）
 
@@ -89,9 +89,58 @@
 
 ---
 
+## 🗞️ OpenAI / ChatGPT 新闻动态
+
+> 每日维护巡查官方渠道更新本表，只收官方发布与重要政策变化，链官方出处、标注日期；传闻与二手转述不进本表（完整归档：[docs/news.md](docs/news.md)）。
+
+| 日期 | 动态 | 一句话 | 出处 |
+| :--- | :--- | :--- | :--- |
+| 2026-12-22 | ChatGPT for Financial Services | 面向金融服务行业的 ChatGPT 产品发布 | [OpenAI 产品更新](https://openai.com/news/product-releases/) |
+| 2026-12-21 | **OpenAI Voyager + GPT-Ada** | 前沿模型伙伴计划：少数企业/科研机构邀请制提前用最强模型 GPT-Ada，普通订阅不含 | [官方公告](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596) · [申请说明](https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization) |
+| 2026-12-21 | GPT-6.2 Cyber | 面向网络安全场景的模型发布 | [OpenAI 产品更新](https://openai.com/news/product-releases/) |
+| 2026-12-18 | **GPT-Live-1.2** | 全双工视频语音：同时听、说、看，Plus/Pro/Business/Enterprise 默认语音模型，新增普通话等 15 个声音 | [官方发布](https://openai.com/index/introducing-gpt-live-1-2/) |
+| 2026-12-15 | ⚠️ 自助微调停用 | 不能新建/重训微调，gpt-4o/4.1 系 ft: 模型 2027-01-14 随基础模型停用，替代 gpt-6-luna | [每日雷达](docs/radar.md) |
+| 2026-12-14 | **Skydive（ChatGPT Mac 版）** | 实时看屏 + 语音指挥操作 Mac，Pro 与 Business Premium 先行，与 ChatGPT/Codex 共用额度 | [OpenAI 产品更新](https://openai.com/news/product-releases/) |
+| 2026-12-11 | **GPT-6.3 Astra** | 新旗舰：原生音视频理解、Persistent 长时推理，Plus/Pro/Business 用量为上一代 3 倍，API $8/$40 每百万 Token | [官方发布](https://openai.com/index/introducing-gpt-6-3-astra/) |
+
+官方动态源：[OpenAI News](https://openai.com/news/) · [产品更新](https://openai.com/news/product-releases/) · [开发者文档](https://platform.openai.com/docs) · [服务状态](https://status.openai.com/)
+
+---
+
+## 🧪 ChatGPT 最新模型实战案例
+
+> 收集 GitHub、X 与社区对**最新模型**（当前：GPT-6.3 Astra / GPT-Live-1.2 / GPT-Ada）的使用教程与实战案例，精选不堆量：每条标注来源、日期与核验状态，未实测的明确写未实测；X 只摘录要点+原帖链接。完整归档与收录标准：[docs/model-cases.md](docs/model-cases.md)。欢迎 Issue 投稿你自己的实战案例（自荐请披露）。
+
+### 🚀 GPT-6.3 Astra 实战（2026-12-11 发布）
+
+- **[Codez：GPT-6.3 Astra 提示词全课程（X 长文）](https://x.com/0xCodez/status/2131667061084446925)** — 发布次日即爆：8977 赞、约 900 万浏览（2026-12-25 核验原帖）。核心观点：旧 AGENTS.md 的 400 行规则会让 6.3 变「谨慎」，Persistent 模式没有可量化验收标准就是烧额度；提示词要写「目标+验证」而不是步骤清单。
+- **[Kira：生产环境跑 GPT-6.3 不烧额度的完整手册（X 长文）](https://x.com/Kiiiiira777/status/2134635726532731090)** — 2026-12-20 发布（2026-12-25 核验原帖）：三档模型路由（Terra/Sol/Astra）、272K 上下文悬崖、video_read 看录屏出规格、Persistent 防作弊验收、response.steer 实时纠偏，附真实成本拆解。中文译文：[yinguoju 译文版](https://x.yinguoju.com/articles/2134752652106055680/)。
+- **[Code With Nishant：GPT-6.3 Astra 上手与众人实作汇总](https://codewithnishant.dev/free/gpt-6-3-astra-guide/)** — 英文图文教程（2026-12-25 核验可访问，未实测）：Work 模式选模型、视频附件上限、Persistent 开法，及发布头两天社区实作（3D 游戏等，作者已标注争议项）。
+- **[7WEB：OpenAI 12 月新模型总整理（中文）](https://www.7web.com.tw/blog/openai-gpt-6-3-astra-gpt-live-1-2-skydive-guide)** — GPT-6.3 Astra / GPT-Live-1.2 / Skydive 三件套中文规格与实测亮点一次看懂（2026-12-25 核验可访问）。
+- **[X 热点洞察：用 bug 录屏测原生视频理解](https://notes.leaf.pp.ua/claw_notes/x-insights/2026-12-12)** — 开发者实测案例摘录：12 秒录屏里错误提示只闪 400 毫秒，模型自主连续调四次视频读取、放大到 5.03–5.37 秒定位答对，约花 10 美分（第三方整理，未独立复现）。
+
+### 🎙️ GPT-Live-1.2 实战（2026-12-18 发布）
+
+- **[Project-N-E-K-O/N.E.K.O](https://github.com/Project-N-E-K-O/N.E.K.O)** `🔓 开源` — 3,372 星、Apache-2.0（2026-12-25 核验）：为 Live 类模型（GPT-Live / Gemini Live）打造的开源数字生命框架，想把全双工语音做成长期陪伴/桌宠的先看它。未实测。
+- 中文实测看上方 7WEB 总整理中的 GPT-Live-1.2 部分（全双工视讯、普通话声音）。
+
+### 🔭 GPT-Ada / Voyager 案例（2026-12-21 发布，邀请制）
+
+- **[官方：用 GPT-Ada 两周做两款游戏](https://openai.com/index/next-generation-game-development/)** — 把电影 CRITTERZ 做成可玩 3D 世界、从零在 Unreal 里做 Bite Size Town，展示前沿模型生成可编辑 3D 世界的能力（官方案例）。
+- **[爱范儿：GPT-Ada 与 Voyager 解读](https://www.ifanr.com/1703327)** — 中文解读：从零设计 RISC-V CPU（估算吞吐为参考设计 5 倍，官方数据转述）、OECI 指数对比、普通用户为何暂时用不上（2026-12-25 核验可访问）。
+
+### 💻 Codex 与最新模型工作流（GitHub 精选）
+
+- **[stormzhang/ai-coding-guide](https://github.com/stormzhang/ai-coding-guide)** `🔓 开源` — 2,148 星、MIT（2026-12-25 核验）：面向小白的 AI 编程 CLI 中文教程，Claude Code + Codex 共 92 篇精修；非 6.3 专属，适合先补 Codex 基础。未实测。
+- **[Codex 实战教程（中文三卷）](https://bosenc96-max.github.io/bosen-morning-briefing/tutorial-codex.html)** — 入门跟做 / 派活进阶 / 全手册查阅，产品事实附官方来源（2026-12-19 核验可访问，未逐章实测）。
+- **[jeinlee1991/chinese-llm-benchmark](https://github.com/jeinlee1991/chinese-llm-benchmark)** — 6,553 星（2026-12-25 核验，仓库未声明许可证）：中文大模型能力评测持续更新，已覆盖 374 个模型，选模型前可交叉参考；评测口径为作者自有体系，未独立复现。
+- **[ReMynd 博客：2026 年 12 月新模型指南（英文）](https://remyndai.com/blog/new-openai-gpt-models-december-2026/)** — 社区作者整理 GPT-6.3 Astra 与 GPT-Ada 的规格、价格与可用范围对照（2026-12-25 核验可访问；作者曾向本仓自荐其产品，此处仅作资料引用）。
+
+---
 ## 📑 本页目录（主要内容都在首页，二级页为完整版与归档）
 
 - [🧭 按人群入口](#-按人群入口30-秒找到你要的) · [⭐ 首页精选速览](#-首页精选速览每个板块先看这几条) · [🔥 本周精选](#-本周精选2026-12-1812-19--12-23-增补)
+- [🗞️ OpenAI / ChatGPT 新闻动态](#️-openai--chatgpt-新闻动态) · [🧪 ChatGPT 最新模型实战案例](#-chatgpt-最新模型实战案例)
 - [🚀 新手 30 分钟上手](#-新手-30-分钟上手) · [🧭 按场景找方案](#-按场景找方案决策表) · [✍🏻 Prompt 实战大全](#-prompt-与-context-engineering-实战大全)
 - [🧩 Agents / Skills / MCP](#-agents--skills--mcp-精选) · [💻 编程智能体横向对比](#-编程智能体横向对比coding-agents) · [🎨 AI 生图与视频](#-ai-生图与视频精选)
 - [🌐 OpenAI 官方入口](#-openai-官方入口与产品矩阵) · [✨ ChatGPT 核心功能实战](#-chatgpt-核心功能实战) · [🛠️ 官方开源与开发部署](#️-openai-官方开源与开发部署)
