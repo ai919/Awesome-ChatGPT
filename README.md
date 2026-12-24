@@ -22,12 +22,12 @@
 
 | 你是 | 先看这里 |
 | :--- | :--- |
-| 🌱 新手，刚注册 | [🚀 新手 30 分钟上手](docs/getting-started.md)：订阅选档、模型怎么选、防假站避坑 |
-| 💼 办公党 / 写作者 | [🧭 按场景找方案](docs/scenarios.md) + [📖 Prompt 实战大全](docs/prompts.md) |
-| 💻 开发者 | [🛠️ OpenAI 开发与部署指南](docs/openai-dev-and-deploy.md) + 下方官方开源生态 |
-| 🎨 自媒体 / 生图视频 | [🎨 AI 生图与视频精选](docs/image-video.md) + [🧭 写作与自媒体决策表](docs/scenarios.md) |
+| 🌱 新手，刚注册 | [🚀 新手 30 分钟上手](#-新手-30-分钟上手)：订阅选档、模型怎么选、防假站避坑 |
+| 💼 办公党 / 写作者 | [🧭 按场景找方案](#-按场景找方案决策表) + [📖 Prompt 实战大全](#️-prompt-与-context-engineering-实战大全) |
+| 💻 开发者 | [🛠️ OpenAI 开发与部署](#-openai-官方开源与开发部署) + [🧩 Agents / MCP](#-agents--skills--mcp-精选) |
+| 🎨 自媒体 / 生图视频 | [🎨 AI 生图与视频精选](#-ai-生图与视频精选) + [🧭 写作与自媒体决策表](#-按场景找方案决策表) |
 | 💰 想搞钱 / 薅羊毛 | [AI薅羊毛日报](https://hao.itis.chat) · [搞钱项目实证库](https://money.itis.chat) |
-| 🔭 追新的人 | [🔥 每日雷达 / 本周精选](docs/radar.md)：GitHub 热门 + X 热帖 + 官方动态 |
+| 🔭 追新的人 | [🔥 每日雷达 / 本周精选](#-每日雷达精选与同类宝库)：GitHub 热门 + X 热帖 + 官方动态 |
 
 ## ⭐ 首页精选速览（每个板块先看这几条）
 
@@ -89,28 +89,412 @@
 
 ---
 
-## 📑 板块导航
+## 📑 本页目录（主要内容都在首页，二级页为完整版与归档）
 
-- [🔥 每日雷达 / 本周精选](docs/radar.md)
-- [🚀 新手 30 分钟上手](docs/getting-started.md)
-- [🧭 按场景找方案（决策表）](docs/scenarios.md)
-- [🌐 OpenAI 官方入口与产品矩阵](#-openai-官方入口与产品矩阵)
-- [✨ ChatGPT 核心功能实战](#-chatgpt-核心功能实战)
-- [✍🏻 Prompt 与 Context Engineering](docs/prompts.md)
-- [🧩 Agents / Skills / MCP 精选](docs/agents-mcp.md)
-- [💻 编程智能体横向对比](docs/coding-agents.md)
-- [🎨 AI 生图与视频精选](docs/image-video.md)
-- [💻 OpenAI 官方开源与开发生态](#-openai-官方开源与开发生态)
-- [🛠️ 客户端、网关与自托管](#️-客户端网关与自托管)
-- [🧩 浏览器插件与效率工具](#-浏览器插件与效率工具)
-- [📚 学习路径与经典论文](#-学习路径与经典论文)
-- [🤔 常见问题（FAQ）](#-常见问题faq)
-- [🤝 参与贡献](#-参与贡献)
+- [🧭 按人群入口](#-按人群入口30-秒找到你要的) · [⭐ 首页精选速览](#-首页精选速览每个板块先看这几条) · [🔥 本周精选](#-本周精选2026-12-1812-19--12-23-增补)
+- [🚀 新手 30 分钟上手](#-新手-30-分钟上手) · [🧭 按场景找方案](#-按场景找方案决策表) · [✍🏻 Prompt 实战大全](#️-prompt-与-context-engineering-实战大全)
+- [🧩 Agents / Skills / MCP](#-agents--skills--mcp-精选) · [💻 编程智能体横向对比](#-编程智能体横向对比coding-agents) · [🎨 AI 生图与视频](#-ai-生图与视频精选)
+- [🌐 OpenAI 官方入口](#-openai-官方入口与产品矩阵) · [✨ ChatGPT 核心功能实战](#-chatgpt-核心功能实战) · [🛠️ 官方开源与开发部署](#-openai-官方开源与开发部署)
+- [🛠️ 客户端、网关与自托管](#️-客户端网关与自托管) · [🧩 浏览器插件与效率工具](#-浏览器插件与效率工具) · [🔥 每日雷达精选与同类宝库](#-每日雷达精选与同类宝库)
+- [💰 AI 搞钱与羊毛](#-ai-搞钱与羊毛) · [📚 学习路径与经典论文](#-学习路径与经典论文) · [🤔 FAQ](#-常见问题faq) · [🤝 参与贡献](#-参与贡献)
 
-> 🚧 建设中板块（按规划陆续上线）：X 与社区精选周汇总。欢迎在 Issue 里提你最想要的板块。
+> 🚧 建设中板块：X 与社区精选周汇总。欢迎在 Issue 里提你最想要的板块，投稿审核规则见 [参与贡献](#-参与贡献)。
 
 ---
 
+## 🚀 新手 30 分钟上手
+
+> 价格与套餐权益变化频繁，本页只给选档原则，具体以官方页面为准（2026-12-14 核验入口）。
+
+### 1. 只认官方入口（防假站）
+- ChatGPT 主站：[chatgpt.com](https://chatgpt.com/)
+- 开发者平台：[platform.openai.com](https://platform.openai.com/docs)
+- 官方帮助：[help.openai.com](https://help.openai.com/)
+- 服务状态：[status.openai.com](https://status.openai.com/)
+- 任何要求你「充值解锁」「共享账号」「低价代充」的第三方站都有跑路与隐私风险，重要对话不要放进不明镜像站。
+
+### 2. 订阅怎么选（原则版）
+| 人群 | 建议 | 理由 |
+| :--- | :--- | :--- |
+| 偶尔问答、尝鲜 | 免费版先用 | 先确认它对你的真实任务有没有用，再付费 |
+| 每天办公/写作/学习 | 付费个人版 | 高频使用时，额度与功能完整性直接决定体验 |
+| 重度编程/研究、额度总不够 | 高阶版或 API 按量 | 先算清是「额度不够」还是「用法不对」，再升级 |
+| 团队协作、数据合规 | 团队/企业版 | 权限、数据隔离与管理后台是个人版给不了的 |
+| 开发者接产品 | API 按量付费 | 与订阅是两套账，API 在 platform.openai.com 单独开通与设预算上限 |
+
+### 3. 模型怎么选
+- 日常问答、润色、头脑风暴：通用对话模型即可，快且便宜。
+- 复杂推理、数学、代码架构、长报告：推理模型，给清目标、约束与验收标准，不要手把手微操。
+- 事实查询：开联网搜索或 Deep Research，并核对引用来源，不要只信模型记忆。
+- 长文档：用 Projects 固定规范与参考文件，避免每次重讲背景。
+
+### 4. 第一天就该学会的 5 个习惯
+1. 一个主题开一个新对话，长期任务用 Projects 隔离上下文。
+2. 提问带齐四件套：目标、受众、格式、字数/边界。
+3. 参考资料用分隔符包起来，防止模型把资料当指令。
+4. 要固定格式就给 1–3 个示例（Few-Shot），比形容词管用。
+5. 重要结论二次核验：让模型给出处，自己点开看。
+
+### 5. 常见避坑
+- **幻觉**：模型会一本正经编造引用、法条、数据。事实类输出必须核源。
+- **隐私**：不要把公司机密、个人证件、未公开代码整段贴进任何在线对话，包括官方站——先脱敏。
+- **API Key**：只放环境变量或密钥管理服务，绝不写进前端代码或公开仓库；后台设月度预算上限与告警。
+- **自动续费**：订阅后立刻确认续费规则与取消路径，别等扣费才想起。
+
+> 完整版：[docs/getting-started.md](docs/getting-started.md)
+
+---
+
+## 🧭 按场景找方案（决策表）
+
+> 每条标注核验日期；「实测」指维护者亲自用过，「未实测」为社区口碑收录，请自行判断。价格以各官网为准。
+
+### 办公汇报
+| 方案 | 适合谁 | 一句话结论 | 状态 |
+| :--- | :--- | :--- | :--- |
+| ChatGPT Projects + 固定模板 | 每周写周报/纪要的人 | 把规范与模板存进 Project，之后只丢素材 | 官方功能，2026-12-14 核验 |
+| Canvas 局部润色 | 改长文档的人 | 选中段落改语气/篇幅，不用整段重贴 | 官方功能，2026-12-14 核验 |
+| [沉浸式翻译](https://immersivetranslate.com/) | 读英文资料的人 | 网页/PDF 双语对照，可接 OpenAI API | 未实测，2026-12-14 核验链接 |
+
+### 写作与自媒体
+| 方案 | 适合谁 | 一句话结论 | 状态 |
+| :--- | :--- | :--- | :--- |
+| Deep Research 先调研再动笔 | 写行业/竞品长文的人 | 先审调研计划，再让它带引用出报告 | 官方功能，2026-12-14 核验 |
+| [Prompt 实战大全](#️-prompt-与-context-engineering-实战大全) 内容模板 | 选题/改写/一稿多配 | 去 AI 味改写与多平台文案模板可直接复制 | 本仓资产 |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 找角色提示词的人 | 全球最大开源提示词库，先搜再改 | 2026-12-14 核验，180,014 星 |
+
+### 编程开发
+| 方案 | 适合谁 | 一句话结论 | 状态 |
+| :--- | :--- | :--- | :--- |
+| [Codex CLI](https://github.com/openai/codex) | 终端里改仓库的人 | OpenAI 官方开源编程 Agent，本地读写文件跑命令 | 官方开源，2026-12-14 核验 |
+| [openai-python](https://github.com/openai/openai-python) | 接 API 的开发者 | 官方 SDK，Responses API 与结构化输出优先 | 官方开源，2026-12-14 核验 |
+| [openai-agents-python](https://github.com/openai/openai-agents-python) | 做多 Agent 的开发者 | Handoffs/Guardrails/Tracing/MCP 一套齐 | 官方开源，2026-12-14 核验 |
+
+### 科研与论文
+| 方案 | 适合谁 | 一句话结论 | 状态 |
+| :--- | :--- | :--- | :--- |
+| [gpt_academic](https://github.com/binary-husky/gpt_academic) | 读论文/润色的人 | PDF/LaTeX 翻译与学术润色插件齐全 | 未实测，2026-12-14 核验链接 |
+| Deep Research 文献综述 | 开题/综述阶段 | 带引用的结构化长报告，引用须逐条核 | 官方功能，2026-12-14 核验 |
+
+### 自托管与团队
+| 方案 | 适合谁 | 一句话结论 | 状态 |
+| :--- | :--- | :--- | :--- |
+| [Open WebUI](https://github.com/open-webui/open-webui) | 私有化部署团队 | 功能最全的自托管平台，RAG 与多用户权限 | 未实测，2026-12-14 核验链接 |
+| [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 个人快速部署 | 一键 Vercel/Docker，轻量够用 | 未实测，2026-12-14 核验链接 |
+| [LiteLLM](https://github.com/BerriAI/litellm) | 多模型统一接入 | 把各家模型封装成 OpenAI 格式的网关 | 未实测，2026-12-14 核验链接 |
+| [One API](https://github.com/songquanpeng/one-api) | 团队分发额度 | Key 分发、额度与多渠道负载均衡 | 2026-12-14 核验，37,561 星 |
+
+### 桌面客户端（BYOK）
+| 方案 | 适合谁 | 一句话结论 | 状态 |
+| :--- | :--- | :--- | :--- |
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | 桌面重度用户 | 本地知识库、Prompt 管理与 MCP 支持 | 未实测，2026-12-14 核验链接 |
+| [Chatbox](https://chatboxai.app/) | 跨平台开箱即用 | Win/Mac/Linux/移动端全覆盖 | 未实测，2026-12-14 核验链接 |
+
+### 想搞钱 / 薅羊毛
+- 免费额度与优惠信息：[AI薅羊毛日报 hao.itis.chat](https://hao.itis.chat)（维护者运营，每日更新）
+- 变现案例实证库：[搞钱项目 money.itis.chat](https://money.itis.chat)（维护者运营，只收有真实证据的案例）
+- 原则：收入数字必须标注来源与口径，无实证的不收录。
+
+> 完整版：[docs/scenarios.md](docs/scenarios.md)
+
+---
+
+## ✍🏻 Prompt 与 Context Engineering 实战大全
+
+本专题沉淀可直接复制使用的结构化 Prompt 模板与 Context Engineering（上下文工程）实践，覆盖 6 大高频场景。
+
+
+### 1. 编程开发与代码审查
+
+#### 1.1 精准定位 Bug（附上下文）
+```text
+我在调试一个 {语言/框架} 问题，请帮我定位根因并给出最小修改方案。
+
+<error_log>
+{粘贴完整报错堆栈}
+</error_log>
+
+<relevant_code>
+{粘贴报错附近 30~80 行相关代码}
+</relevant_code>
+
+要求：
+1. 先分析根本原因，不要急于重写整段代码
+2. 给出修改后的精确代码片段（diff 形式更佳）
+3. 说明需要补充的单元测试用例
+```
+
+#### 1.2 代码安全与架构审查
+```text
+请以资深工程师视角审查以下模块，重点检查：
+1. 并发竞态、资源泄漏或空指针边界条件
+2. 注入/越权/敏感信息泄露等安全隐患
+3. 性能瓶颈（如 N+1 查询、不必要的内存拷贝）
+
+输出格式：按【高/中/低】风险分级列出，每条包含「问题位置」「触发条件」「修复建议」。
+```
+
+
+### 2. 科研学术与论文精读
+
+#### 2.1 三段式论文速读
+```text
+请阅读以下论文全文或摘要，按固定结构输出中文精读笔记：
+1. **核心问题与创新点**：这篇论文解决了什么痛点？与已有方法相比核心差异是什么？
+2. **方法论拆解**：用通俗语言 + 关键公式/流程描述核心架构。
+3. **实验结论与局限性**：主要数据集表现如何？作者未解决或未验证的盲区是什么？
+```
+
+#### 2.2 英文学术润色（保留原意）
+```text
+请将以下中文/中式英文段落润色为符合顶会（如 NeurIPS / ICML / ACL）表达习惯的学术英文：
+- 保持所有技术术语与实验数据准确不变
+- 句式简洁客观，避免过度华丽的修饰词
+- 在文末用中文简述你做了哪 3 处关键表达优化
+```
+
+
+### 3. 内容写作与结构化改写
+
+#### 3.1 去“AI 味”自然改写
+```text
+请将 <draft> 中的初稿改写为自然、真诚、像人类专家撰写的中文技术文章：
+- 删除“总而言之”“不言而喻”“值得注意的是”“赋能”“抓手”等空洞套话
+- 长句拆短句，多用具体动词和真实案例
+- 保留原文全部事实与核心观点，不要凭空捏造数据
+
+<draft>
+{粘贴初稿}
+</draft>
+```
+
+#### 3.2 多平台内容一稿多配
+```text
+基于以下核心素材，分别生成 3 个版本的文案：
+1. 技术博客导语（150 字以内，理性专业，点明痛点与收益）
+2. 社交媒体短帖（100 字以内，直击反常识或核心干货，适合快速转发）
+3. 5 个高点击率但不做标题党的备选标题
+```
+
+
+### 4. 数据分析与 Excel / SQL
+
+#### 4.1 自然语言转 SQL
+```text
+请根据以下表结构编写兼容 {MySQL 8.0 / PostgreSQL} 的查询语句：
+
+<schema>
+{粘贴 CREATE TABLE 语句或字段说明}
+</schema>
+
+需求：{用自然语言描述统计口径、时间范围、分组与排序要求}
+要求：注意 NULL 值处理与索引友好性，并在 SQL 后附一行解释关键 JOIN/聚合逻辑。
+```
+
+#### 4.2 Excel 公式与数据清洗方案
+```text
+我有一份表格：A 列为日期（格式不统一），B 列为产品名，C 列为含单位的金额文本（如 "¥1,280.50"）。
+请给我可直接粘贴使用的 Excel 公式（兼容 Excel 365 / WPS），实现：
+1. 提取纯数字金额
+2. 按月统计各产品的销售总额与环比增长率
+```
+
+
+### 5. 英语学习与口语陪练
+
+#### 5.1 沉浸式外企技术面试 / 日常口语教练
+```text
+接下来请扮演我的英语口语教练，我们围绕「{日常场景 / 技术架构讨论 / 商务邮件沟通}」进行全英文对话：
+- 每次回复控制在 2~3 句自然地道的美式表达
+- 在我回复后，先用中文简短纠正我表达中最不地道的 1~2 处语法或用词，给出更自然的替代表达，然后再继续对话
+```
+
+
+### 6. 职场办公与汇报总结
+
+#### 6.1 会议纪要转行动清单
+```text
+请将以下零散的会议记录整理为标准纪要：
+1. **核心决议**（不超过 5 条）
+2. **行动项表格**：包含「任务内容 | 负责人 | 截止时间 | 依赖风险」（未提及的填“待确认”）
+3. **待解决悬而未决的问题**
+```
+
+
+### 7. 推理模型提示原则与 System Prompt 模板
+
+#### 7.1 推理模型 vs 通用对话模型
+- **推理模型**：擅长多步逻辑规划、复杂算法、数学推导与代码架构决策。提示词应**极简、明确目标、给足约束和边界条件**，不要手把手教它“第一步先思考 X，第二步再思考 Y”。
+- **通用对话模型**：适合润色、头脑风暴、风格模仿、快速问答。可以通过 **Few-Shot 示例**和**分步引导**来提升稳定性。
+
+#### 7.2 通用项目规范模板（`Projects` 指令 / `AGENTS.md` 思路）
+```markdown
+# 角色与目标
+你正在协助维护 {项目名称}，技术栈为 {技术栈}。
+
+# 硬性约束
+- 修改代码前先确认影响范围，严禁破坏现有对外接口
+- 所有新增函数必须包含类型标注与简明注释
+- 不确定的库版本或 API 行为必须明确说明，严禁臆测编造
+
+# 输出偏好
+- 先给结论或修改方案，再展开解释
+- 代码片段只展示变更部分及必要上下文
+```
+
+> 完整版：[docs/prompts.md](docs/prompts.md)
+
+---
+
+## 🧩 Agents / Skills / MCP 精选
+
+> 一句话选型：想快速搭多智能体先看 OpenAI Agents SDK；要长流程/可恢复状态看 LangGraph；要给助手接工具看 MCP；要复用现成技能看 Agent Skills。星数为 2026-12-15 核验，实测与未实测分开标注。
+
+### 先分清四个概念
+
+| 概念 | 解决什么 | 典型入口 |
+| :--- | :--- | :--- |
+| **Agent 框架** | 让模型自己规划、调工具、多步执行 | OpenAI Agents SDK、LangGraph |
+| **MCP** | 给 AI 助手接外部工具/数据的标准协议 | modelcontextprotocol/servers |
+| **Skills** | 把可复用的做事方法打包成技能文件 | anthropics/skills |
+| **编程智能体** | 在终端/IDE 里读写仓库、跑命令改代码 | openai/codex |
+
+### 🤖 Agent 框架精选（未实测，星数 2026-12-15 核验）
+
+- **[openai/openai-agents-python](https://github.com/openai/openai-agents-python)** `🔓 开源` — 31,250 星。OpenAI 官方轻量多智能体框架：Handoffs、Guardrails、Tracing、MCP，ChatGPT 生态用户首选起点。
+- **[langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)** `🔓 开源` — 46,329 星。图式编排、状态可恢复，适合长流程与需要人工介入的生产级 Agent。
+- **[microsoft/autogen](https://github.com/microsoft/autogen)** `🔓 开源` — 62,002 星。微软多智能体编程框架，适合研究多 Agent 协作与对话式编排。
+- **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** `🔓 开源` — 61,881 星。角色扮演式多 Agent 协作，上手快，适合内容/调研类流水线原型。
+
+### 🔌 MCP 精选（未实测，星数 2026-12-15 核验）
+
+- **[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)** `🔓 开源` — 92,875 星。MCP 官方参考服务器合集，先从这里挑文件、Git、数据库等现成 Server。
+- **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** `🔓 开源` — 99,184 星。社区 MCP Server 大全，找小众工具先搜这里，再核维护状态与权限范围。
+
+> ⚠️ 安全提醒：MCP Server 能读写你的文件/账号，安装前看源码与权限，密钥只放本地环境变量，不要把生产密钥交给来路不明的 Server。
+
+### 🛠️ Skills 与编程智能体（未实测，星数 2026-12-15 核验）
+
+- **[anthropics/skills](https://github.com/anthropics/skills)** `🔓 开源` — 208,133 星。Agent Skills 公开仓库，学技能文件怎么写、怎么复用先看它。
+- **[openai/codex](https://github.com/openai/codex)** `🔓 开源` — 138,510 星。OpenAI 官方终端编程 Agent，本地仓库读写、跑命令、排查 Bug。
+
+### 📚 行业实战（社区贡献，已核验站点可访问）
+
+- **[律师 AI 实务手册](https://lttxzmj.github.io/lawpulse-site/blog/index.html)** `🆓 免费` — 9 篇按「认知→上手→实务→风控→进阶」编排：合同审查工作流、AI 编造法条三步核查、提示词模板、给律师的 MCP 入门。维护团队法脉 LawPulse 自荐并已披露利益相关（PR #14），2026-12-15 核验站点可访问，未实测其付费产品。
+
+- **[给网页 AI 的直接工具 SOP](https://github.com/Anagnoraxis/mcpx-web-local-guide/blob/main/prompts/direct-tools-sop.zh.md)** `🆓 免费` — 作者 Anagnoraxis 自荐并已披露利益相关（Issue #16）：ChatGPT 经 MCPX 连接本人 Windows 后，用单文件 marker 练习「先读版本、冲突停写、回读核对」的验收流程，模板 MIT。2026-12-16 核验链接可访问，未实测全流程；提示词本身不能授予权限，需先备好账号与本地连接器。
+
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** `🆓 免费` `MCP` — 作者自荐并已披露利益相关（Issue #17）：免鉴权 Remote MCP（`https://healthvietnam.com/mcp`）与 5 个可安装 `SKILL.md` 临床/检验/营养技能包，配套多语言医学科普目录与临床计算器（BMI/TDEE 用 WHO 亚太标准、eGFR 用 CKD-EPI 2021）。仓库 2 星、CC BY 4.0，2026-12-17 核验站点可访问，未实测 MCP 调用；内容仅供健康科普与信息查询，不替代医疗诊断或处方。
+
+- **[Offhand AI](https://offhandapp.com/mcp)** `MCP` — Offhand AI 团队自荐并已披露利益相关（PR #24）：免费 Remote MCP 团队协作平台，可在 ChatGPT、Claude、Codex、Gemini、Muse 之间交接任务，支持状态跟踪、交付物回传与文件附件；官方说明为三件套任务工具（list_todos / add_task / update_task）加 OAuth 授权。2026-12-23 核验页面可访问，未实测交接流程；接入前先确认每个智能体的授权范围，断开即撤销访问。
+
+### 选型避坑
+
+1. 先用单 Agent + 工具跑通，再上多 Agent；多 Agent 的调试成本通常被低估。
+2. 框架星数高不等于适合你：看最近提交、Issue 响应与文档是否跟得上模型迭代。
+3. 涉及账号/文件权限的 MCP 与 Skills，先在沙箱/测试目录试，别直接给生产环境。
+
+> 完整版：[docs/agents-mcp.md](docs/agents-mcp.md)
+
+---
+
+## 💻 编程智能体横向对比（Coding Agents）
+
+> 星数与维护状态为 2026-12-16 核验；本页为选型参考，未逐一实测，价格与额度以各官网为准。
+
+编程智能体分三类：**终端型**（在命令行里读写仓库、跑命令）、**IDE 型**（住在编辑器里）、**平台型**（云端/自托管的自治开发环境）。选型先看三件事：你已有的订阅/API Key 能不能复用、要不要多模型切换、代码能不能出本机。
+
+### ⌨️ 终端型（CLI）
+
+| 项目 | 星数（2026-12-16） | 定位与适合谁 |
+| :--- | ---: | :--- |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 233,372 | 开源终端编程 Agent，多模型接入；想自由换模型、不用绑定单一厂商的先看它 |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159,402 | Anthropic 官方终端 Agent，理解整个代码库、多文件改动与跑命令；已有 Claude 订阅的人顺手 |
+| [openai/codex](https://github.com/openai/codex) | 138,679 | OpenAI 官方终端 Agent，本地仓库读写与排查 Bug；ChatGPT 订阅用户优先试（`npm install -g @openai/codex`） |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,012 | Google 官方开源终端 Agent；Gemini 生态与免费额度用户 |
+| [Aider-AI/aider](https://github.com/Aider-AI/aider) | 50,479 | 老牌终端结对编程，Git 集成好；注意 2026-05 后未见新提交，维护放缓，新项目慎选 |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31,402 | 通义千问官方终端 Agent，中文场景友好 |
+
+### 🧑‍💻 IDE 型（编辑器内）
+
+| 项目 | 星数（2026-12-16） | 定位与适合谁 |
+| :--- | ---: | :--- |
+| [cline/cline](https://github.com/cline/cline) | 72,196 | 开源自治编程 Agent，IDE 扩展 + CLI + SDK，自带 API Key 按量付费，模型可换 |
+| [continuedev/continue](https://github.com/continuedev/continue) | 36,691 | 开源编程 Agent，可自托管、接本地模型，适合代码不出内网的团队 |
+| [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code) | 24,215 | 编辑器内多角色 Agent 团队；注意 2026-05 后未见新提交，维护放缓 |
+| [Cursor](https://cursor.com) | 闭源产品 | AI 原生编辑器，补全与 Agent 一体；订阅制，以官网为准 |
+| [Windsurf](https://windsurf.com) | 闭源产品 | AI 原生编辑器，主打流程式协作；订阅制，以官网为准 |
+
+### ☁️ 平台型（自治开发环境）
+
+- **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** `🔓 开源` — 95,625 星（2026-12-16 核验）。AI 驱动开发平台，可自托管，让 Agent 在隔离环境里自主改代码、跑测试；适合想把整活外包给 Agent 又要可控的团队。
+
+### 🐋 编排层（多 Agent 舰队，2026-12-18 新增）
+
+- **[stablyai/orca](https://github.com/stablyai/orca)** `🔓 开源` — 192,186 星（2026-12-18 核验），MIT。不是又一个编程 Agent，而是坐在 Codex / Claude Code 等终端 Agent 之上的编排层：用你自己的订阅并行跑多个 Agent，各自独立 worktree，桌面/手机/远程三端遥控，可从 Slack/Linear/GitHub 派活并回收 PR；适合已经重度用终端 Agent、想把单兵变舰队的人。未实测，接入前先看其权限与遥测说明。
+
+### 🌱 社区新项目观察（星数低、未实测）
+
+- **[Piⁿ（Pi-n）](https://github.com/zhexusun10/Pi-n)** `🔓 开源` — 3 星（2026-12-20 核验），MIT，社区自荐（Issue #19，利益相关已披露）。基于 Pi 的本地优先桌面编程工作台（macOS/Windows 原生，Linux 浏览器包），Direct 单 agent / Compile 多 agent 编排，模型服务需自行连接（支持 Codex OAuth 登录）。作者自测同一仓库首轮 `Hi` 上下文 Piⁿ Direct 1.17k vs Codex 18k tokens——**作者自测、未经独立复现**，不能据此推算完整任务费用；项目极新，先观察维护持续性。
+
+### 怎么选（一句话版）
+
+- 已有 ChatGPT 订阅 → 先 [Codex](https://github.com/openai/codex)；已有 Claude 订阅 → 先 [Claude Code](https://github.com/anthropics/claude-code)，别重复付费。
+- 想多模型自由切换、按 API 量付费 → [opencode](https://github.com/anomalyco/opencode)（终端）或 [Cline](https://github.com/cline/cline)（编辑器）。
+- 代码不能出内网 → [Continue](https://github.com/continuedev/continue) / [OpenHands](https://github.com/OpenHands/OpenHands) 自托管 + 本地模型。
+- 不想折腾配置、要开箱即用 → [Cursor](https://cursor.com) / [Windsurf](https://windsurf.com) 这类 AI 编辑器。
+- 避坑：星数高不等于还在维护，先看最近提交日期（如上表 Aider、Roo Code 已放缓）；来路不明的「免费无限版」多为共享账号池，代码与隐私风险自担，不推荐。
+
+> 完整版：[docs/coding-agents.md](docs/coding-agents.md)
+
+---
+
+## 🎨 AI 生图与视频精选
+
+> 一句话选型：只想在 ChatGPT 里出图，先用官方图像生成；要本地可控工作流选 ComfyUI；新手本地出图选 Fooocus；视频别再找 Sora（已停用，见下方避坑），开源先看 Wan2.2。星数为 2026-12-17 核验（约数），未实测的明确标注。
+
+### ⚠️ 先说避坑：Sora 已停用
+
+- 据 OpenAI 帮助中心停用说明（2026-12-17 复核）：**Sora 网页与 App 已于 2026-04-26 停用，Sora API 已于 2026-09-24 停用**，OpenAI 未给出同类替代产品；旧作品导出入口为官方 `sora.chatgpt.com/sunset`，最终导出窗口过后数据将被永久删除。
+- 因此现在任何自称「Sora 免费生成 / Sora Pro 账号 / Sora 邀请码」的网站与卖家都不是官方产品，不要付款、不要交账号密码。官方入口只认 [help.openai.com](https://help.openai.com/) 的停用说明。
+
+### 🖼️ 官方图像生成（ChatGPT 用户优先）
+
+- **[ChatGPT 图像生成](https://chatgpt.com/)** `☁️ 官方` — 对话式生图与局部修图，Plus/Pro 等订阅内使用；适合自媒体配图、海报草稿、产品图改版，先在对话里把构图与文字说清再出图。
+- **[OpenAI 图像生成 API 文档](https://platform.openai.com/docs/guides/image-generation)** `☁️ 官方` `🔌 API` — 开发者接入图像生成/编辑的官方指南，价格与模型以官网为准（2026-12-17 核验链接可访问）。
+
+### 🔓 开源生图工具（本地可控，未实测）
+
+- **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** `🔓 开源` `💻 本地` — 约 152k 星。节点式工作流，控制力最强、生态插件最多，适合愿意搭流程的进阶用户与批量生产。
+- **[AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** `🔓 开源` `💻 本地` — 约 165k 星。经典 WebUI，教程与扩展存量最大；新项目可先对比 ComfyUI 的维护活跃度再选。
+- **[lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)** `🔓 开源` `💻 本地` — 约 54k 星。主打「少调参、出好图」，本地新手上手最快。
+- **[invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI)** `🔓 开源` `💻 本地` — 约 29k 星。面向创作者的本地生图界面，画布式编辑体验较完整。
+- **[huggingface/diffusers](https://github.com/huggingface/diffusers)** `🔓 开源` `🔌 API` — 约 35k 星。开发者用 Python 调扩散模型的标准库，做产品集成从这里起步。
+
+### 🎬 开源视频生成（未实测）
+
+- **[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)** `🔓 开源` `💻 本地` — 约 20k 星。阿里通义万相开源视频模型，文生视频/图生视频，本地部署对显存要求高，先看仓库硬件说明。
+- **[Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo)** `🔓 开源` `💻 本地` — 约 13k 星。腾讯混元开源视频模型，适合研究与二次开发。
+- **[Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video)** `🔓 开源` `💻 本地` — 约 12k 星。主打生成速度的开源视频模型，适合快速出草稿再精修。
+
+### 🎞️ Agent 驱动的视频编辑（HTML 出片，未实测）
+
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `🔓 开源` — 109,675 星（2026-12-18 核验），Apache-2.0。HeyGen 开源 AI 视频编辑器：写 HTML/CSS/JS 渲染确定性 MP4，可用自己的素材改片，也可让 Codex / Claude Code 通过 Skills 驱动出片；与 Wan2.2 一类「模型生成画面」不同，它是「代码排版出片」，适合口播字幕、产品演示、数据动画等可模板化视频。云端 Studio 有免费档（以官网为准）。
+
+### 选型避坑
+
+1. 先分清需求：偶尔配图用 ChatGPT 官方生图就够，别一上来装本地全家桶；要批量、可控、离线才上 ComfyUI 一类。
+2. 本地生图/视频先看显存：视频模型普遍吃显存，跑不动时优先云端服务或更小的模型档位，别盲目下载几十 GB 权重。
+3. 模型权重只从官方仓库/Hugging Face 官方页下载，来路不明的「整合包」有捆绑与后门风险。
+4. 商用前核许可证：开源工具与模型权重许可证不同，逐个看仓库 LICENSE，别默认可商用。
+
+### 🧾 社区实操教程（未实测）
+
+- **[品牌 AI Studio 海报工作流（中文实操）](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)** `🔌 API` — 社区自荐（Issue #21，Ace Data Cloud 团队已披露）：把 GPT Image 编辑接口做成可交付海报服务的中文教程，含菜单海报验收与试用流程（示例为教学虚构）；配套[图像编辑接口及参数](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/guides/openai/openai_images_edits.mdx)。2026-12-21 核验两链接可访问，未实测其接口与计费；接入第三方网关前先核上游条款与数据去向。
+
+> 完整版：[docs/image-video.md](docs/image-video.md)
+
+---
 ## 🌐 OpenAI 官方入口与产品矩阵
 
 图例：`☁️ 官方` · `🔓 开源` · `💻 本地` · `🔌 API` · `🆓 含免费额度`（2026-12-14 核验）
@@ -132,11 +516,7 @@
 4. **Operator（浏览器智能体）**：网页多步操作，表单填写与跨页面流程。
 5. **语音与图像多模态**：低延迟语音对话与对话式图像生成/局部修图。
 
-## ✍🏻 Prompt 与 Context Engineering
-
-核心原则：目标与格式先行、分隔符隔离上下文、Few-Shot 示例驱动、推理模型极简提示、一个主题一个对话。完整模板库（编程/科研/写作/数据/英语/职场 6 大场景）见 [docs/prompts.md](docs/prompts.md)。
-
-## 💻 OpenAI 官方开源与开发生态
+## 🛠️ OpenAI 官方开源与开发部署
 
 ```bash
 pip install openai                # 官方 Python SDK
@@ -154,7 +534,31 @@ npm install -g @openai/codex      # Codex CLI 终端编程助手
 | **tiktoken** | [github.com/openai/tiktoken](https://github.com/openai/tiktoken) | BPE 分词器，精确算 Token |
 | **OpenAI Cookbook** | [github.com/openai/openai-cookbook](https://github.com/openai/openai-cookbook) | 官方示例代码与工程实践 |
 
-部署与代码示例见 [docs/openai-dev-and-deploy.md](docs/openai-dev-and-deploy.md)。
+
+### 快速上手代码
+
+```bash
+pip install -U openai openai-agents   # 官方 SDK + Agents SDK
+npm install -g @openai/codex          # Codex CLI
+export OPENAI_API_KEY="sk-..."        # 只放环境变量，绝不写进代码或公开仓库
+```
+
+```python
+from openai import OpenAI
+client = OpenAI()
+resp = client.responses.create(model="gpt-5-mini", input="用三句话解释什么是 Context Engineering。")
+print(resp.output_text)   # 模型名按账号实际可用替换
+```
+
+### 开发避坑与成本控制
+
+1. **保护 API Key**：只用 `.env` 或密钥管理服务，不硬编码、不进前端、不提交公开仓库。
+2. **结构化输出替代正则解析**：要稳定 JSON 就用官方 Structured Outputs，少为解析失败重试烧 Token。
+3. **预算上限与告警**：在 [platform.openai.com](https://platform.openai.com/) 设 Monthly Budget Limit 与 Alert，防脚本死循环高额账单。
+4. **Prompt Caching + 分档模型**：固定前缀走缓存降本，简单抽取/分类用 mini/nano 档。
+5. ⚠️ **自助微调已停用**（2026-12-15 起）：ft: 模型 2027-01-14 截止，迁移见 [每日雷达](docs/radar.md)。
+
+完整部署指南（Agents SDK 示例、Docker 自托管）：[docs/openai-dev-and-deploy.md](docs/openai-dev-and-deploy.md)。
 
 ## 🛠️ 客户端、网关与自托管
 
@@ -182,6 +586,47 @@ npm install -g @openai/codex      # Codex CLI 终端编程助手
 | **ChatHub** | [github.com/chathub-dev/chathub](https://github.com/chathub-dev/chathub) | 侧边栏唤起与对比回答（10,665 星，2026-12-14 核验） |
 | **ReMynd** | [remyndai.com](https://remyndai.com) | macOS 本地照相记忆桌面应用：捕获活动窗口+本地语音转录，供 Codex 等 MCP Agent 调用（社区自荐已披露，2026-12-21 核验站点可访问，未实测；涉及屏幕捕获，启用前先看其隐私说明） |
 
+## 🔥 每日雷达精选与同类宝库
+
+每日自动收集候选、每周人工精选，完整归档与自动雷达全表见 [docs/radar.md](docs/radar.md)。下面是首页直达的精华：
+
+### 同类宝库（能当第二入口的清单，2026-12-14 核验）
+
+| 项目 | 星数 | 一句话结论 |
+| :--- | ---: | :--- |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 180,014 | 全球最大开源提示词库，可在线搜索与自托管 |
+| [EmbraceAGI/awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh) | 11,938 | 中文 ChatGPT 指南标杆，含每日热门与网站版搜索 |
+| [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts) | 9,458 | LLM 与 Agent 的提示词/框架/论文精选，工程味浓 |
+| [humanloop/awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) | 8,199 | 英文经典资源列表，工具与论文覆盖全 |
+| [sindresorhus/awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) | 6,535 | Awesome 系列作者维护，条目克制、质量门槛高 |
+| [langgptai/wonderful-prompts](https://github.com/langgptai/wonderful-prompts) | 6,397 | 中文 Prompt 精选，场景化模板多 |
+| [dontriskit/awesome-ai-system-prompts](https://github.com/dontriskit/awesome-ai-system-prompts) | 6,333 | 主流 AI 工具系统提示词合集，Agent 开发者参考 |
+| [dalinvip/Awesome-ChatGPT](https://github.com/dalinvip/Awesome-ChatGPT) | 4,211 | 中文资料汇总，持续更新，适合查漏补缺 |
+
+> ⚠️ [LiLittleCat/awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt)（21,429 星）是免费镜像站列表，时效与隐私风险高，只作了解，不推荐把重要对话放进不明镜像站。
+
+### 自动雷达新晋 Top 5（2026-12-24 自动抓取，星数当日口径，未人工实测）
+
+| 项目 | 星数 | 一句话 |
+| :--- | ---: | :--- |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 42,055 | Skydive 开源平替：语音+看屏操作 Mac，可接任意模型 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 37,113 | 1.2 MB 纯 Rust 3D 建模引擎，专为 AI Agent 设计 |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 11,586 | 向数据经纪商批量发送退出/删除请求的开源脚本 |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 9,220 | 港大「玩游戏学任何东西」Agent 学习框架 |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 7,958 | 三平台 Skydive 开源平替（Mac/Windows/Linux） |
+
+> 授权屏幕录制/辅助功能权限类工具（freefall、opensky 等）启用前先读其安全说明。自动雷达全表与每日人工候选：[docs/radar.md](docs/radar.md)。
+
+---
+
+## 💰 AI 搞钱与羊毛
+
+- **[AI薅羊毛日报 hao.itis.chat](https://hao.itis.chat)** — 免费额度、会员白嫖、免费 Token，每日更新（维护者运营）
+- **[搞钱项目实证库 money.itis.chat](https://money.itis.chat)** — 只收有真实变现证据的案例，收入数字标注来源与口径
+- **原则**：无实证的不收录；镜像站、代充、共享账号只作避坑提示、不作推荐；自荐项目必须披露利益相关
+
+---
+
 ## 📚 学习路径与经典论文
 
 - 🌱 新手：[新手上手](docs/getting-started.md) → [Prompt 大全](docs/prompts.md) → [Learn Prompting 中文课](https://learnprompting.org/zh-Hans/docs/intro)
@@ -201,10 +646,18 @@ npm install -g @openai/codex      # Codex CLI 终端编程助手
 2. **怎么减少幻觉？** 事实查询开联网/Deep Research 并核引用；代码场景给足工作区上下文；重要结论二次核验。
 3. **订阅还是 API？** 日常使用买订阅，接产品用 API，两套账分开；API 后台设预算上限。
 4. **自荐项目怎么收录？** 提 Issue 并披露利益相关，按 [CONTRIBUTING.md](CONTRIBUTING.md) 标准审核，72 小时内回复。
+5. **投稿是自动核实采纳的吗？** 是。维护流程每天自动巡查新 Issue/PR，逐条联网核实（链接可达、星数/许可证/维护状态、是否披露利益相关），达标的直接收录进对应板块并在 Issue 回复致谢关闭；镜像/代充/共享账号、灰产、离题或未披露自荐的礼貌拒绝并说明理由。收录条目一律标注核验日期与实测/未实测。
 
 ## 🤝 参与贡献
 
 欢迎 Issue / PR：提交前读 [CONTRIBUTING.md](CONTRIBUTING.md)；维护者与 AI Agent 读 [AGENTS.md](AGENTS.md)。
+
+**投稿处理流程（自动核实、快速采纳）**：
+
+1. 提 Issue 或 PR，自荐必须披露利益相关（是作者/团队成员就直说，不扣分；隐瞒才拒绝）。
+2. 维护流程每日自动巡查，72 小时内逐条核实：链接是否可达、项目是否仍在维护、星数与许可证、与本仓板块是否相关。
+3. 达标即收录进对应板块（首页优先露出），标注核验日期、实测/未实测与自荐披露，并在 Issue 回复收录位置后关闭。
+4. 镜像站、代充、共享账号池、灰产、纯竞品或离题内容不收录，回复说明理由后关闭。
 
 ### 📈 Star History
 
