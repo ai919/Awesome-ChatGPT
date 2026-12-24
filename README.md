@@ -169,6 +169,7 @@ npm install -g @openai/codex      # Codex CLI 终端编程助手
 - **[One API](https://github.com/songquanpeng/one-api)** `🔓 开源` `☁️ 自托管` — 接口管理与额度分发（37,561 星，2026-12-14 核验）
 - **[LiteLLM](https://github.com/BerriAI/litellm)** `🔓 开源` `🔌 API` — 多模型统一 OpenAI 格式网关
 - **[ai-panel](https://github.com/ai-dashboad/ai-panel)** `🔓 开源` `☁️ 自托管` — MIT 自托管 AI API 网关（Go + React）：OpenAI/Anthropic 双协议、多上游密钥池故障转移、预付余额与 RPM/TPM 限流，Docker 部署（39 星，2026-12-20 核验，社区自荐已披露、未实测；对外售卖额度前先确认上游条款）
+- **[Orikite 知鸢](https://github.com/2092372408-pixel/Orikite)** `💻 本地` `🔌 API` — 按课程保留学习上下文的 OpenAI 兼容学习客户端：PDF/讲义拆章节、按课程分别保留追问记录，桌面端可接 OpenAI API 或自定义兼容服务，另有[网页试学](https://edupilot.online/?lang=zh)（6 星，2026-12-24 核验，团队自荐已披露、未实测；非商业许可，模型调用费用另计）
 
 ## 🧩 浏览器插件与效率工具
 
