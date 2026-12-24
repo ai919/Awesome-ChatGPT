@@ -2,6 +2,8 @@
 
 # 🤖 Awesome ChatGPT & OpenAI 中文全指南
 
+![Awesome ChatGPT 中文全指南](assets/social-preview.png)
+
 **ChatGPT 用不好、跟不上新模型、找不到靠谱工具？这一份就够了。**
 
 新手 30 分钟上手 · 可直接复制的 Prompt 模板 · 最新模型实战案例 · 编程智能体选型 · 每日更新不落伍
