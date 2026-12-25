@@ -20,7 +20,7 @@
 
 > **这份指南解决三个问题**：① 新手不知道从哪下手、怕踩假站代充的坑；② 老手跟不上 GPT-6.3 Astra、GPT-Live 这类新模型，不知道怎么用才不烧额度；③ 开发者与创作者在 Agents、MCP、编程智能体、生图视频里选型无从下手。每条标注核验日期，实测与未实测分开写，不堆无脑链接。
 >
-> 🆕 **最近更新（2026-12-25）**：新增「新闻动态」与「最新模型实战案例」两板块；首页重排为先目录、按问题找。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
+> 🆕 **最近更新（2026-12-25）**：ChatGPT/Codex 上线声音生成（付费档）、GPT-Ada《Animating worlds》官方预览、Intel Mac 支持 2027-01-15 终止提醒；新增「新闻动态」与「最新模型实战案例」两板块，首页重排为先目录、按问题找。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
 >
 > ⭐ 如果这份指南帮你省了时间，点一颗 Star 就是最好的支持，也能让你在 GitHub 收藏里随时找回它。
 
@@ -66,7 +66,7 @@
 
 ---
 
-## 🔥 本周精选（2026-12-18，12-19 / 12-23 增补）
+## 🔥 本周精选（2026-12-18，12-19 / 12-23 / 12-25 增补）
 
 > 每周人工精选一期，旧期归档 [docs/radar.md](docs/radar.md)。
 
@@ -80,6 +80,10 @@
 
 - ⭐️⭐️⭐️ **[GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/)** `☁️ 官方`（12-23 增补）— 2026-12-18 发布：全双工视频语音，ChatGPT 同时听、说、看（实时视频 + 屏幕共享），Plus/Pro/Business/Enterprise 默认语音模型，Free/Go 用 Quip 轻量版；新增普通话等 15 个声音，API 同步开放
 - ⚠️ **自助微调停用（12-19 增补）** — 还在跑 ft: 模型的团队注意 2027-01-14 硬截止，盘点与迁移路径见 [每日雷达](docs/radar.md)
+- ⭐️⭐️⭐️ **[ChatGPT / Codex 声音生成](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex)** `☁️ 官方`（12-25 增补）— 12-23/24 上线：用文字生成并分层叠加立体声音效、环境音、纯音乐与脚本语音，给视频/动画/游戏配声；所有付费档（Go 起）网页与桌面端可用，ChatGPT 需用 Work 高推理、Instant 不可用，API 暂未开放；不支持克隆声音、不支持编辑已有录音，输出带 SynthID 水印（2026-12-25 核验官方帮助中心，未实测）
+- ⭐️⭐️ **[Animating worlds：GPT-Ada 做可编辑动画](https://openai.com/index/animating-worlds/)** `☁️ 官方`（12-25 增补）— 2026-12-23 官方研究预览：GPT-Ada 写代码调用专业 3D 工具做角色、环境、运镜与音效，每个元素可独立编辑复用；仍仅限 Voyager 邀请制企业/科研机构，普通订阅用不上，别信「Ada 账号」售卖
+- ⭐️⭐️ **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)**（12,387 星，Apache-2.0，2026-12-25 核验）— NVIDIA 开源的隔离式 computer-use Agent 实验工具：在独立目标机/VM 上跑桌面、浏览器与终端任务，沙箱、凭据分离与工具审批可审计；定位研究实验、未实测，适合想安全研究「AI 操作电脑」的人，日常办公先看 Skydive/Freefall 一类
+- ⚠️ **Intel Mac 支持终止（12-25 增补）** — 2027-01-15 起 ChatGPT 桌面端、Codex CLI 与 IDE 扩展不再官方支持 Intel Mac（现有安装不远程禁用、网页版可用）；ChatGPT Classic 计划 2027-01-30 退役，见 [官方帮助中心](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
 
 上期（2026-12-16 编程智能体精选）与更早各期已归档至 [docs/radar.md](docs/radar.md)。
 
@@ -93,6 +97,9 @@
 
 | 日期 | 动态 | 一句话 | 出处 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-24 | **ChatGPT / Codex 声音生成** | 文字生成立体声音效/环境音/纯音乐/脚本语音，付费档（Go 起）网页与桌面端，API 暂未开放，带 SynthID 水印 | [官方帮助中心](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) |
+| 2026-12-23 | **Animating worlds（GPT-Ada）** | GPT-Ada 写代码操控 3D 工具做可逐项编辑的动画，Voyager 邀请制预览，普通订阅不含 | [官方发布](https://openai.com/index/animating-worlds/) |
+| 2026-12-25 核验 | ⚠️ Intel Mac 支持终止 | 2027-01-15 起桌面端/Codex CLI/IDE 扩展不再官方支持 Intel Mac，Classic 2027-01-30 退役 | [官方帮助中心](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex) |
 | 2026-12-22 | ChatGPT for Financial Services | 面向金融服务行业的 ChatGPT 产品发布 | [OpenAI 产品更新](https://openai.com/news/product-releases/) |
 | 2026-12-21 | **OpenAI Voyager + GPT-Ada** | 前沿模型伙伴计划：少数企业/科研机构邀请制提前用最强模型 GPT-Ada，普通订阅不含 | [官方公告](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596) · [申请说明](https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization) |
 | 2026-12-21 | GPT-6.2 Cyber | 面向网络安全场景的模型发布 | [OpenAI 产品更新](https://openai.com/news/product-releases/) |

@@ -85,6 +85,16 @@
 - **Bndrwe/bob**（链接见下方自动雷达区）（3,080 星，MIT，2026-12-23 核验）— 为 AI Agent 设计的 3D 建模、灯光与路径追踪渲染引擎，单文件约 1.16 MB、零依赖（作者自述）；12-18 建仓、项目极新，未实测，先入候选观察
 - **nexu-io/opentv**（链接见下方自动雷达区）（2,226 星，Apache-2.0，2026-12-23 核验）— 开源短剧/动态漫画模板与工作流，面向 20+ 编程 Agent（Claude Code、Codex 等）；宣传含播放量与收入暗示、未见实证，只作工具候选、不作搞钱背书，未实测
 
+## 每日候选（2026-12-25 人工核验）
+
+- **[ChatGPT / Codex 声音生成](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex)** `☁️ 官方动态` — 12-23/24 上线：专用文本生音频模型生成立体声音效、环境音、纯音乐与脚本语音并可分层叠加；所有付费档（Go 起）网页与桌面端可用，ChatGPT 需 Work 高推理、Instant 不可用，API 暂未开放；不支持声音克隆、不支持编辑已有录音，输出嵌入 SynthID 水印。已进 README 本周精选与新闻动态（2026-12-25 核验官方帮助中心，未实测）
+- **[Animating worlds](https://openai.com/index/animating-worlds/)** `☁️ 官方动态` — 2026-12-23 官方研究预览：GPT-Ada 通过写代码调用专业 3D 工具制作角色、环境、灯光、运镜与音效，元素可独立编辑；仅 Voyager 邀请制企业/科研机构早期访问，普通订阅不含。已进 README 本周精选与新闻动态
+- ⚠️ **[Intel Mac 支持终止](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)** `☁️ 官方动态` — 2027-01-15 起 ChatGPT 桌面端、Codex CLI 与 IDE 扩展不再官方支持 Intel Mac（不远程禁用现有安装、网页版可用），ChatGPT Classic 计划 2027-01-30 退役；Apple Silicon 上误装 Intel 版的请换原生版（2026-12-25 核验）
+- **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)**（12,387 星，Apache-2.0，2026-12-25 核验）— NVIDIA 开源隔离式 computer-use Agent 实验工具：在独立目标机/VM 上执行桌面、浏览器与终端任务，沙箱策略、凭据分离、工具审批与录制回放可审计；定位研究实验、未实测，已进 README 本周精选
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**（170,214 星，MIT，2026-12-25 核验）— 给编程 Agent 的 UI/UX 设计 Skill：194 类行业推理规则、80 种风格与配色/字体/交付检查清单，兼容 Codex 等多 Agent；未实测，先入候选观察，安装前留意其 Premium 版 upsell
+- **stablyai/orca 星数刷新**（链接见 README 本周精选）— 211,095 星（2026-12-25 核验），较 12-18 收录时 192,186 星一周涨约 1.9 万，仍是 Agent 编排层涨星最猛的一个
+- 自动雷达 12-24 期无新晋项目（同 15 条星数更新，freefall 42,055 星居首）；X trending 今日无返回，X 精选板块继续顺延不硬凑
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -102,6 +112,8 @@
 - 2026-12-21：社区自荐 2 条收录（ReMynd 进效率工具、AceDataCloud 海报工作流进生图视频），自动雷达新晋 explainer-video/fast-anything/clipy 人工核验；X 精选因 trending 只有体育话题继续顺延
 - 2026-12-22：Issue #22 采纳——自动雷达脚本新增 homepage「官网」链接，f-ck_data_brokers 补官网进人工候选；自动雷达新晋 omega/tern/Captae 人工核验
 - 2026-12-23：GPT-Live-1.2 全双工视频语音官方动态补收；社区自荐 PR #24 Offhand AI 收录进 Agents/MCP；自动雷达新晋 MRNote/bob/opentv 人工核验；X trending 无 AI 话题，X 精选继续顺延
+- 2026-12-24：社区自荐 Issue #25 Orikite 收录进 README 客户端区；自动雷达无新晋项目（同 15 条星数更新）
+- 2026-12-25：ChatGPT/Codex 声音生成与 GPT-Ada《Animating worlds》官方动态、Intel Mac 支持终止提醒进 README 本周精选/新闻动态；NVIDIA/NOCA 与 ui-ux-pro-max-skill 人工核验，Orca 星数刷新至 211,095；X trending 无返回，X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 
