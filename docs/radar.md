@@ -95,6 +95,12 @@
 - **stablyai/orca 星数刷新**（链接见 README 本周精选）— 211,095 星（2026-12-25 核验），较 12-18 收录时 192,186 星一周涨约 1.9 万，仍是 Agent 编排层涨星最猛的一个
 - 自动雷达 12-24 期无新晋项目（同 15 条星数更新，freefall 42,055 星居首）；X trending 今日无返回，X 精选板块继续顺延不硬凑
 
+## 每日候选（2026-12-26 人工核验）
+
+- **[ChatGPT 与 Codex 共享额度池](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)** `☁️ 官方动态` — 12 月起 Plus/Pro/Business 共用一池、按 Token 计，高推理/Voice/生图占额度，Instant 文字聊天不限量不占额度；已进 README 本周精选与新闻动态（2026-12-26 核验官方帮助中心）
+- **[NVlabs/nanolize](https://github.com/NVlabs/nanolize)**（3,078 星，Apache-2.0，2026-12-26 核验）— 自动雷达 12-25 期新晋：NVIDIA 开源「纳米化」工具集，nano-skill 教 Agent 写精简代码、nanolize 重写存量仓库并冻结行为校验（作者自报平均省 45%–59% Token，未独立复现），另含 Nano Code2Video 多 Agent 动画管线；支持 Codex/Claude Code，未实测，先入候选观察
+- 自动雷达 12-25 期其余 14 条均为已收录项目星数更新（freefall 43,100 星居首）；X trending 今日只有体育话题，X 精选板块继续顺延不硬凑
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -114,6 +120,7 @@
 - 2026-12-23：GPT-Live-1.2 全双工视频语音官方动态补收；社区自荐 PR #24 Offhand AI 收录进 Agents/MCP；自动雷达新晋 MRNote/bob/opentv 人工核验；X trending 无 AI 话题，X 精选继续顺延
 - 2026-12-24：社区自荐 Issue #25 Orikite 收录进 README 客户端区；自动雷达无新晋项目（同 15 条星数更新）
 - 2026-12-25：ChatGPT/Codex 声音生成与 GPT-Ada《Animating worlds》官方动态、Intel Mac 支持终止提醒进 README 本周精选/新闻动态；NVIDIA/NOCA 与 ui-ux-pro-max-skill 人工核验，Orca 星数刷新至 211,095；X trending 无返回，X 精选继续顺延
+- 2026-12-26：ChatGPT/Codex 共享额度池官方动态补收进 README 本周精选/新闻动态；自动雷达新晋 NVlabs/nanolize 人工核验；X trending 只有体育话题，X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 

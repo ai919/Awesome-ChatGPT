@@ -6,7 +6,8 @@
 > 每日维护巡查官方渠道更新本表，只收官方发布与重要政策变化，链官方出处、标注日期；传闻与二手转述不进本表（完整归档：本页）。
 
 | 日期 | 动态 | 一句话 | 出处 |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
+| 2026-12-26 核验 | **ChatGPT / Codex 共享额度池** | 12 月起 Plus/Pro/Business 的用量额度在 ChatGPT 与 Codex 之间共用一池、按 Token 计；高推理/高级模型、Voice、生图占额度，Instant 文字聊天不限量、不占额度（联网/附件/Python 亦然）；Plus 与 Business Standard 为 5 小时+每周双限，Pro 与 Business Premium 仅每周限；设置 → Usage 查剩余额度与重置时间 | [官方帮助中心](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) |
 | 2026-12-24 | **ChatGPT / Codex 声音生成** | 文字生成立体声音效/环境音/纯音乐/脚本语音，付费档（Go 起）网页与桌面端，Work 高推理可用、Instant 与 API 暂不可用，不支持克隆声音与编辑已有录音，输出带 SynthID 水印（2026-12-25 核验） | [官方帮助中心](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) |
 | 2026-12-23 | **Animating worlds（GPT-Ada）** | GPT-Ada 写代码操控专业 3D 工具做可逐项编辑的动画与世界，Voyager 邀请制研究预览，普通订阅不含 | [官方发布](https://openai.com/index/animating-worlds/) |
 | 2026-12-25 核验 | ⚠️ Intel Mac 支持终止 | 2027-01-15 起 ChatGPT 桌面端、Codex CLI（含 codex exec）与 IDE 扩展不再官方支持 Intel Mac，现有安装不远程禁用、网页版可用；ChatGPT Classic 计划 2027-01-30 退役 | [官方帮助中心](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex) |
@@ -34,3 +35,4 @@
 - 2026-12-23：Animating worlds（GPT-Ada 可编辑动画预览）发布
 - 2026-12-24：ChatGPT / Codex 声音生成上线（付费档）
 - 2026-12-25 核验：Intel Mac 官方支持 2027-01-15 终止、ChatGPT Classic 2027-01-30 退役
+- 2026-12-26 核验：ChatGPT / Codex 共享额度池（Plus/Pro/Business，Instant 不占额度）
