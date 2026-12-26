@@ -227,6 +227,7 @@
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 个人快速部署 | 一键 Vercel/Docker，轻量够用 | 未实测，2026-12-14 核验链接 |
 | [LiteLLM](https://github.com/BerriAI/litellm) | 多模型统一接入 | 把各家模型封装成 OpenAI 格式的网关 | 未实测，2026-12-14 核验链接 |
 | [One API](https://github.com/songquanpeng/one-api) | 团队分发额度 | Key 分发、额度与多渠道负载均衡 | 2026-12-14 核验，37,561 星 |
+| [Alook](https://alook.ai/chatgpt-group-chat) | 多人团队与本地编程智能体协作 | Apache-2.0 开源跨平台团队聊天与多人工作空间（人类席位 $0），支持将本地 Codex、Claude Code、OpenCode 接入共享频道协作（[GitHub](https://github.com/alookai/alook)） | 2026-12-26 核验，1,700 星 |
 
 ### 桌面客户端（BYOK）
 | 方案 | 适合谁 | 一句话结论 | 状态 |
