@@ -124,28 +124,28 @@
 
 <!-- AUTO-RADAR:START -->
 
-## 🤖 自动雷达（2026-12-25 更新）
+## 🤖 自动雷达（2026-12-26 更新）
 
-本仓当前 **406 stars / 56 forks**（目标 1000 stars）。
+本仓当前 **406 stars / 57 forks**（目标 1000 stars）。
 
 近 30 天新晋高星 AI 项目（GitHub Actions 每日自动抓取，人工精选见上方本周精选）：
 
 | 项目 | 星数 | 简介 |
 | :--- | :--- | :--- |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 43,100 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 37,858 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles… |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) · [官网](https://databrokers.dev) | 11,759 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion … |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) | 9,340 | Game-Anything: Play Games. Learn Anything |
-| [saadkamal/opensky](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) | 8,280 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y… |
-| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) · [官网](https://doorlessai.github.io/explainer-video/) | 6,272 | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,… |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) | 6,220 | Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms ca… |
-| [future-agi/omega](https://github.com/future-agi/omega) · [官网](https://futureagi.com) | 4,995 | Next-generation open-source framework for long-running, self-improving autonomous AI agent… |
-| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) · [官网](https://mr-note.com) | 4,305 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspac… |
-| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 3,956 | A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependenc… |
-| [stencil-hq/tern](https://github.com/stencil-hq/tern) · [官网](https://stencil.so/tern) | 3,235 | ⌥ Terminal with the workspace wired in. Built by Stencil Labs. |
-| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) | 2,751 | Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 2,712 | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje… |
-| [sol1560/Captae](https://github.com/sol1560/Captae) | 2,633 | Local media downloader and library for macOS, Windows and Linux, with a browser extension … |
-| [nexu-io/opentv](https://github.com/nexu-io/opentv) · [官网](https://open-design.ai/studio/short-drama) | 2,499 | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templ… |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 43,918 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo… |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 38,825 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles… |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) | 9,477 | Game-Anything: Play Games. Learn Anything |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) | 8,622 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y… |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) · [官网](https://doorlessai.github.io/explainer-video/) | 6,552 | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,… |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) | 6,417 | Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms ca… |
+| [future-agi/omega](https://github.com/future-agi/omega) · [官网](https://futureagi.com) | 6,038 | Next-generation open-source framework for long-running, self-improving autonomous AI agent… |
+| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) · [官网](https://mr-note.com) | 4,365 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspac… |
+| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 4,175 | A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencie… |
+| [stencil-hq/tern](https://github.com/stencil-hq/tern) · [官网](https://stencil.so/tern) | 3,321 | ⌥ Terminal with the workspace wired in. Built by Stencil Labs. |
+| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) | 3,171 | Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | 2,780 | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje… |
+| [nexu-io/opentv](https://github.com/nexu-io/opentv) · [官网](https://open-design.ai/studio/short-drama) | 2,591 | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templ… |
+| [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) | 1,902 | Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-groun… |
+| [yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) | 1,896 | 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Ge… |
 
 <!-- AUTO-RADAR:END -->
