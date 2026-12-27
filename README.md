@@ -20,7 +20,7 @@
 
 > **这份指南解决三个问题**：① 新手不知道从哪下手、怕踩假站代充的坑；② 老手跟不上 GPT-6.3 Astra、GPT-Live 这类新模型，不知道怎么用才不烧额度；③ 开发者与创作者在 Agents、MCP、编程智能体、生图视频里选型无从下手。每条标注核验日期，实测与未实测分开写，不堆无脑链接。
 >
-> 🆕 **最近更新（2026-12-26）**：补收官方重要变化——Plus/Pro/Business 的 ChatGPT 与 Codex 已改为**共享同一额度池**（按 Token 计、Instant 文字聊天不占额度）；自动雷达新晋 NVIDIA 开源 nanolize（把仓库「纳米化」省 Token）人工核验入候选。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
+> 🆕 **最近更新（2026-12-27）**：社区投稿 Alook（多人团队与本地 Codex/Claude Code 共享频道协作，Apache-2.0 开源）核验收录进「客户端、网关与自托管」；自动雷达新晋 ontology-anything（任意数据转可溯源知识图谱）与 MacOverseas（Mac 跨区解锁助手）人工核验入候选。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
 >
 > ⭐ 如果这份指南帮你省了时间，点一颗 Star 就是最好的支持，也能让你在 GitHub 收藏里随时找回它。
 
@@ -227,6 +227,7 @@
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 个人快速部署 | 一键 Vercel/Docker，轻量够用 | 未实测，2026-12-14 核验链接 |
 | [LiteLLM](https://github.com/BerriAI/litellm) | 多模型统一接入 | 把各家模型封装成 OpenAI 格式的网关 | 未实测，2026-12-14 核验链接 |
 | [One API](https://github.com/songquanpeng/one-api) | 团队分发额度 | Key 分发、额度与多渠道负载均衡 | 2026-12-14 核验，37,561 星 |
+| [Alook](https://github.com/alookai/alook) | 多人团队与本地编程智能体协作 | Apache-2.0 开源团队聊天与多人工作空间（人类席位 $0、可自托管），把本地 Codex / Claude Code / OpenCode 接入共享频道协作，代码与订阅留在本机（[官网](https://alook.ai)）；社区投稿（PR #29，维护者已披露），未实测 | 2026-12-27 核验，1,706 星 |
 
 ### 桌面客户端（BYOK）
 | 方案 | 适合谁 | 一句话结论 | 状态 |

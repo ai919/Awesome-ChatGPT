@@ -101,6 +101,13 @@
 - **[NVlabs/nanolize](https://github.com/NVlabs/nanolize)**（3,078 星，Apache-2.0，2026-12-26 核验）— 自动雷达 12-25 期新晋：NVIDIA 开源「纳米化」工具集，nano-skill 教 Agent 写精简代码、nanolize 重写存量仓库并冻结行为校验（作者自报平均省 45%–59% Token，未独立复现），另含 Nano Code2Video 多 Agent 动画管线；支持 Codex/Claude Code，未实测，先入候选观察
 - 自动雷达 12-25 期其余 14 条均为已收录项目星数更新（freefall 43,100 星居首）；X trending 今日只有体育话题，X 精选板块继续顺延不硬凑
 
+## 每日候选（2026-12-27 人工核验）
+
+- **[Alook](https://github.com/alookai/alook)** `🔓 开源` `☁️ 自托管` — 社区投稿（PR #29，维护者已披露利益相关）：Apache-2.0 开源多人协作空间，人类席位 $0、可自托管，把本地 Codex / Claude Code / OpenCode 等编程智能体接入共享频道，代码与订阅留在本机、本地隐私过滤；1,706 星（2026-12-27 核验，官网 alook.ai 可访问），未实测，已收进 README「客户端、网关与自托管」
+- **gogoymh/ontology-anything**（链接见下方自动雷达区）· [官网](https://goyodrive.com/)（1,921 星，Apache-2.0，2026-12-27 核验）— 自动雷达 12-26 期新晋：把文本/PDF/Office/图片/音视频转成带出处溯源的本体知识图谱，Rust CLI + HTTP/gRPC，可接 OpenAI 兼容接口或本地模型，作者自报基准分数未独立复现；12-06 建仓、未实测，先入候选观察
+- **yushu-ing/MacOverseas**（链接见下方自动雷达区）· [官网](https://yushu-ing.github.io/MacOverseas/)（1,944 星，GPL-3.0，2026-12-27 核验）— 自动雷达 12-26 期新晋：开源 macOS 跨区解锁助手，面向 Apple 智能 / Siri ChatGPT 扩展等外区能力；12-16 建仓、未实测。⚠️ 涉及系统地区与安全设置变更、应用为 Ad-hoc 签名未公证，启用前务必先读其权限边界与风险声明并自行审查源码
+- 自动雷达 12-26 期其余 13 条均为已收录项目星数更新（freefall 43,918 星居首）；X trending 今日只有体育话题，X 精选板块继续顺延不硬凑
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -121,6 +128,7 @@
 - 2026-12-24：社区自荐 Issue #25 Orikite 收录进 README 客户端区；自动雷达无新晋项目（同 15 条星数更新）
 - 2026-12-25：ChatGPT/Codex 声音生成与 GPT-Ada《Animating worlds》官方动态、Intel Mac 支持终止提醒进 README 本周精选/新闻动态；NVIDIA/NOCA 与 ui-ux-pro-max-skill 人工核验，Orca 星数刷新至 211,095；X trending 无返回，X 精选继续顺延
 - 2026-12-26：ChatGPT/Codex 共享额度池官方动态补收进 README 本周精选/新闻动态；自动雷达新晋 NVlabs/nanolize 人工核验；X trending 只有体育话题，X 精选继续顺延
+- 2026-12-27：社区投稿 PR #29 Alook 核验收录进 README 自托管区；自动雷达新晋 ontology-anything/MacOverseas 人工核验；X trending 只有体育话题，X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 
