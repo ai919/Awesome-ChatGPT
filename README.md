@@ -20,7 +20,7 @@
 
 > **这份指南解决三个问题**：① 新手不知道从哪下手、怕踩假站代充的坑；② 老手跟不上 GPT-6.3 Astra、GPT-Live 这类新模型，不知道怎么用才不烧额度；③ 开发者与创作者在 Agents、MCP、编程智能体、生图视频里选型无从下手。每条标注核验日期，实测与未实测分开写，不堆无脑链接。
 >
-> 🆕 **最近更新（2026-12-27）**：社区投稿 Alook（多人团队与本地 Codex/Claude Code 共享频道协作，Apache-2.0 开源）核验收录进「客户端、网关与自托管」；自动雷达新晋 ontology-anything（任意数据转可溯源知识图谱）与 MacOverseas（Mac 跨区解锁助手）人工核验入候选。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
+> 🆕 **最近更新（2026-12-28）**：社区投稿 Sofia MCP（从 ChatGPT 等 MCP 客户端排期发布社交帖，产品方已披露）核验收录进 Agents/MCP 行业实战；自动雷达新晋 blood-browser（26 MB 单文件无头浏览器，MIT）人工核验入候选。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
 >
 > ⭐ 如果这份指南帮你省了时间，点一颗 Star 就是最好的支持，也能让你在 GitHub 收藏里随时找回它。
 
@@ -483,6 +483,8 @@
 - **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** `🆓 免费` `MCP` — 作者自荐并已披露利益相关（Issue #17）：免鉴权 Remote MCP（`https://healthvietnam.com/mcp`）与 5 个可安装 `SKILL.md` 临床/检验/营养技能包，配套多语言医学科普目录与临床计算器（BMI/TDEE 用 WHO 亚太标准、eGFR 用 CKD-EPI 2021）。仓库 2 星、CC BY 4.0，2026-12-17 核验站点可访问，未实测 MCP 调用；内容仅供健康科普与信息查询，不替代医疗诊断或处方。
 
 - **[Offhand AI](https://offhandapp.com/mcp)** `MCP` — Offhand AI 团队自荐并已披露利益相关（PR #24）：免费 Remote MCP 团队协作平台，可在 ChatGPT、Claude、Codex、Gemini、Muse 之间交接任务，支持状态跟踪、交付物回传与文件附件；官方说明为三件套任务工具（list_todos / add_task / update_task）加 OAuth 授权。2026-12-23 核验页面可访问，未实测交接流程；接入前先确认每个智能体的授权范围，断开即撤销访问。
+
+- **[Sofia MCP](https://docs.sofia-post.com/en/developers/mcp-clients)** `MCP` — 产品方自荐并已披露利益相关（Issue #30）：托管式 Remote MCP（`https://mcp.sofia-post.com`，OAuth 授权），支持 MCP 的 ChatGPT 等客户端可查询已连接社交账号、为确认过的文案排期发布并看表现；公开配置仓 [badjilounes/sofia-mcp](https://github.com/badjilounes/sofia-mcp) 仅含注册清单与客户端配置（0 星，MIT 只覆盖仓内文件，托管服务受其条款约束）。2026-12-28 核验文档/定价/配置仓可访问，未实测发布流程；投稿方称免费版每平台每月 4 条（以[定价页](https://www.sofia-post.com/en/pricing)为准），大陆可用性未验证。授权前核对权限范围，发布/删除类操作先人工确认。
 
 ### 选型避坑
 

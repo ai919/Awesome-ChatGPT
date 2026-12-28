@@ -108,6 +108,12 @@
 - **yushu-ing/MacOverseas**（链接见下方自动雷达区）· [官网](https://yushu-ing.github.io/MacOverseas/)（1,944 星，GPL-3.0，2026-12-27 核验）— 自动雷达 12-26 期新晋：开源 macOS 跨区解锁助手，面向 Apple 智能 / Siri ChatGPT 扩展等外区能力；12-16 建仓、未实测。⚠️ 涉及系统地区与安全设置变更、应用为 Ad-hoc 签名未公证，启用前务必先读其权限边界与风险声明并自行审查源码
 - 自动雷达 12-26 期其余 13 条均为已收录项目星数更新（freefall 43,918 星居首）；X trending 今日只有体育话题，X 精选板块继续顺延不硬凑
 
+## 每日候选（2026-12-28 人工核验）
+
+- **[Sofia MCP](https://docs.sofia-post.com/en/developers/mcp-clients)** `MCP` — 社区投稿（Issue #30，产品方已披露利益相关）：托管式 Remote MCP，OAuth 授权后从 ChatGPT 等 MCP 客户端查询已连接社交账号、排期发布确认过的文案；公开配置仓 0 星、仅配置与说明。2026-12-28 核验文档/定价/配置仓可访问，未实测，已收进 [Agents / MCP 行业实战](agents-mcp.md)
+- **context-dot-dev/blood-browser**（链接见下方自动雷达区）· [官网](https://bloodbrowser.context.dev)（3,367 星，MIT，2026-12-28 核验）— 自动雷达 12-27 期新晋：用 Blood 语言从零写的 26 MB 单文件无头浏览器（无 Chromium 内核），面向抓取与自动化，支持 HTML/Markdown/截图/Playwright 兼容；项目极新、未实测，先入候选观察。抓取类工具使用前请确认目标站点条款与 robots 规则
+- 自动雷达 12-27 期其余 14 条均为已收录项目星数更新（freefall 44,847 星居首）；X trending 今日只有体育话题，X 精选板块继续顺延不硬凑
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -129,6 +135,7 @@
 - 2026-12-25：ChatGPT/Codex 声音生成与 GPT-Ada《Animating worlds》官方动态、Intel Mac 支持终止提醒进 README 本周精选/新闻动态；NVIDIA/NOCA 与 ui-ux-pro-max-skill 人工核验，Orca 星数刷新至 211,095；X trending 无返回，X 精选继续顺延
 - 2026-12-26：ChatGPT/Codex 共享额度池官方动态补收进 README 本周精选/新闻动态；自动雷达新晋 NVlabs/nanolize 人工核验；X trending 只有体育话题，X 精选继续顺延
 - 2026-12-27：社区投稿 PR #29 Alook 核验收录进 README 自托管区；自动雷达新晋 ontology-anything/MacOverseas 人工核验；X trending 只有体育话题，X 精选继续顺延
+- 2026-12-28：社区投稿 Issue #30 Sofia MCP 核验收录进 Agents/MCP 行业实战；自动雷达新晋 blood-browser 人工核验；X trending 只有体育话题，X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 
