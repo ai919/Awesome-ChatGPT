@@ -114,6 +114,13 @@
 - **context-dot-dev/blood-browser**（链接见下方自动雷达区）· [官网](https://bloodbrowser.context.dev)（3,367 星，MIT，2026-12-28 核验）— 自动雷达 12-27 期新晋：用 Blood 语言从零写的 26 MB 单文件无头浏览器（无 Chromium 内核），面向抓取与自动化，支持 HTML/Markdown/截图/Playwright 兼容；项目极新、未实测，先入候选观察。抓取类工具使用前请确认目标站点条款与 robots 规则
 - 自动雷达 12-27 期其余 14 条均为已收录项目星数更新（freefall 44,847 星居首）；X trending 今日只有体育话题，X 精选板块继续顺延不硬凑
 
+## 每日候选（2026-12-29 人工核验）
+
+- **[硅基流动 SiliconFlow](https://cloud.siliconflow.cn)** `🔌 API` — 社区投稿（Issue #32，投稿人已披露 AFF 邀请关系）：国内 OpenAI 兼容模型 API 平台（接口 `https://api.siliconflow.cn/v1`），可接入各类 ChatGPT 客户端；2026-12-29 核验官网可访问，未实测。按本仓规则只收官网中性链接、不收 AFF 邀请链接；投稿提及的邀请代金券活动截止 2026-12-31、需实名后手动领取，以官网活动页为准，已收进 README「客户端、网关与自托管」
+- **superdesk-one/superdesk**（链接见下方自动雷达区）· [官网](https://superdesk.one)（2,050 星，2026-12-29 核验；仓库未见许可证文件）— 自动雷达 12-28 期新晋：代币化股票/RWA/加密市场分析台，20 个市场雷达+Telegram 提醒，并提供只读 MCP Server 供 Agent 读取（MCP 为付费档）；12-20 建仓、未实测，与 ChatGPT 生态仅 MCP 一环相关，先入候选观察。⚠️ 交易类工具、数据仅供研究非投资建议，付费订阅前先核其定价与退款条款
+- 社区投稿 Issue #31「卡网大全」未收录：站点主体为中转站/卡网商品（代充、共享号等渠道）比价导航并含返利合作位，按本仓规则镜像/代充/共享账号渠道不作推荐（官方订阅地区比价部分本身合规，欢迎拆分后单独投稿）；已回复说明并关闭
+- 自动雷达 12-28 期其余 14 条均为已收录项目星数更新（freefall 45,777 星居首）；X trending 今日无 AI 话题返回，X 精选板块继续顺延不硬凑
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -136,6 +143,7 @@
 - 2026-12-26：ChatGPT/Codex 共享额度池官方动态补收进 README 本周精选/新闻动态；自动雷达新晋 NVlabs/nanolize 人工核验；X trending 只有体育话题，X 精选继续顺延
 - 2026-12-27：社区投稿 PR #29 Alook 核验收录进 README 自托管区；自动雷达新晋 ontology-anything/MacOverseas 人工核验；X trending 只有体育话题，X 精选继续顺延
 - 2026-12-28：社区投稿 Issue #30 Sofia MCP 核验收录进 Agents/MCP 行业实战；自动雷达新晋 blood-browser 人工核验；X trending 只有体育话题，X 精选继续顺延
+- 2026-12-29：社区投稿 Issue #32 硅基流动去 AFF 中性收录进 README 网关区、Issue #31 卡网大全（代充/共享号渠道导航）拒绝关闭；自动雷达新晋 superdesk 人工核验入候选；X trending 无 AI 话题，X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 
