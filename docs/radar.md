@@ -121,6 +121,12 @@
 - 社区投稿 Issue #31「卡网大全」未收录：站点主体为中转站/卡网商品（代充、共享号等渠道）比价导航并含返利合作位，按本仓规则镜像/代充/共享账号渠道不作推荐（官方订阅地区比价部分本身合规，欢迎拆分后单独投稿）；已回复说明并关闭
 - 自动雷达 12-28 期其余 14 条均为已收录项目星数更新（freefall 45,777 星居首）；X trending 今日无 AI 话题返回，X 精选板块继续顺延不硬凑
 
+## 每日候选（2026-12-30 人工核验）
+
+- **[Codex Cloud 浏览器预览 iPhone / iPad 应用](https://help.openai.com/en/articles/20001545-using-codex-cloud)** `☁️ 官方动态` — 12-28 宣布：有 Codex Cloud 权限的 Plus/Pro/Business 用户可在云任务里描述 iOS 应用、浏览器直接试玩预览并指挥修改，无需先装 Xcode；预览不安装，真机安装仍需 Mac + Xcode，Android / Apple Watch 不支持。已进 README 本周精选与新闻动态（2026-12-30 核验官方帮助中心，未实测）
+- **[Codex Reset Tracker](https://codex-reset.opentunnel.asia/)** `🔓 开源` `免费` — 社区自荐（Issue #33，利益相关已披露，非 OpenAI 官方）：追溯 Codex 全局额度重置原始公告，区分已确认重置、待确认公告与额外额度，支持 RSS、CSV 导出与免费只读 API，另含 Claude Code / Antigravity 追踪；MIT 开源仓 0 星（2026-12-30 核验站点可访问），未实测 API，已收进 README「浏览器插件与效率工具」。个人剩余额度仍以 ChatGPT 设置 → Usage 为准
+- 自动雷达 12-29 期无新晋项目（同 15 条星数更新，freefall 46,593 星居首）；X trending 今日只有体育/政治话题，X 精选板块继续顺延不硬凑
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -144,6 +150,7 @@
 - 2026-12-27：社区投稿 PR #29 Alook 核验收录进 README 自托管区；自动雷达新晋 ontology-anything/MacOverseas 人工核验；X trending 只有体育话题，X 精选继续顺延
 - 2026-12-28：社区投稿 Issue #30 Sofia MCP 核验收录进 Agents/MCP 行业实战；自动雷达新晋 blood-browser 人工核验；X trending 只有体育话题，X 精选继续顺延
 - 2026-12-29：社区投稿 Issue #32 硅基流动去 AFF 中性收录进 README 网关区、Issue #31 卡网大全（代充/共享号渠道导航）拒绝关闭；自动雷达新晋 superdesk 人工核验入候选；X trending 无 AI 话题，X 精选继续顺延
+- 2026-12-30：Codex Cloud iPhone/iPad 浏览器预览官方动态进 README 本周精选/新闻动态；社区自荐 Issue #33 Codex Reset Tracker 核验收录进 README 效率工具；自动雷达 12-29 期无新晋项目；X trending 无 AI 话题，X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 

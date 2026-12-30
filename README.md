@@ -30,7 +30,7 @@
 - [🧭 按你的问题找](#-按你的问题找30-秒定位) · [⭐ 先看这 10 条](#-先看这-10-条编辑精选) · [🚀 新手 30 分钟上手](#-新手-30-分钟上手) · [🧭 按场景找方案](#-按场景找方案决策表) · [📖 Prompt 实战大全](#-prompt-与-context-engineering-实战大全)
 
 **跟上最新**
-- [🔥 本周精选](#-本周精选2026-12-1812-19--12-23--12-25--12-26-增补) · [🗞️ OpenAI / ChatGPT 新闻动态](#️-openai--chatgpt-新闻动态) · [🧪 最新模型实战案例](#-chatgpt-最新模型实战案例) · [🔥 每日雷达精选与同类宝库](#-每日雷达精选与同类宝库)
+- [🔥 本周精选](#-本周精选2026-12-1812-19--12-23--12-25--12-26--12-30-增补) · [🗞️ OpenAI / ChatGPT 新闻动态](#️-openai--chatgpt-新闻动态) · [🧪 最新模型实战案例](#-chatgpt-最新模型实战案例) · [🔥 每日雷达精选与同类宝库](#-每日雷达精选与同类宝库)
 
 **进阶与开发**
 - [💻 编程智能体横向对比](#-编程智能体横向对比coding-agents) · [🧩 Agents / Skills / MCP](#-agents--skills--mcp-精选) · [🎨 AI 生图与视频](#-ai-生图与视频精选) · [🛠️ 官方开源与开发部署](#️-openai-官方开源与开发部署) · [🛠️ 客户端、网关与自托管](#️-客户端网关与自托管) · [🧩 浏览器插件与效率工具](#-浏览器插件与效率工具)
@@ -66,7 +66,7 @@
 
 ---
 
-## 🔥 本周精选（2026-12-18，12-19 / 12-23 / 12-25 / 12-26 增补）
+## 🔥 本周精选（2026-12-18，12-19 / 12-23 / 12-25 / 12-26 / 12-30 增补）
 
 > 每周人工精选一期，旧期归档 [docs/radar.md](docs/radar.md)。
 
@@ -85,6 +85,7 @@
 - ⭐️⭐️ **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)**（12,387 星，Apache-2.0，2026-12-25 核验）— NVIDIA 开源的隔离式 computer-use Agent 实验工具：在独立目标机/VM 上跑桌面、浏览器与终端任务，沙箱、凭据分离与工具审批可审计；定位研究实验、未实测，适合想安全研究「AI 操作电脑」的人，日常办公先看 Skydive/Freefall 一类
 - ⭐️⭐️⭐️ **[ChatGPT 与 Codex 共享额度池](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)** `☁️ 官方`（12-26 增补）— 12 月起 Plus/Pro/Business 的用量额度在 ChatGPT 与 Codex 之间**共用一池、按 Token 计**：高推理/高级模型、Voice、生图都占额度，**Instant 文字聊天不限量、不占额度**（联网搜索、问附件、跑 Python 也算 Instant）；Plus 与 Business Standard 是「5 小时 + 每周」双限、Pro 与 Business Premium 只有每周限，额度在 设置 → Usage 查。实操含义：Codex 长任务烧掉的额度，ChatGPT Work 同样没得用，日常问答尽量切 Instant（2026-12-26 核验官方帮助中心）
 - ⭐️⭐️ **[NVlabs/nanolize](https://github.com/NVlabs/nanolize)**（3,078 星，Apache-2.0，2026-12-26 核验）— NVIDIA 开源的「纳米化」工具集：nano-skill 教 Agent 一开始就写精简代码，nanolize 把存量仓库重写成精简版并冻结行为校验（作者自报 23 个仓库平均省 45%–59% Token，未独立复现），另有 Nano Code2Video 多 Agent 做 Blender 动画片；支持 Codex/Claude Code 等，未实测，先入候选观察
+- ⭐️⭐️ **[Codex Cloud 浏览器预览 iPhone / iPad 应用](https://help.openai.com/en/articles/20001545-using-codex-cloud)** `☁️ 官方`（12-30 增补）— 12-28 宣布：有 Codex Cloud 权限的 Plus/Pro/Business 用户可在云任务里描述想做的 iOS 应用、直接在浏览器里试玩预览并指挥修改，无需先装 Xcode，手机上用同一账号打开私有链接也能试；预览不等于安装，真机安装仍需 Mac + Xcode 签名，Android / Apple Watch 预览暂不支持（2026-12-30 核验官方帮助中心，未实测）
 - ⚠️ **Intel Mac 支持终止（12-25 增补）** — 2027-01-15 起 ChatGPT 桌面端、Codex CLI 与 IDE 扩展不再官方支持 Intel Mac（现有安装不远程禁用、网页版可用）；ChatGPT Classic 计划 2027-01-30 退役，见 [官方帮助中心](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
 
 上期（2026-12-16 编程智能体精选）与更早各期已归档至 [docs/radar.md](docs/radar.md)。
@@ -99,6 +100,7 @@
 
 | 日期 | 动态 | 一句话 | 出处 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-28 | **Codex Cloud 预览 iPhone / iPad 应用** | Plus/Pro/Business 云任务里描述应用即可在浏览器试玩预览、无需 Xcode；预览不安装，真机安装仍需 Mac + Xcode，Android/Watch 不支持 | [官方帮助中心](https://help.openai.com/en/articles/20001545-using-codex-cloud) |
 | 2026-12-26 核验 | **ChatGPT / Codex 共享额度池** | 12 月起 Plus/Pro/Business 两边共用一池、按 Token 计；Instant 文字聊天不限量不占额度，设置 → Usage 查剩余额度 | [官方帮助中心](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) |
 | 2026-12-24 | **ChatGPT / Codex 声音生成** | 文字生成立体声音效/环境音/纯音乐/脚本语音，付费档（Go 起）网页与桌面端，API 暂未开放，带 SynthID 水印 | [官方帮助中心](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) |
 | 2026-12-23 | **Animating worlds（GPT-Ada）** | GPT-Ada 写代码操控 3D 工具做可逐项编辑的动画，Voyager 邀请制预览，普通订阅不含 | [官方发布](https://openai.com/index/animating-worlds/) |
@@ -635,6 +637,7 @@ print(resp.output_text)   # 模型名按账号实际可用替换
 | **ChatGPT for Google** | [github.com/wong2/chatgpt-google-extension](https://github.com/wong2/chatgpt-google-extension) | 搜索结果页旁展示 ChatGPT 回答（12,989 星，2026-12-14 核验） |
 | **ChatHub** | [github.com/chathub-dev/chathub](https://github.com/chathub-dev/chathub) | 侧边栏唤起与对比回答（10,665 星，2026-12-14 核验） |
 | **ReMynd** | [remyndai.com](https://remyndai.com) | macOS 本地照相记忆桌面应用：捕获活动窗口+本地语音转录，供 Codex 等 MCP Agent 调用（社区自荐已披露，2026-12-21 核验站点可访问，未实测；涉及屏幕捕获，启用前先看其隐私说明） |
+| **Codex Reset Tracker** | [codex-reset.opentunnel.asia](https://codex-reset.opentunnel.asia/) | 非官方社区额度重置追踪站：追溯 Codex 全局重置公告、区分已确认/待确认/额外额度，支持 RSS、CSV 导出与免费只读 API，另含 Claude Code / Antigravity 追踪（社区自荐 Issue #33 已披露、MIT 开源仓 0 星，2026-12-30 核验站点可访问，未实测 API；个人剩余额度以 ChatGPT 设置 → Usage 为准） |
 
 ## 🔥 每日雷达精选与同类宝库
 

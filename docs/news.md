@@ -7,6 +7,7 @@
 
 | 日期 | 动态 | 一句话 | 出处 |
 | :--- | :--- | :--- |
+| 2026-12-28 | **Codex Cloud 预览 iPhone / iPad 应用** | 有 Codex Cloud 权限的 Plus/Pro/Business 用户可在云任务里描述应用、浏览器直接试玩预览并指挥修改，无需先装 Xcode，手机同账号开私有链接可试；预览不安装，真机安装仍需 Mac + Xcode 签名，Android / Apple Watch 预览不支持（2026-12-30 核验官方帮助中心，未实测） | [官方帮助中心](https://help.openai.com/en/articles/20001545-using-codex-cloud) |
 | 2026-12-26 核验 | **ChatGPT / Codex 共享额度池** | 12 月起 Plus/Pro/Business 的用量额度在 ChatGPT 与 Codex 之间共用一池、按 Token 计；高推理/高级模型、Voice、生图占额度，Instant 文字聊天不限量、不占额度（联网/附件/Python 亦然）；Plus 与 Business Standard 为 5 小时+每周双限，Pro 与 Business Premium 仅每周限；设置 → Usage 查剩余额度与重置时间 | [官方帮助中心](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) |
 | 2026-12-24 | **ChatGPT / Codex 声音生成** | 文字生成立体声音效/环境音/纯音乐/脚本语音，付费档（Go 起）网页与桌面端，Work 高推理可用、Instant 与 API 暂不可用，不支持克隆声音与编辑已有录音，输出带 SynthID 水印（2026-12-25 核验） | [官方帮助中心](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) |
 | 2026-12-23 | **Animating worlds（GPT-Ada）** | GPT-Ada 写代码操控专业 3D 工具做可逐项编辑的动画与世界，Voyager 邀请制研究预览，普通订阅不含 | [官方发布](https://openai.com/index/animating-worlds/) |
