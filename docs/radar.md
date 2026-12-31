@@ -127,6 +127,13 @@
 - **[Codex Reset Tracker](https://codex-reset.opentunnel.asia/)** `🔓 开源` `免费` — 社区自荐（Issue #33，利益相关已披露，非 OpenAI 官方）：追溯 Codex 全局额度重置原始公告，区分已确认重置、待确认公告与额外额度，支持 RSS、CSV 导出与免费只读 API，另含 Claude Code / Antigravity 追踪；MIT 开源仓 0 星（2026-12-30 核验站点可访问），未实测 API，已收进 README「浏览器插件与效率工具」。个人剩余额度仍以 ChatGPT 设置 → Usage 为准
 - 自动雷达 12-29 期无新晋项目（同 15 条星数更新，freefall 46,593 星居首）；X trending 今日只有体育/政治话题，X 精选板块继续顺延不硬凑
 
+## 每日候选（2026-12-31 人工核验）
+
+- **[TabRetake](https://github.com/gnawbit/tabretake)** `🔓 开源` `Codex Skill` — 社区自荐（Issue #34，作者已披露）：195 星、MIT（2026-12-31 核验），录一次 Web 操作步骤、页面改版后让 Codex 用本地 CLI 重拍 README 动图并对照关键帧检查，[2048 示例](https://gnawbit.github.io/tabretake/retake-readme-gif/)可访问；未实测，已收进 README 与 [Agents / MCP](agents-mcp.md)「Skills 与编程智能体」
+- **[CleanPrint](https://github.com/963239327/cleanprint-ai-chat-to-pdf)** `🔓 开源` — 社区自荐（Issue #35，开发者已披露）：MIT 开源仓 0 星（2026-12-31 核验），把 ChatGPT 对话导出可打印 PDF / Word（长代码换行、公式显示），Firefox / Edge 商店页可访问；未实测，作者称单篇免费、Pro $5.99 一次买断、本地处理，Word 仅 Firefox 版，已收进 README「浏览器插件与效率工具」（收录链接已去除 UTM 参数）
+- **andrew-babo/gflow4ai**（链接见下方自动雷达区）· [官网](https://gflow4ai.andrewbabo.com)（2,126 星，MIT，2026-12-31 核验）— 自动雷达 12-30 期新晋：Windows 桌面工作室，把自己已登录的 Google Flow 账号接成可由 ChatGPT / Claude / Cursor 等经 MCP / REST 驱动的生图生视频队列，12-29 建仓、公开 beta。⚠️ 官方 README 明示非 Google 官方产品、自动化可能导致 Google 限制账号，安装包未签名且消耗账号自身额度；未实测，先入候选观察，勿用主力账号试
+- 自动雷达 12-30 期其余 14 条均为已收录项目星数更新（freefall 47,319 星居首）；X trending 今日只有体育话题，X 精选板块继续顺延不硬凑
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -151,6 +158,7 @@
 - 2026-12-28：社区投稿 Issue #30 Sofia MCP 核验收录进 Agents/MCP 行业实战；自动雷达新晋 blood-browser 人工核验；X trending 只有体育话题，X 精选继续顺延
 - 2026-12-29：社区投稿 Issue #32 硅基流动去 AFF 中性收录进 README 网关区、Issue #31 卡网大全（代充/共享号渠道导航）拒绝关闭；自动雷达新晋 superdesk 人工核验入候选；X trending 无 AI 话题，X 精选继续顺延
 - 2026-12-30：Codex Cloud iPhone/iPad 浏览器预览官方动态进 README 本周精选/新闻动态；社区自荐 Issue #33 Codex Reset Tracker 核验收录进 README 效率工具；自动雷达 12-29 期无新晋项目；X trending 无 AI 话题，X 精选继续顺延
+- 2026-12-31：社区自荐 Issue #34 TabRetake 收录进 Skills、Issue #35 CleanPrint 收录进效率工具；自动雷达 12-30 期新晋 gflow4ai 人工核验入候选（附账号自动化风险提醒）；X trending 只有体育话题，X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 

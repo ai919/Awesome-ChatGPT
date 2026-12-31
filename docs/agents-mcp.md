@@ -30,6 +30,7 @@
 
 - **[anthropics/skills](https://github.com/anthropics/skills)** `🔓 开源` — 208,133 星。Agent Skills 公开仓库，学技能文件怎么写、怎么复用先看它。
 - **[openai/codex](https://github.com/openai/codex)** `🔓 开源` — 138,510 星。OpenAI 官方终端编程 Agent，本地仓库读写、跑命令、排查 Bug。
+- **[gnawbit/tabretake](https://github.com/gnawbit/tabretake)** `🔓 开源` `Codex Skill` — 195 星、MIT（2026-12-31 核验，作者自荐 Issue #34 已披露）：把 Web 应用操作录一次，页面改版后让 Codex 复用仓库里的步骤、用本地 CLI 重拍 README 动图（也可出 9:16 视频），再对照关键帧与运行报告检查；[2048 示例](https://gnawbit.github.io/tabretake/retake-readme-gif/)可对比两次录制。未实测重拍流程
 
 ## 📚 行业实战（社区贡献，已核验站点可访问）
 

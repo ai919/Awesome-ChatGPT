@@ -475,6 +475,7 @@
 
 - **[anthropics/skills](https://github.com/anthropics/skills)** `🔓 开源` — 208,133 星。Agent Skills 公开仓库，学技能文件怎么写、怎么复用先看它。
 - **[openai/codex](https://github.com/openai/codex)** `🔓 开源` — 138,510 星。OpenAI 官方终端编程 Agent，本地仓库读写、跑命令、排查 Bug。
+- **[gnawbit/tabretake](https://github.com/gnawbit/tabretake)** `🔓 开源` `Codex Skill` — 195 星、MIT（2026-12-31 核验，作者自荐 Issue #34 已披露）：把 Web 应用操作录一次，页面改版后让 Codex 复用仓库里的步骤、用本地 CLI 重拍 README 动图（也可出 9:16 视频），再对照关键帧与运行报告检查；[2048 示例](https://gnawbit.github.io/tabretake/retake-readme-gif/)可对比两次录制。未实测重拍流程
 
 ### 📚 行业实战（社区贡献，已核验站点可访问）
 
@@ -638,6 +639,7 @@ print(resp.output_text)   # 模型名按账号实际可用替换
 | **ChatHub** | [github.com/chathub-dev/chathub](https://github.com/chathub-dev/chathub) | 侧边栏唤起与对比回答（10,665 星，2026-12-14 核验） |
 | **ReMynd** | [remyndai.com](https://remyndai.com) | macOS 本地照相记忆桌面应用：捕获活动窗口+本地语音转录，供 Codex 等 MCP Agent 调用（社区自荐已披露，2026-12-21 核验站点可访问，未实测；涉及屏幕捕获，启用前先看其隐私说明） |
 | **Codex Reset Tracker** | [codex-reset.opentunnel.asia](https://codex-reset.opentunnel.asia/) | 非官方社区额度重置追踪站：追溯 Codex 全局重置公告、区分已确认/待确认/额外额度，支持 RSS、CSV 导出与免费只读 API，另含 Claude Code / Antigravity 追踪（社区自荐 Issue #33 已披露、MIT 开源仓 0 星，2026-12-30 核验站点可访问，未实测 API；个人剩余额度以 ChatGPT 设置 → Usage 为准） |
+| **CleanPrint** | [github.com/963239327/cleanprint-ai-chat-to-pdf](https://github.com/963239327/cleanprint-ai-chat-to-pdf) | 把 ChatGPT 对话存成可打印的 PDF / Word：长代码自动换行、公式正常显示、去掉侧栏与深色底，与 ChatGPT Exporter（Markdown/JSON/HTML）侧重不同（开发者自荐 Issue #35 已披露、MIT 开源仓 0 星，2026-12-31 核验 [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/) / [Edge](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag) 商店页可访问，未实测导出；作者称单篇免费不限次、Pro 多篇合并 $5.99 一次买断、本地处理不上传，Word 导出目前仅 Firefox 版，长对话需先滚动加载，以商店页为准） |
 
 ## 🔥 每日雷达精选与同类宝库
 
