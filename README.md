@@ -678,6 +678,7 @@ print(resp.output_text)   # 模型名按账号实际可用替换
 
 - **[AI薅羊毛日报 hao.itis.chat](https://hao.itis.chat)** — 免费额度、会员白嫖、免费 Token，每日更新（维护者运营）
 - **[搞钱项目实证库 money.itis.chat](https://money.itis.chat)** — 只收有真实变现证据的案例，收入数字标注来源与口径
+- **[ai0006 免费 LLM API 雷达](https://ai0006.com/zh-cn/free-llm-api)** `🆓 免费额度` — 团队自荐（已披露利益相关）：实时聚合 18 个 OpenRouter `:free` 端点与免信用卡额度重置规则，配套模型定价对比与 Token 成本计算器（适合需稳定免费 API 额度的开发者）。
 - **原则**：无实证的不收录；镜像站、代充、共享账号只作避坑提示、不作推荐；自荐项目必须披露利益相关
 
 ---
