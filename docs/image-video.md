@@ -30,6 +30,7 @@
 ## 🎞️ Agent 驱动的视频编辑（HTML 出片，未实测）
 
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `🔓 开源` — 109,675 星（2026-12-18 核验），Apache-2.0。HeyGen 开源 AI 视频编辑器：写 HTML/CSS/JS 渲染确定性 MP4，可用自己的素材改片，也可让 Codex / Claude Code 通过 Skills 驱动出片；与 Wan2.2 一类「模型生成画面」不同，它是「代码排版出片」，适合口播字幕、产品演示、数据动画等可模板化视频。云端 Studio 有免费档（以官网为准）。
+- **[Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** `🔓 开源` `Codex` — 918 星（2027-01-01 核验），MIT。适合用 Codex 剪产品演示的创作者，可通过 CLI 或 MCP 剪辑已有素材、添加字幕并导出 MP4，保留时间线供后续修改。（项目团队自荐）
 
 ## 选型避坑
 
