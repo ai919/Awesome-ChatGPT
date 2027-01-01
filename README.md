@@ -20,7 +20,7 @@
 
 > **这份指南解决三个问题**：① 新手不知道从哪下手、怕踩假站代充的坑；② 老手跟不上 GPT-6.3 Astra、GPT-Live 这类新模型，不知道怎么用才不烧额度；③ 开发者与创作者在 Agents、MCP、编程智能体、生图视频里选型无从下手。每条标注核验日期，实测与未实测分开写，不堆无脑链接。
 >
-> 🆕 **最近更新（2026-12-28）**：社区投稿 Sofia MCP（从 ChatGPT 等 MCP 客户端排期发布社交帖，产品方已披露）核验收录进 Agents/MCP 行业实战；自动雷达新晋 blood-browser（26 MB 单文件无头浏览器，MIT）人工核验入候选。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
+> 🆕 **最近更新（2027-01-01）**：社区投稿 4 条核验收录——ai0006 免费 LLM API 雷达（PR #36）、unbottled.ai 自托管多模型聊天（Issue #37）、WareRushAI 跨境电商 MCP（PR #38，改写去夸大）、58q8 山羊胡导航（Issue #39），均已披露利益相关；自动雷达新晋 wet-pixels（像素画 Agent Skill，MIT）人工核验入候选。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
 >
 > ⭐ 如果这份指南帮你省了时间，点一颗 Star 就是最好的支持，也能让你在 GitHub 收藏里随时找回它。
 
@@ -230,6 +230,7 @@
 | [LiteLLM](https://github.com/BerriAI/litellm) | 多模型统一接入 | 把各家模型封装成 OpenAI 格式的网关 | 未实测，2026-12-14 核验链接 |
 | [One API](https://github.com/songquanpeng/one-api) | 团队分发额度 | Key 分发、额度与多渠道负载均衡 | 2026-12-14 核验，37,561 星 |
 | [Alook](https://github.com/alookai/alook) | 多人团队与本地编程智能体协作 | Apache-2.0 开源团队聊天与多人工作空间（人类席位 $0、可自托管），把本地 Codex / Claude Code / OpenCode 接入共享频道协作，代码与订阅留在本机（[官网](https://alook.ai)）；社区投稿（PR #29，维护者已披露），未实测 | 2026-12-27 核验，1,706 星 |
+| [unbottled.ai / next-vibe](https://github.com/techfreaque/next-vibe) | 自托管多模型聊天 | 可自托管的 AI 聊天应用与 TypeScript 框架：自托管时可经 Codex CLI 用自己的 ChatGPT 订阅，也可接 Ollama、vLLM 等 OpenAI 格式模型服务器；托管版为付费套餐（[官网](https://unbottled.ai)）。框架核心 GPL-3.0、其余 MIT；社区自荐（Issue #37，利益相关已披露），未实测部署 | 2027-01-01 核验，20 星 |
 
 ### 桌面客户端（BYOK）
 | 方案 | 适合谁 | 一句话结论 | 状态 |
@@ -489,6 +490,8 @@
 
 - **[Sofia MCP](https://docs.sofia-post.com/en/developers/mcp-clients)** `MCP` — 产品方自荐并已披露利益相关（Issue #30）：托管式 Remote MCP（`https://mcp.sofia-post.com`，OAuth 授权），支持 MCP 的 ChatGPT 等客户端可查询已连接社交账号、为确认过的文案排期发布并看表现；公开配置仓 [badjilounes/sofia-mcp](https://github.com/badjilounes/sofia-mcp) 仅含注册清单与客户端配置（0 星，MIT 只覆盖仓内文件，托管服务受其条款约束）。2026-12-28 核验文档/定价/配置仓可访问，未实测发布流程；投稿方称免费版每平台每月 4 条（以[定价页](https://www.sofia-post.com/en/pricing)为准），大陆可用性未验证。授权前核对权限范围，发布/删除类操作先人工确认。
 
+- **[WareRushAI](https://warerushai.com)** `MCP` — WareRushAI 团队自荐并已披露利益相关（PR #38）：面向多平台跨境电商卖家的库存、订单与履约中台，提供 Remote MCP 接入，支持 ChatGPT/Claude 等客户端查询库存、同步多市场订单与生成快递面单。2027-01-01 核验官网可访问，未实测 MCP 调用；商业托管服务、需注册企业账号使用，套餐与功能以官网为准（原 PR 的「0% GMV 抽成」说法未在官网核到、未予收录，链接已改指官网首页而非竞品对比页）。授权前核对权限范围，涉及订单/面单的操作先人工确认。
+
 ### 选型避坑
 
 1. 先用单 Agent + 工具跑通，再上多 Agent；多 Agent 的调试成本通常被低估。
@@ -640,6 +643,7 @@ print(resp.output_text)   # 模型名按账号实际可用替换
 | **ReMynd** | [remyndai.com](https://remyndai.com) | macOS 本地照相记忆桌面应用：捕获活动窗口+本地语音转录，供 Codex 等 MCP Agent 调用（社区自荐已披露，2026-12-21 核验站点可访问，未实测；涉及屏幕捕获，启用前先看其隐私说明） |
 | **Codex Reset Tracker** | [codex-reset.opentunnel.asia](https://codex-reset.opentunnel.asia/) | 非官方社区额度重置追踪站：追溯 Codex 全局重置公告、区分已确认/待确认/额外额度，支持 RSS、CSV 导出与免费只读 API，另含 Claude Code / Antigravity 追踪（社区自荐 Issue #33 已披露、MIT 开源仓 0 星，2026-12-30 核验站点可访问，未实测 API；个人剩余额度以 ChatGPT 设置 → Usage 为准） |
 | **CleanPrint** | [github.com/963239327/cleanprint-ai-chat-to-pdf](https://github.com/963239327/cleanprint-ai-chat-to-pdf) | 把 ChatGPT 对话存成可打印的 PDF / Word：长代码自动换行、公式正常显示、去掉侧栏与深色底，与 ChatGPT Exporter（Markdown/JSON/HTML）侧重不同（开发者自荐 Issue #35 已披露、MIT 开源仓 0 星，2026-12-31 核验 [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/) / [Edge](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag) 商店页可访问，未实测导出；作者称单篇免费不限次、Pro 多篇合并 $5.99 一次买断、本地处理不上传，Word 导出目前仅 Firefox 版，长对话需先滚动加载，以商店页为准） |
+| **58q8 山羊胡导航** | [58q8.com/scenes](https://58q8.com/scenes) | AI 工具选型与工作流导航：24 个场景包按任务步骤串工具链（做 PPT、短视频、搭智能体等），另有国内可用核验页；站方自荐已披露（Issue #39），2027-01-01 核验场景包页可访问，首页站点数为站方自述、未独立核验，未实测其选型质量 |
 
 ## 🔥 每日雷达精选与同类宝库
 
@@ -678,6 +682,7 @@ print(resp.output_text)   # 模型名按账号实际可用替换
 
 - **[AI薅羊毛日报 hao.itis.chat](https://hao.itis.chat)** — 免费额度、会员白嫖、免费 Token，每日更新（维护者运营）
 - **[搞钱项目实证库 money.itis.chat](https://money.itis.chat)** — 只收有真实变现证据的案例，收入数字标注来源与口径
+- **[ai0006 免费 LLM API 雷达](https://ai0006.com/zh-cn/free-llm-api)** `🆓 免费额度` — 团队自荐（PR #36，已披露利益相关）：聚合各家免费 LLM API 额度与重置规则（含 OpenRouter `:free` 池，页面称每日同步、2026-12-30 共 18 款），2027-01-01 核验页面可访问；额度数字以各平台官方为准，未实测其更新及时性
 - **原则**：无实证的不收录；镜像站、代充、共享账号只作避坑提示、不作推荐；自荐项目必须披露利益相关
 
 ---

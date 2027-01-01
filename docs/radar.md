@@ -134,6 +134,15 @@
 - **andrew-babo/gflow4ai**（链接见下方自动雷达区）· [官网](https://gflow4ai.andrewbabo.com)（2,126 星，MIT，2026-12-31 核验）— 自动雷达 12-30 期新晋：Windows 桌面工作室，把自己已登录的 Google Flow 账号接成可由 ChatGPT / Claude / Cursor 等经 MCP / REST 驱动的生图生视频队列，12-29 建仓、公开 beta。⚠️ 官方 README 明示非 Google 官方产品、自动化可能导致 Google 限制账号，安装包未签名且消耗账号自身额度；未实测，先入候选观察，勿用主力账号试
 - 自动雷达 12-30 期其余 14 条均为已收录项目星数更新（freefall 47,319 星居首）；X trending 今日只有体育话题，X 精选板块继续顺延不硬凑
 
+## 每日候选（2027-01-01 人工核验）
+
+- **DeadInternetStudios/wet-pixels**（链接见下方自动雷达区）（3,986 星，MIT，2027-01-01 核验）— 12-30 建仓两天冲近 4k 星：像素画 AI Agent Skill + Python 工具包，Codex（`$pixel`）/Claude Code（`/pixel`）驱动绘图、动画与精灵表导出，Godot 4.8 实时 3D 光影与天气；alpha 阶段、未实测，先入候选观察，安装前先看其 SECURITY/VERIFY 说明
+- **[ai0006 免费 LLM API 雷达](https://ai0006.com/zh-cn/free-llm-api)** — 团队自荐（PR #36，已披露）：免费额度渠道聚合页，2027-01-01 核验可访问，已收进 README「AI 搞钱与羊毛」
+- **[unbottled.ai / next-vibe](https://github.com/techfreaque/next-vibe)** — 社区自荐（Issue #37，已披露）：20 星、GPL-3.0 核心+MIT 的自托管多模型聊天框架，可经 Codex CLI 用自己的 ChatGPT 订阅，2027-01-01 核验，已收进 README 自托管区，未实测
+- **[WareRushAI](https://warerushai.com)** `MCP` — 团队自荐（PR #38，已披露）：跨境电商库存/订单/履约中台的 Remote MCP，改写收录（删未核到的「0% GMV 抽成」、链接改官网、标注商业托管/需企业账号/未实测），已收进 Agents/MCP 行业实战
+- **[58q8 山羊胡导航](https://58q8.com/scenes)** — 站方自荐（Issue #39，已披露）：24 个场景包的工作流导航，2027-01-01 核验场景页可访问（首页站点数站方自述未核），已收进 README 效率工具
+- 自动雷达 12-31 期其余 14 条均为已收录项目星数更新（freefall 47,984 星居首）；X 精选板块继续顺延不硬凑
+
 ## 雷达收录标准
 - GitHub 项目：与 ChatGPT/OpenAI/Agent 生态相关，仍在维护，有真实用户信号（星数、近期提交、Issue 活跃）
 - X 热帖：实战教程、建造日志、搞钱打法、免费资源，带原帖链接与一句话结论
@@ -159,6 +168,7 @@
 - 2026-12-29：社区投稿 Issue #32 硅基流动去 AFF 中性收录进 README 网关区、Issue #31 卡网大全（代充/共享号渠道导航）拒绝关闭；自动雷达新晋 superdesk 人工核验入候选；X trending 无 AI 话题，X 精选继续顺延
 - 2026-12-30：Codex Cloud iPhone/iPad 浏览器预览官方动态进 README 本周精选/新闻动态；社区自荐 Issue #33 Codex Reset Tracker 核验收录进 README 效率工具；自动雷达 12-29 期无新晋项目；X trending 无 AI 话题，X 精选继续顺延
 - 2026-12-31：社区自荐 Issue #34 TabRetake 收录进 Skills、Issue #35 CleanPrint 收录进效率工具；自动雷达 12-30 期新晋 gflow4ai 人工核验入候选（附账号自动化风险提醒）；X trending 只有体育话题，X 精选继续顺延
+- 2027-01-01：社区投稿 4 条核验收录（PR #36 ai0006 免费 LLM API 雷达、Issue #37 unbottled.ai 自托管、PR #38 WareRushAI MCP 改写去夸大、Issue #39 58q8 山羊胡导航，均已披露）；自动雷达 12-31 期新晋 wet-pixels 人工核验入候选；X 精选继续顺延
 
 <!-- AUTO-RADAR:START -->
 
