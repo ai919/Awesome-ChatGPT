@@ -30,6 +30,7 @@
 ## 🎞️ Agent 驱动的视频编辑（HTML 出片，未实测）
 
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** `🔓 开源` — 109,675 星（2026-12-18 核验），Apache-2.0。HeyGen 开源 AI 视频编辑器：写 HTML/CSS/JS 渲染确定性 MP4，可用自己的素材改片，也可让 Codex / Claude Code 通过 Skills 驱动出片；与 Wan2.2 一类「模型生成画面」不同，它是「代码排版出片」，适合口播字幕、产品演示、数据动画等可模板化视频。云端 Studio 有免费档（以官网为准）。
+- **[Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** `🔓 开源` — 932 星（2027-01-02 核验），MIT，Orkas 研发团队自荐已披露（PR #43）。让 Codex / Claude Code / Cursor 当导演的 AI 视频编辑工具：剪手头素材、做动态图形、加旁白字幕、渲染成可继续修改时间线的 MP4，页面渲染环节用 HyperFrames，生成镜头走你自己的服务商 Key；剪辑/字幕/转写不需 API Key。未实测（团队称本地只核验了安装与合成素材裁剪）
 
 ## 选型避坑
 
@@ -41,3 +42,4 @@
 ## 🧾 社区实操教程（未实测）
 
 - **[品牌 AI Studio 海报工作流（中文实操）](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)** `🔌 API` — 社区自荐（Issue #21，Ace Data Cloud 团队已披露）：把 GPT Image 编辑接口做成可交付海报服务的中文教程，含菜单海报验收与试用流程（示例为教学虚构）；配套[图像编辑接口及参数](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/guides/openai/openai_images_edits.mdx)。2026-12-21 核验两链接可访问，未实测其接口与计费；接入第三方网关前先核上游条款与数据去向。
+- **[轻画 AI 提示词库](https://lightcanvasai.com/zh-hans/ai-image-prompts/)** `网页工具` — 团队自荐已披露（Issue #42）：15 组样图附中英文提示词、画风与比例可直接套用改写，网页文生图免费、免注册、下载 PNG 无水印（2027-01-02 核验提示词页与[价格页](https://lightcanvasai.com/zh-hans/pricing/)可访问，未实测出图质量；图生图与 API 有每日免费额度、高清优先为付费点数，以价格页为准）

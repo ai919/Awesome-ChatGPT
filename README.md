@@ -630,6 +630,7 @@ print(resp.output_text)   # 模型名按账号实际可用替换
 - **[ai-panel](https://github.com/ai-dashboad/ai-panel)** `🔓 开源` `☁️ 自托管` — MIT 自托管 AI API 网关（Go + React）：OpenAI/Anthropic 双协议、多上游密钥池故障转移、预付余额与 RPM/TPM 限流，Docker 部署（39 星，2026-12-20 核验，社区自荐已披露、未实测；对外售卖额度前先确认上游条款）
 - **[Orikite 知鸢](https://github.com/2092372408-pixel/Orikite)** `💻 本地` `🔌 API` — 按课程保留学习上下文的 OpenAI 兼容学习客户端：PDF/讲义拆章节、按课程分别保留追问记录，桌面端可接 OpenAI API 或自定义兼容服务，另有[网页试学](https://edupilot.online/?lang=zh)（6 星，2026-12-24 核验，团队自荐已披露、未实测；非商业许可，模型调用费用另计）
 - **[硅基流动 SiliconFlow](https://cloud.siliconflow.cn)** `🔌 API` — 国内 OpenAI 兼容模型 API 平台（`https://api.siliconflow.cn/v1`），可接入 Cherry Studio 等各类 ChatGPT 客户端（2026-12-29 核验官网可访问，社区投稿 Issue #32 已披露 AFF 关系、本仓只收官网中性链接，未实测；价格与活动以官网为准）
+- **[AibotOps 社区版](https://github.com/whatmryang/AibotOps-Community)** `🔓 开源` `☁️ 自托管` — 晋元网络团队自荐已披露（Issue #45）：Docker 自托管的 Linux 主机运维控制台（监控告警/SSH 网页终端/WAF），AI 控制台可接自备 OpenAI 兼容接口或内网 Ollama/vLLM 解读主机指标，排查处置仍由值班人员决定（0 星、Apache-2.0，2027-01-02 核验，未实测；社区版最多纳管 30 个资产、专业/企业版为闭源商业授权，管理端口勿直接暴露公网）
 
 ## 🧩 浏览器插件与效率工具
 

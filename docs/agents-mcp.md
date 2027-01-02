@@ -46,6 +46,8 @@
 
 - **[WareRushAI](https://warerushai.com)** `MCP` — WareRushAI 团队自荐并已披露利益相关（PR #38）：面向多平台跨境电商卖家的库存、订单与履约中台，提供 Remote MCP 接入，支持 ChatGPT/Claude 等客户端查询库存、同步多市场订单与生成快递面单。2027-01-01 核验官网可访问，未实测 MCP 调用；商业托管服务、需注册企业账号使用，套餐与功能以官网为准（原 PR 的「0% GMV 抽成」说法未在官网核到、未予收录，链接已改指官网首页而非竞品对比页）。授权前核对权限范围，涉及订单/面单的操作先人工确认。
 
+- **[TallyDiff Lite · Shopify 对账技能](https://github.com/whm8016/tallydiff-lite/blob/main/skills/shopify-payout-reconciliation/SKILL.md)** `Agent Skill` — 作者自荐并披露商业利益（Issue #41）：给 Codex 等助手的 Shopify 结算与银行入账核对技能，按银行参考号在本地匹配两份 CSV，区分「总额相等」与「逐笔相符」（0 星，2027-01-02 核验，技能免费运行但作者保留版权、无开源再分发授权，未实测；同项目另售付费 Excel/PDF 工具、用此技能无需购买。财务数据先脱敏，宿主助手可能传输参数或输出）
+
 ## 选型避坑
 
 1. 先用单 Agent + 工具跑通，再上多 Agent；多 Agent 的调试成本通常被低估。
