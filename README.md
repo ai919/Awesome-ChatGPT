@@ -20,7 +20,7 @@
 
 > **这份指南解决三个问题**：① 新手不知道从哪下手、怕踩假站代充的坑；② 老手跟不上 GPT-6.3 Astra、GPT-Live 这类新模型，不知道怎么用才不烧额度；③ 开发者与创作者在 Agents、MCP、编程智能体、生图视频里选型无从下手。每条标注核验日期，实测与未实测分开写，不堆无脑链接。
 >
-> 🆕 **最近更新（2027-01-01）**：社区投稿 4 条核验收录——ai0006 免费 LLM API 雷达（PR #36）、unbottled.ai 自托管多模型聊天（Issue #37）、WareRushAI 跨境电商 MCP（PR #38，改写去夸大）、58q8 山羊胡导航（Issue #39），均已披露利益相关；自动雷达新晋 wet-pixels（像素画 Agent Skill，MIT）人工核验入候选。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
+> 🆕 **最近更新（2027-01-02）**：社区投稿 8 件处置——收录 DinGo 助手（Issue #40）、TallyDiff Lite 对账技能（Issue #41）、轻画 AI 提示词库（Issue #42）、OrkasVideoStudio（PR #43）、AibotOps 社区版（Issue #45）、Verpeak Remote MCP（PR #47，价格按定价页修正），拒绝来啦API 与 Teapot Router 两个商业 API 中转（Issue #44/#46）；自动雷达新晋 mirabase（Agent 记忆/上下文，Apache-2.0）人工核验入候选。每日自动巡查官方动态、GitHub 热门与社区投稿，达标自动收录。
 >
 > ⭐ 如果这份指南帮你省了时间，点一颗 Star 就是最好的支持，也能让你在 GitHub 收藏里随时找回它。
 
@@ -491,6 +491,8 @@
 - **[Sofia MCP](https://docs.sofia-post.com/en/developers/mcp-clients)** `MCP` — 产品方自荐并已披露利益相关（Issue #30）：托管式 Remote MCP（`https://mcp.sofia-post.com`，OAuth 授权），支持 MCP 的 ChatGPT 等客户端可查询已连接社交账号、为确认过的文案排期发布并看表现；公开配置仓 [badjilounes/sofia-mcp](https://github.com/badjilounes/sofia-mcp) 仅含注册清单与客户端配置（0 星，MIT 只覆盖仓内文件，托管服务受其条款约束）。2026-12-28 核验文档/定价/配置仓可访问，未实测发布流程；投稿方称免费版每平台每月 4 条（以[定价页](https://www.sofia-post.com/en/pricing)为准），大陆可用性未验证。授权前核对权限范围，发布/删除类操作先人工确认。
 
 - **[WareRushAI](https://warerushai.com)** `MCP` — WareRushAI 团队自荐并已披露利益相关（PR #38）：面向多平台跨境电商卖家的库存、订单与履约中台，提供 Remote MCP 接入，支持 ChatGPT/Claude 等客户端查询库存、同步多市场订单与生成快递面单。2027-01-01 核验官网可访问，未实测 MCP 调用；商业托管服务、需注册企业账号使用，套餐与功能以官网为准（原 PR 的「0% GMV 抽成」说法未在官网核到、未予收录，链接已改指官网首页而非竞品对比页）。授权前核对权限范围，涉及订单/面单的操作先人工确认。
+
+- **[Verpeak](https://verpeak.com/mcp)** `MCP` — Verpeak 团队自荐并已披露利益相关（PR #47）：面向品牌、电商与代理商的 AI 搜索可见度（GEO/AEO）平台，提供 Remote MCP（`https://verpeak.com/api/mcp`），可在 ChatGPT/Claude 等客户端里检测 AI 爬虫的 robots.txt 放行状态、验证 `/llms.txt` 与 `/pricing.md`、查询跨引擎引用表现，另有免费在线检测工具 [AI Bots Checker](https://verpeak.com/tools/ai-bots-checker)。2027-01-02 核验 MCP 页/定价页/检测工具可访问，未实测 MCP 调用；有免费档，付费 Starter 年付 $82/月（原 PR 的「$79/月」未在定价页核到、已按定价页修正），以[官网定价页](https://verpeak.com/pricing)为准
 
 ### 选型避坑
 

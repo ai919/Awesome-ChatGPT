@@ -147,7 +147,7 @@
 
 - **mirabase/mirabase**（链接见下方自动雷达区）（2,308 星，Apache-2.0，2027-01-02 核验）— 自动雷达 01-01 期新晋：开源 Agent 记忆与上下文系统，版本化文件+可检索知识+长期记忆编成带引用、按 Token 预算裁剪的上下文包，Codex/Claude Code/Cursor 经 MCP 共享同一 Space；未实测，其 LoCoMo 等基准数字为项目自测、未独立复现，先入候选观察
 - 自动雷达 01-01 期另一新晋 pingdotgg/t3os（2,226 星）为早期 alpha 的 Agent OS，项目自述「pretty sloppy」，暂不人工收录、只留自动区观察；其余为已收录项目星数更新
-- 社区投稿 7 件处置（均已披露自荐）：收录 DinGo 助手（Issue #40，编程智能体社区观察）、TallyDiff Lite 对账技能（Issue #41，Agents/MCP 行业实战）、轻画 AI 提示词库（Issue #42，生图视频社区实操）、OrkasVideoStudio（PR #43，生图视频 Agent 剪辑）、AibotOps 社区版（Issue #45，README 自托管）；拒绝来啦API（Issue #44）与 Teapot Router（Issue #46）两个商业 API 中转——本仓网关区只收自托管网关工具与正规模型平台，不收转售 Claude/GPT 额度的中转服务（含返佣/低倍率分组），理由已回复投稿方
+- 社区投稿 8 件处置（均已披露自荐）：收录 DinGo 助手（Issue #40，编程智能体社区观察）、TallyDiff Lite 对账技能（Issue #41，Agents/MCP 行业实战）、轻画 AI 提示词库（Issue #42，生图视频社区实操）、OrkasVideoStudio（PR #43，生图视频 Agent 剪辑）、AibotOps 社区版（Issue #45，README 自托管）、Verpeak Remote MCP（PR #47，Agents/MCP 行业实战，价格按定价页修正）；拒绝来啦API（Issue #44）与 Teapot Router（Issue #46）两个商业 API 中转——本仓网关区只收自托管网关工具与正规模型平台，不收转售 Claude/GPT 额度的中转服务（含返佣/低倍率分组），理由已回复投稿方
 - X 精选板块继续顺延不硬凑
 
 ## 雷达收录标准
@@ -176,7 +176,7 @@
 - 2026-12-30：Codex Cloud iPhone/iPad 浏览器预览官方动态进 README 本周精选/新闻动态；社区自荐 Issue #33 Codex Reset Tracker 核验收录进 README 效率工具；自动雷达 12-29 期无新晋项目；X trending 无 AI 话题，X 精选继续顺延
 - 2026-12-31：社区自荐 Issue #34 TabRetake 收录进 Skills、Issue #35 CleanPrint 收录进效率工具；自动雷达 12-30 期新晋 gflow4ai 人工核验入候选（附账号自动化风险提醒）；X trending 只有体育话题，X 精选继续顺延
 - 2027-01-01：社区投稿 4 条核验收录（PR #36 ai0006 免费 LLM API 雷达、Issue #37 unbottled.ai 自托管、PR #38 WareRushAI MCP 改写去夸大、Issue #39 58q8 山羊胡导航，均已披露）；自动雷达 12-31 期新晋 wet-pixels 人工核验入候选；X 精选继续顺延
-- 2027-01-02：社区投稿 7 件处置（收 #40 DinGo、#41 TallyDiff、#42 轻画 AI、PR #43 OrkasVideoStudio、#45 AibotOps；拒 #44 来啦API、#46 Teapot Router 两个商业中转）；自动雷达 01-01 期新晋 mirabase 人工核验入候选、t3os 只留自动区观察
+- 2027-01-02：社区投稿 8 件处置（收 #40 DinGo、#41 TallyDiff、#42 轻画 AI、PR #43 OrkasVideoStudio、#45 AibotOps、PR #47 Verpeak；拒 #44 来啦API、#46 Teapot Router 两个商业中转）；自动雷达 01-01 期新晋 mirabase 人工核验入候选、t3os 只留自动区观察
 
 <!-- AUTO-RADAR:START -->
 
